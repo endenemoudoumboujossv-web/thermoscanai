@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ThermoscanAI — diagnostic thermique par IA</title>
+<title>ThermoScanAI — pré-audit thermique assisté par IA</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--ink:#0f1a26;--muted:#5d6b7a;--line:#e2e8ef;--bg:#f7f9fb;--card:#fff;--accent:#0b6b5b;--accent2:#0a5749;--gold:#c98a15;--cold:#1d4ed8}
@@ -87,7 +87,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></header>
 
 <div class="hero"><div class="wrap">
-  <p class="k" data-i18n="hero.k">Diagnostic thermique assisté par IA</p>
+  <p class="k" data-i18n="hero.k">Pré-audit thermique assisté par IA</p>
   <h1 data-i18n="hero.h1">Sachez où votre bâtiment perd de l'argent</h1>
   <p class="s" data-i18n="hero.s">Un rapport chiffré sous 48 h : déperditions, travaux prioritaires, aides et retour sur investissement.</p>
   <div class="row">
@@ -109,7 +109,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="offer">
       <h3 data-i18n="o1.n">Essentiel</h3>
       <div class="pr">199 €</div>
-      <div class="pd" data-i18n="o1.d">Le diagnostic complet pièce par pièce</div>
+      <div class="pd" data-i18n="o1.d">Le pré-audit complet pièce par pièce</div>
       <ul>
         <li data-i18n="o1.f1">Rapport PDF de 20 pages</li>
         <li data-i18n="o1.f2">Cartographie des déperditions</li>
@@ -117,10 +117,10 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
       </ul>
       <button class="btn g" data-pay="essentiel" data-i18n="o.cta">Commander</button>
     </div>
-    <div class="offer hl" data-tag="Le plus choisi">
+    <div class="offer hl" data-tag="Pour commencer">
       <h3 data-i18n="o2.n">Complet</h3>
       <div class="pr">349 €</div>
-      <div class="pd" data-i18n="o2.d">Diagnostic et plan de travaux chiffré</div>
+      <div class="pd" data-i18n="o2.d">Pré-audit et plan de travaux chiffré</div>
       <ul>
         <li data-i18n="o2.f1">Tout l'Essentiel</li>
         <li data-i18n="o2.f2">Estimation par poste de travaux</li>
@@ -178,14 +178,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <section id="faq"><div class="wrap">
   <h2 data-i18n="faq.h">Questions fréquentes</h2>
   <p class="sub" data-i18n="faq.s">Les réponses courtes, sans conditions cachées.</p>
-  <details><summary data-i18n="faq.1q">Faut-il une visite ?</summary><p data-i18n="faq.1a">Non. Le diagnostic se fait sur les informations que vous transmettez. La visite n'existe que dans la formule Premium.</p></details>
+  <details><summary data-i18n="faq.1q">Faut-il une visite ?</summary><p data-i18n="faq.1a">Non. Le pré-audit se fait sur les informations que vous transmettez. La visite n'existe que dans la formule Premium.</p></details>
   <details><summary data-i18n="faq.2q">Combien de temps pour recevoir le rapport ?</summary><p data-i18n="faq.2a">48 heures ouvrées après réception des informations, par email en PDF.</p></details>
   <details><summary data-i18n="faq.3q">Les montants de travaux sont-ils fermes ?</summary><p data-i18n="faq.3a">Non, ce sont des estimations de marché. Un devis d'entreprise reste nécessaire avant travaux.</p></details>
   <details><summary data-i18n="faq.4q">Puis-je demander un remboursement ?</summary><p data-i18n="faq.4a">Oui, tant que le rapport n'a pas été livré. Une fois le PDF envoyé, la prestation est exécutée.</p></details>
 </div></section>
 
 <footer><div class="wrap">
-  <div>ThermoscanAI — <span data-i18n="ft.a">diagnostic thermique assisté par IA</span></div>
+  <div>ThermoscanAI — <span data-i18n="ft.a">pré-audit thermique assisté par IA</span></div>
   <div data-i18n="ft.b">Les montants sont des estimations. Aucune donnée n'est envoyée sans votre accord.</div>
 </div></footer>
 <div class="toast" id="toast"></div>
@@ -203,13 +203,13 @@ var STRIPE = {
 
 var I18N = {
  fr:{ "nav.offers":"Offres","nav.score":"Score gratuit","nav.faq":"Questions",
-  "hero.k":"Diagnostic thermique assisté par IA","hero.h1":"Sachez où votre bâtiment perd de l'argent",
+  "hero.k":"Pré-audit thermique assisté par IA","hero.h1":"Sachez où votre bâtiment perd de l'argent",
   "hero.s":"Un rapport chiffré sous 48 h : déperditions, travaux prioritaires, aides et retour sur investissement.",
   "hero.cta1":"Obtenir mon score gratuit","hero.cta2":"Voir les offres",
   "stat.1":"Délai de livraison","stat.2":"Économie moyenne constatée","stat.3":"Formules, sans abonnement","stat.4":"Langues de rapport",
   "offers.h":"Trois formules, un seul objectif : décider vite","offers.s":"Paiement en ligne, rapport livré par email. Aucun abonnement.","offers.note":"Paiement sécurisé par Stripe",
-  "offers.tag":"Le plus choisi","o.cta":"Commander","o1.n":"Essentiel","o1.d":"Le diagnostic complet pièce par pièce","o1.f1":"Rapport PDF de 20 pages","o1.f2":"Cartographie des déperditions","o1.f3":"Travaux prioritaires classés",
-  "o2.n":"Complet","o2.d":"Diagnostic et plan de travaux chiffré","o2.f1":"Tout l'Essentiel","o2.f2":"Estimation par poste de travaux","o2.f3":"Aides et reste à charge",
+  "offers.tag":"Pour commencer","o.cta":"Commander","o1.n":"Essentiel","o1.d":"Le pré-audit complet pièce par pièce","o1.f1":"Rapport PDF de 20 pages","o1.f2":"Cartographie des déperditions","o1.f3":"Travaux prioritaires classés",
+  "o2.n":"Complet","o2.d":"Pré-audit et plan de travaux chiffré","o2.f1":"Tout l'Essentiel","o2.f2":"Estimation par poste de travaux","o2.f3":"Aides et reste à charge",
   "o3.n":"Premium","o3.d":"Accompagnement jusqu'à la fin des travaux","o3.f1":"Tout le Complet","o3.f2":"Visite technique sur site","o3.f3":"Suivi de chantier 6 mois",
   "sc.h":"Votre score énergétique en 30 secondes","sc.s":"Gratuit, sans inscription. Le résultat reste sur votre appareil.",
   "sc.t":"Type de bâtiment","sc.t1":"Maison individuelle","sc.t2":"Appartement","sc.t3":"Local professionnel",
@@ -223,11 +223,11 @@ var I18N = {
   "how.2t":"Recevez","how.2p":"Le score, les déperditions et le poste qui coûte le plus.",
   "how.3t":"Décidez","how.3p":"Travaux chiffrés, aides déduites, reste à charge réel.",
   "faq.h":"Questions fréquentes","faq.s":"Les réponses courtes, sans conditions cachées.",
-  "faq.1q":"Faut-il une visite ?","faq.1a":"Non. Le diagnostic se fait sur les informations que vous transmettez. La visite n'existe que dans la formule Premium.",
+  "faq.1q":"Faut-il une visite ?","faq.1a":"Non. Le pré-audit se fait sur les informations que vous transmettez. La visite n'existe que dans la formule Premium.",
   "faq.2q":"Combien de temps pour recevoir le rapport ?","faq.2a":"48 heures ouvrées après réception des informations, par email en PDF.",
   "faq.3q":"Les montants de travaux sont-ils fermes ?","faq.3a":"Non, ce sont des estimations de marché. Un devis d'entreprise reste nécessaire avant travaux.",
   "faq.4q":"Puis-je demander un remboursement ?","faq.4a":"Oui, tant que le rapport n'a pas été livré. Une fois le PDF envoyé, la prestation est exécutée.",
-  "ft.a":"diagnostic thermique assisté par IA","ft.b":"Les montants sont des estimations. Aucune donnée n'est envoyée sans votre accord.",
+  "ft.a":"pré-audit thermique assisté par IA","ft.b":"Les montants sont des estimations. Aucune donnée n'est envoyée sans votre accord.",
   "pay.off":"Lien de paiement non configuré pour cette formule.",
   "pay.go":"Ouverture du paiement sécurisé…" },
 
