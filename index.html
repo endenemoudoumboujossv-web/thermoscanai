@@ -96,7 +96,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
   <div class="stats">
     <div class="stat"><strong>48 h</strong><span data-i18n="stat.1">Délai de livraison</span></div>
-    <div class="stat"><strong>−32 %</strong><span data-i18n="stat.2">Économie moyenne constatée</span></div>
     <div class="stat"><strong>3</strong><span data-i18n="stat.3">Formules, sans abonnement</span></div>
     <div class="stat"><strong>4</strong><span data-i18n="stat.4">Langues de rapport</span></div>
   </div>
@@ -187,6 +186,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <footer><div class="wrap">
   <div>ThermoscanAI — <span data-i18n="ft.a">pré-audit thermique assisté par IA</span></div>
   <div data-i18n="ft.b">Les montants sont des estimations. Aucune donnée n'est envoyée sans votre accord.</div>
+  <div data-i18n="ft.c" style="flex-basis:100%">Pré-audit thermique assisté par IA. Ce n'est pas un diagnostic de performance énergétique (DPE) ni un audit énergétique réglementaire.</div>
 </div></footer>
 <div class="toast" id="toast"></div>
 
@@ -227,18 +227,18 @@ var I18N = {
   "faq.2q":"Combien de temps pour recevoir le rapport ?","faq.2a":"48 heures ouvrées après réception des informations, par email en PDF.",
   "faq.3q":"Les montants de travaux sont-ils fermes ?","faq.3a":"Non, ce sont des estimations de marché. Un devis d'entreprise reste nécessaire avant travaux.",
   "faq.4q":"Puis-je demander un remboursement ?","faq.4a":"Oui, tant que le rapport n'a pas été livré. Une fois le PDF envoyé, la prestation est exécutée.",
-  "ft.a":"pré-audit thermique assisté par IA","ft.b":"Les montants sont des estimations. Aucune donnée n'est envoyée sans votre accord.",
+  "ft.a":"pré-audit thermique assisté par IA","ft.b":"Les montants sont des estimations. Aucune donnée n'est envoyée sans votre accord.","ft.c":"Pré-audit thermique assisté par IA. Ce n'est pas un diagnostic de performance énergétique (DPE) ni un audit énergétique réglementaire.",
   "pay.off":"Lien de paiement non configuré pour cette formule.",
   "pay.go":"Ouverture du paiement sécurisé…" },
 
  en:{ "nav.offers":"Plans","nav.score":"Free score","nav.faq":"FAQ",
-  "hero.k":"AI-assisted thermal diagnosis","hero.h1":"Find out where your building loses money",
+  "hero.k":"AI-assisted thermal pre-audit","hero.h1":"Find out where your building loses money",
   "hero.s":"A costed report within 48 hours: heat losses, priority works, subsidies and payback.",
   "hero.cta1":"Get my free score","hero.cta2":"See the plans",
   "stat.1":"Delivery time","stat.2":"Average saving observed","stat.3":"Plans, no subscription","stat.4":"Report languages",
   "offers.h":"Three plans, one goal: decide fast","offers.s":"Pay online, report delivered by email. No subscription.","offers.note":"Secure payment by Stripe",
-  "offers.tag":"Most chosen","o.cta":"Order","o1.n":"Essential","o1.d":"The full room-by-room diagnosis","o1.f1":"20-page PDF report","o1.f2":"Heat-loss map","o1.f3":"Prioritised works list",
-  "o2.n":"Complete","o2.d":"Diagnosis and costed works plan","o2.f1":"Everything in Essential","o2.f2":"Cost estimate per work item","o2.f3":"Subsidies and net cost",
+  "offers.tag":"Most chosen","o.cta":"Order","o1.n":"Essential","o1.d":"The full room-by-room pre-audit","o1.f1":"20-page PDF report","o1.f2":"Heat-loss map","o1.f3":"Prioritised works list",
+  "o2.n":"Complete","o2.d":"Pre-audit and costed works plan","o2.f1":"Everything in Essential","o2.f2":"Cost estimate per work item","o2.f3":"Subsidies and net cost",
   "o3.n":"Premium","o3.d":"Support until the works are finished","o3.f1":"Everything in Complete","o3.f2":"On-site technical visit","o3.f3":"Six months of follow-up",
   "sc.h":"Your energy score in 30 seconds","sc.s":"Free, no sign-up. The result stays on your device.",
   "sc.t":"Building type","sc.t1":"Detached house","sc.t2":"Flat","sc.t3":"Commercial premises",
@@ -252,21 +252,21 @@ var I18N = {
   "how.2t":"Receive","how.2p":"The score, the losses and the costliest item.",
   "how.3t":"Decide","how.3p":"Costed works, subsidies deducted, real net cost.",
   "faq.h":"Frequently asked","faq.s":"Short answers, no hidden conditions.",
-  "faq.1q":"Is a visit required?","faq.1a":"No. The diagnosis is based on the information you provide. A visit exists only in the Premium plan.",
+  "faq.1q":"Is a visit required?","faq.1a":"No. The pre-audit is based on the information you provide. A visit exists only in the Premium plan.",
   "faq.2q":"How long until I get the report?","faq.2a":"48 working hours after receiving the information, by email in PDF.",
   "faq.3q":"Are the works amounts firm?","faq.3a":"No, they are market estimates. A contractor quote is still required before works.",
   "faq.4q":"Can I ask for a refund?","faq.4a":"Yes, as long as the report has not been delivered. Once the PDF is sent, the service is performed.",
-  "ft.a":"AI-assisted thermal diagnosis","ft.b":"Amounts are estimates. No data is sent without your consent.",
+  "ft.a":"AI-assisted thermal pre-audit","ft.b":"Amounts are estimates. No data is sent without your consent.","ft.c":"AI-assisted thermal pre-audit. This is not a diagnostic de performance énergétique (DPE) or a regulatory energy audit.",
   "pay.off":"Payment link not configured for this plan.","pay.go":"Opening secure payment…" },
 
  es:{ "nav.offers":"Ofertas","nav.score":"Puntuación gratis","nav.faq":"Preguntas",
-  "hero.k":"Diagnóstico térmico asistido por IA","hero.h1":"Descubra dónde pierde dinero su edificio",
+  "hero.k":"Preauditoría térmica asistida por IA","hero.h1":"Descubra dónde pierde dinero su edificio",
   "hero.s":"Un informe cifrado en 48 h: pérdidas, obras prioritarias, ayudas y retorno de la inversión.",
   "hero.cta1":"Obtener mi puntuación gratis","hero.cta2":"Ver las ofertas",
   "stat.1":"Plazo de entrega","stat.2":"Ahorro medio observado","stat.3":"Fórmulas, sin suscripción","stat.4":"Idiomas del informe",
   "offers.h":"Tres fórmulas, un objetivo: decidir rápido","offers.s":"Pago en línea, informe por email. Sin suscripción.","offers.note":"Pago seguro con Stripe",
-  "offers.tag":"La más elegida","o.cta":"Pedir","o1.n":"Esencial","o1.d":"El diagnóstico completo habitación por habitación","o1.f1":"Informe PDF de 20 páginas","o1.f2":"Mapa de pérdidas","o1.f3":"Obras prioritarias ordenadas",
-  "o2.n":"Completo","o2.d":"Diagnóstico y plan de obras cifrado","o2.f1":"Todo lo del Esencial","o2.f2":"Estimación por partida de obra","o2.f3":"Ayudas y coste restante",
+  "offers.tag":"La más elegida","o.cta":"Pedir","o1.n":"Esencial","o1.d":"La preauditoría completa habitación por habitación","o1.f1":"Informe PDF de 20 páginas","o1.f2":"Mapa de pérdidas","o1.f3":"Obras prioritarias ordenadas",
+  "o2.n":"Completo","o2.d":"Preauditoría y plan de obras cifrado","o2.f1":"Todo lo del Esencial","o2.f2":"Estimación por partida de obra","o2.f3":"Ayudas y coste restante",
   "o3.n":"Premium","o3.d":"Acompañamiento hasta el final de las obras","o3.f1":"Todo lo del Completo","o3.f2":"Visita técnica en obra","o3.f3":"Seguimiento de seis meses",
   "sc.h":"Su puntuación energética en 30 segundos","sc.s":"Gratis, sin registro. El resultado queda en su dispositivo.",
   "sc.t":"Tipo de edificio","sc.t1":"Casa individual","sc.t2":"Piso","sc.t3":"Local comercial",
@@ -280,15 +280,15 @@ var I18N = {
   "how.2t":"Reciba","how.2p":"La puntuación, las pérdidas y la partida más cara.",
   "how.3t":"Decida","how.3p":"Obras cifradas, ayudas descontadas, coste real.",
   "faq.h":"Preguntas frecuentes","faq.s":"Respuestas cortas, sin condiciones ocultas.",
-  "faq.1q":"¿Hace falta una visita?","faq.1a":"No. El diagnóstico se basa en la información que transmite. La visita solo existe en la fórmula Premium.",
+  "faq.1q":"¿Hace falta una visita?","faq.1a":"No. La preauditoría se basa en la información que transmite. La visita solo existe en la fórmula Premium.",
   "faq.2q":"¿Cuánto tarda el informe?","faq.2a":"48 horas laborables tras recibir la información, por email en PDF.",
   "faq.3q":"¿Los importes de obra son firmes?","faq.3a":"No, son estimaciones de mercado. Sigue siendo necesario un presupuesto de empresa.",
   "faq.4q":"¿Puedo pedir un reembolso?","faq.4a":"Sí, mientras el informe no se haya entregado. Una vez enviado el PDF, el servicio está prestado.",
-  "ft.a":"diagnóstico térmico asistido por IA","ft.b":"Los importes son estimaciones. Ningún dato se envía sin su acuerdo.",
+  "ft.a":"preauditoría térmica asistida por IA","ft.b":"Los importes son estimaciones. Ningún dato se envía sin su acuerdo.","ft.c":"Preauditoría térmica asistida por IA. No es un diagnostic de performance énergétique (DPE) ni una auditoría energética reglamentaria.",
   "pay.off":"Enlace de pago no configurado para esta fórmula.","pay.go":"Abriendo el pago seguro…" },
 
  ar:{ "nav.offers":"العروض","nav.score":"النتيجة المجانية","nav.faq":"الأسئلة",
-  "hero.k":"تشخيص حراري بمساعدة الذكاء الاصطناعي","hero.h1":"اعرف أين يخسر مبنيك المال",
+  "hero.k":"تدقيق حراري أولي بمساعدة الذكاء الاصطناعي","hero.h1":"اعرف أين يخسر مبنيك المال",
   "hero.s":"تقرير مرقّم خلال 48 ساعة: الفاقد الحراري، الأشغال ذات الأولوية، المساعدات، ومردودية الاستثمار.",
   "hero.cta1":"احصل على نتيجتي مجانًا","hero.cta2":"اطّلع على العروض",
   "stat.1":"مدة التسليم","stat.2":"متوسط التوفير الملاحظ","stat.3":"صيغ بدون اشتراك","stat.4":"لغات التقرير",
@@ -312,7 +312,7 @@ var I18N = {
   "faq.2q":"كم يستغرق التقرير؟","faq.2a":"48 ساعة عمل بعد استلام المعلومات، عبر البريد في ملف PDF.",
   "faq.3q":"هل مبالغ الأشغال نهائية؟","faq.3a":"لا، هي تقديرات سوقية. تبقى الحاجة إلى عرض سعر من مقاول.",
   "faq.4q":"هل يمكنني طلب استرجاع؟","faq.4a":"نعم، ما دام التقرير لم يُسلَّم. بعد إرسال الملف تُعدّ الخدمة منجزة.",
-  "ft.a":"تشخيص حراري بمساعدة الذكاء الاصطناعي","ft.b":"المبالغ تقديرية. لا تُرسل أي بيانات دون موافقتك.",
+  "ft.a":"تدقيق حراري أولي بمساعدة الذكاء الاصطناعي","ft.b":"المبالغ تقديرية. لا تُرسل أي بيانات دون موافقتك.","ft.c":"تدقيق حراري أولي بمساعدة الذكاء الاصطناعي. ليس تشخيصًا لأداء الطاقة (DPE) ولا تدقيقًا طاقيًا تنظيميًا.",
   "pay.off":"رابط الدفع غير مهيّأ لهذه الصيغة.","pay.go":"جارٍ فتح الدفع الآمن…" }
 };
 
