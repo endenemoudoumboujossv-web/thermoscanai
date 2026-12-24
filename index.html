@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="fr" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ThermoscanAI — diagnostic thermique par IA</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--ink:#0f1a26;--muted:#5d6b7a;--line:#e2e8ef;--bg:#f7f9fb;--card:#fff;--accent:#0b6b5b;--accent2:#0a5749;--gold:#c98a15;--cold:#1d4ed8}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55}
+html[dir="rtl"] body{font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:14px;height:62px}
+.logo{font-weight:800;letter-spacing:-.02em;font-size:17px;color:var(--accent);display:flex;align-items:center;gap:8px}
+.logo i{width:18px;height:18px;border-radius:5px;background:linear-gradient(135deg,var(--accent),#37c2a4);display:inline-block}
+nav{display:flex;gap:4px;margin-inline-start:12px}
+nav button{background:none;border:0;font:inherit;font-size:14px;color:var(--muted);padding:7px 10px;border-radius:8px;cursor:pointer}
+nav button:hover{background:#eef3f7;color:var(--ink)}
+.spacer{flex:1}
+.langs{display:flex;gap:4px}
+.langs button{border:1px solid var(--line);background:#fff;border-radius:7px;padding:5px 8px;font:inherit;font-size:12px;font-weight:700;color:var(--muted);cursor:pointer}
+.langs button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
+.hero{padding:54px 0 44px;background:radial-gradient(800px 380px at 88% -20%,rgba(11,107,91,.16),transparent 62%)}
+.hero .k{font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:800}
+.hero h1{font-size:clamp(28px,5vw,46px);line-height:1.1;letter-spacing:-.03em;margin:12px 0 14px;max-width:780px;font-weight:800}
+.hero p.s{font-size:17.5px;color:var(--muted);max-width:620px}
+.hero .row{display:flex;gap:10px;margin-top:24px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:10px;padding:13px 20px;font:inherit;font-weight:700;font-size:14.5px;cursor:pointer;transition:.15s;text-decoration:none}
+.btn.p{background:var(--accent);color:#fff}
+.btn.p:hover{background:var(--accent2)}
+.btn.g{background:#fff;color:var(--ink);border:1px solid var(--line)}
+.btn.g:hover{border-color:#c6d2de}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin-top:34px}
+.stat{background:#fff;border:1px solid var(--line);border-radius:12px;padding:15px}
+.stat strong{display:block;font-size:24px;font-weight:800;letter-spacing:-.03em}
+.stat span{font-size:12.5px;color:var(--muted)}
+section{padding:44px 0}
+h2{font-size:clamp(21px,3.4vw,28px);letter-spacing:-.025em;margin-bottom:6px}
+p.sub{color:var(--muted);margin-bottom:20px;font-size:15px}
+.offers{display:grid;grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:16px}
+.offer{background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px;display:flex;flex-direction:column}
+.offer.hl{border:2px solid var(--accent);box-shadow:0 12px 30px rgba(11,107,91,.1);position:relative}
+.offer.hl:after{content:attr(data-tag);position:absolute;top:-11px;inset-inline-start:18px;background:var(--accent);color:#fff;font-size:10.5px;font-weight:800;padding:3px 10px;border-radius:99px;letter-spacing:.04em}
+.offer h3{font-size:16px;margin-bottom:2px}
+.offer .pr{font-size:30px;font-weight:800;letter-spacing:-.03em;margin:8px 0 2px}
+.offer .pd{font-size:13px;color:var(--muted);margin-bottom:14px;min-height:36px}
+.offer ul{list-style:none;display:grid;gap:7px;font-size:13.5px;color:#3b4a5a;margin-bottom:18px}
+.offer li:before{content:"✓";color:var(--accent);font-weight:800;margin-inline-end:8px}
+.offer .btn{margin-top:auto}
+.paynote{font-size:11.5px;color:#9aa7b4;margin-top:8px;text-align:center}
+.score{background:#fff;border:1px solid var(--line);border-radius:16px;padding:22px;display:grid;grid-template-columns:1fr 260px;gap:22px}
+@media(max-width:760px){.score{grid-template-columns:1fr}}
+.f{margin-bottom:13px}
+label{display:block;font-size:13px;font-weight:700;color:#34424f;margin-bottom:5px}
+select,input{width:100%;font:inherit;font-size:15px;padding:11px 12px;border:1px solid var(--line);border-radius:9px;background:#fff}
+select:focus,input:focus{outline:2px solid var(--accent);border-color:transparent}
+.gauge{background:#f2f6f8;border-radius:14px;padding:18px;text-align:center;display:flex;flex-direction:column;justify-content:center}
+.gauge .v{font-size:46px;font-weight:800;letter-spacing:-.04em;color:var(--accent);line-height:1}
+.gauge .l{font-size:12px;color:var(--muted);margin-top:4px}
+.gauge .a{font-size:13px;margin-top:10px;color:#26343f}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.step{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}
+.step b{display:inline-flex;width:24px;height:24px;border-radius:7px;background:var(--accent);color:#fff;align-items:center;justify-content:center;font-size:12.5px;margin-bottom:9px}
+.step h4{font-size:14.5px;margin-bottom:3px}
+.step p{font-size:13px;color:var(--muted)}
+details{background:#fff;border:1px solid var(--line);border-radius:11px;padding:14px 16px;margin-bottom:9px}
+summary{cursor:pointer;font-weight:700;font-size:14.5px}
+details p{margin-top:8px;font-size:13.5px;color:var(--muted)}
+footer{background:#0f1a26;color:#93a5b6;padding:28px 0;font-size:12.5px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.toast{position:fixed;inset-inline:0;bottom:20px;margin:auto;width:max-content;max-width:90vw;background:#0f1a26;color:#fff;padding:12px 18px;border-radius:10px;font-size:13.5px;opacity:0;transition:.25s;z-index:99}
+.toast.on{opacity:1}
+</style>
+</head>
+<body>
+
+<header><div class="wrap">
+  <div class="logo"><i></i>ThermoscanAI</div>
+  <nav>
+    <button data-scroll="#offres" data-i18n="nav.offers">Offres</button>
+    <button data-scroll="#score" data-i18n="nav.score">Score gratuit</button>
+    <button data-scroll="#faq" data-i18n="nav.faq">Questions</button>
+  </nav>
+  <div class="spacer"></div>
+  <div class="langs" id="langs"></div>
+</div></header>
+
+<div class="hero"><div class="wrap">
+  <p class="k" data-i18n="hero.k">Diagnostic thermique assisté par IA</p>
+  <h1 data-i18n="hero.h1">Sachez où votre bâtiment perd de l'argent</h1>
+  <p class="s" data-i18n="hero.s">Un rapport chiffré sous 48 h : déperditions, travaux prioritaires, aides et retour sur investissement.</p>
+  <div class="row">
+    <a class="btn p" href="#score" data-i18n="hero.cta1">Obtenir mon score gratuit</a>
+    <a class="btn g" href="#offres" data-i18n="hero.cta2">Voir les offres</a>
+  </div>
+  <div class="stats">
+    <div class="stat"><strong>48 h</strong><span data-i18n="stat.1">Délai de livraison</span></div>
+    <div class="stat"><strong>−32 %</strong><span data-i18n="stat.2">Économie moyenne constatée</span></div>
+    <div class="stat"><strong>3</strong><span data-i18n="stat.3">Formules, sans abonnement</span></div>
+    <div class="stat"><strong>4</strong><span data-i18n="stat.4">Langues de rapport</span></div>
+  </div>
+</div></div>
+
+<section id="offres"><div class="wrap">
+  <h2 data-i18n="offers.h">Trois formules, un seul objectif : décider vite</h2>
+  <p class="sub" data-i18n="offers.s">Paiement en ligne, rapport livré par email. Aucun abonnement.</p>
+  <div class="offers">
+    <div class="offer">
+      <h3 data-i18n="o1.n">Essentiel</h3>
+      <div class="pr">199 €</div>
+      <div class="pd" data-i18n="o1.d">Le diagnostic complet pièce par pièce</div>
+      <ul>
+        <li data-i18n="o1.f1">Rapport PDF de 20 pages</li>
+        <li data-i18n="o1.f2">Cartographie des déperditions</li>
+        <li data-i18n="o1.f3">Travaux prioritaires classés</li>
+      </ul>
+      <button class="btn g" data-pay="essentiel" data-i18n="o.cta">Commander</button>
+    </div>
+    <div class="offer hl" data-tag="Le plus choisi">
+      <h3 data-i18n="o2.n">Complet</h3>
+      <div class="pr">349 €</div>
+      <div class="pd" data-i18n="o2.d">Diagnostic et plan de travaux chiffré</div>
+      <ul>
+        <li data-i18n="o2.f1">Tout l'Essentiel</li>
+        <li data-i18n="o2.f2">Estimation par poste de travaux</li>
+        <li data-i18n="o2.f3">Aides et reste à charge</li>
+      </ul>
+      <button class="btn p" data-pay="complet" data-i18n="o.cta">Commander</button>
+    </div>
+    <div class="offer">
+      <h3 data-i18n="o3.n">Premium</h3>
+      <div class="pr">599 €</div>
+      <div class="pd" data-i18n="o3.d">Accompagnement jusqu'à la fin des travaux</div>
+      <ul>
+        <li data-i18n="o3.f1">Tout le Complet</li>
+        <li data-i18n="o3.f2">Visite technique sur site</li>
+        <li data-i18n="o3.f3">Suivi de chantier 6 mois</li>
+      </ul>
+      <button class="btn g" data-pay="premium" data-i18n="o.cta">Commander</button>
+    </div>
+  </div>
+  <p class="paynote" data-i18n="offers.note">Paiement sécurisé par Stripe</p>
+</div></section>
+
+<section id="score"><div class="wrap">
+  <h2 data-i18n="sc.h">Votre score énergétique en 30 secondes</h2>
+  <p class="sub" data-i18n="sc.s">Gratuit, sans inscription. Le résultat reste sur votre appareil.</p>
+  <div class="score">
+    <div>
+      <div class="f"><label data-i18n="sc.t">Type de bâtiment</label>
+        <select id="fType"><option data-i18n="sc.t1">Maison individuelle</option><option data-i18n="sc.t2">Appartement</option><option data-i18n="sc.t3">Local professionnel</option></select></div>
+      <div class="f"><label data-i18n="sc.surf">Surface (m²)</label><input id="fSurf" type="number" min="10" max="5000" value="100"></div>
+      <div class="f"><label data-i18n="sc.heat">Chauffage</label>
+        <select id="fHeat"><option value="1" data-i18n="sc.h1">Pompe à chaleur</option><option value="2" data-i18n="sc.h2">Gaz</option><option value="3" data-i18n="sc.h3">Bois</option><option value="4" data-i18n="sc.h4">Électrique</option><option value="5" data-i18n="sc.h5">Fioul</option></select></div>
+      <div class="f"><label data-i18n="sc.year">Année de construction</label>
+        <select id="fYear"><option value="1">≥ 2012</option><option value="2">2000 – 2011</option><option value="3">1980 – 1999</option><option value="4">1948 – 1979</option><option value="5">&lt; 1948</option></select></div>
+      <button class="btn p" id="calc" data-i18n="sc.btn">Calculer mon score</button>
+    </div>
+    <div class="gauge">
+      <div class="v" id="gv">—</div>
+      <div class="l" data-i18n="sc.out">score sur 100</div>
+      <div class="a" id="ga" data-i18n="sc.wait">Renseignez les champs, puis calculez.</div>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <h2 data-i18n="how.h">Comment ça marche</h2>
+  <p class="sub" data-i18n="how.s">Trois étapes, aucune visite obligatoire.</p>
+  <div class="steps">
+    <div class="step"><b>1</b><h4 data-i18n="how.1t">Décrivez</h4><p data-i18n="how.1p">Type, surface, chauffage, année. Trente secondes.</p></div>
+    <div class="step"><b>2</b><h4 data-i18n="how.2t">Recevez</h4><p data-i18n="how.2p">Le score, les déperditions et le poste qui coûte le plus.</p></div>
+    <div class="step"><b>3</b><h4 data-i18n="how.3t">Décidez</h4><p data-i18n="how.3p">Travaux chiffrés, aides déduites, reste à charge réel.</p></div>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <h2 data-i18n="faq.h">Questions fréquentes</h2>
+  <p class="sub" data-i18n="faq.s">Les réponses courtes, sans conditions cachées.</p>
+  <details><summary data-i18n="faq.1q">Faut-il une visite ?</summary><p data-i18n="faq.1a">Non. Le diagnostic se fait sur les informations que vous transmettez. La visite n'existe que dans la formule Premium.</p></details>
+  <details><summary data-i18n="faq.2q">Combien de temps pour recevoir le rapport ?</summary><p data-i18n="faq.2a">48 heures ouvrées après réception des informations, par email en PDF.</p></details>
+  <details><summary data-i18n="faq.3q">Les montants de travaux sont-ils fermes ?</summary><p data-i18n="faq.3a">Non, ce sont des estimations de marché. Un devis d'entreprise reste nécessaire avant travaux.</p></details>
+  <details><summary data-i18n="faq.4q">Puis-je demander un remboursement ?</summary><p data-i18n="faq.4a">Oui, tant que le rapport n'a pas été livré. Une fois le PDF envoyé, la prestation est exécutée.</p></details>
+</div></section>
+
+<footer><div class="wrap">
+  <div>ThermoscanAI — <span data-i18n="ft.a">diagnostic thermique assisté par IA</span></div>
+  <div data-i18n="ft.b">Les montants sont des estimations. Aucune donnée n'est envoyée sans votre accord.</div>
+</div></footer>
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============================================================
+   PAIEMENT : collez vos trois liens Stripe ici, puis publiez.
+   Tant qu'un lien est vide, le bouton l'indique proprement.
+   ============================================================ */
+var STRIPE = {
+  essentiel: "https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05",
+  complet: "https://buy.stripe.com/6oUcN4etC0LY6Id74QeUU04",
+  premium: "https://buy.stripe.com/cNi9AS2KU7am3w1gFqeUU06"
+};
+
+var I18N = {
+ fr:{ "nav.offers":"Offres","nav.score":"Score gratuit","nav.faq":"Questions",
+  "hero.k":"Diagnostic thermique assisté par IA","hero.h1":"Sachez où votre bâtiment perd de l'argent",
+  "hero.s":"Un rapport chiffré sous 48 h : déperditions, travaux prioritaires, aides et retour sur investissement.",
+  "hero.cta1":"Obtenir mon score gratuit","hero.cta2":"Voir les offres",
+  "stat.1":"Délai de livraison","stat.2":"Économie moyenne constatée","stat.3":"Formules, sans abonnement","stat.4":"Langues de rapport",
+  "offers.h":"Trois formules, un seul objectif : décider vite","offers.s":"Paiement en ligne, rapport livré par email. Aucun abonnement.","offers.note":"Paiement sécurisé par Stripe",
+  "offers.tag":"Le plus choisi","o.cta":"Commander","o1.n":"Essentiel","o1.d":"Le diagnostic complet pièce par pièce","o1.f1":"Rapport PDF de 20 pages","o1.f2":"Cartographie des déperditions","o1.f3":"Travaux prioritaires classés",
+  "o2.n":"Complet","o2.d":"Diagnostic et plan de travaux chiffré","o2.f1":"Tout l'Essentiel","o2.f2":"Estimation par poste de travaux","o2.f3":"Aides et reste à charge",
+  "o3.n":"Premium","o3.d":"Accompagnement jusqu'à la fin des travaux","o3.f1":"Tout le Complet","o3.f2":"Visite technique sur site","o3.f3":"Suivi de chantier 6 mois",
+  "sc.h":"Votre score énergétique en 30 secondes","sc.s":"Gratuit, sans inscription. Le résultat reste sur votre appareil.",
+  "sc.t":"Type de bâtiment","sc.t1":"Maison individuelle","sc.t2":"Appartement","sc.t3":"Local professionnel",
+  "sc.surf":"Surface (m²)","sc.heat":"Chauffage","sc.h1":"Pompe à chaleur","sc.h2":"Gaz","sc.h3":"Bois","sc.h4":"Électrique","sc.h5":"Fioul",
+  "sc.year":"Année de construction","sc.btn":"Calculer mon score","sc.out":"score sur 100","sc.wait":"Renseignez les champs, puis calculez.",
+  "sc.a1":"Bâtiment performant : les marges de gain sont faibles, ciblez l'usage plutôt que l'enveloppe.",
+  "sc.a2":"Des pertes récupérables : l'isolation et le chauffage sont les deux postes à traiter.",
+  "sc.a3":"Potentiel élevé : un plan de travaux chiffré change la facture, pas seulement le confort.",
+  "how.h":"Comment ça marche","how.s":"Trois étapes, aucune visite obligatoire.",
+  "how.1t":"Décrivez","how.1p":"Type, surface, chauffage, année. Trente secondes.",
+  "how.2t":"Recevez","how.2p":"Le score, les déperditions et le poste qui coûte le plus.",
+  "how.3t":"Décidez","how.3p":"Travaux chiffrés, aides déduites, reste à charge réel.",
+  "faq.h":"Questions fréquentes","faq.s":"Les réponses courtes, sans conditions cachées.",
+  "faq.1q":"Faut-il une visite ?","faq.1a":"Non. Le diagnostic se fait sur les informations que vous transmettez. La visite n'existe que dans la formule Premium.",
+  "faq.2q":"Combien de temps pour recevoir le rapport ?","faq.2a":"48 heures ouvrées après réception des informations, par email en PDF.",
+  "faq.3q":"Les montants de travaux sont-ils fermes ?","faq.3a":"Non, ce sont des estimations de marché. Un devis d'entreprise reste nécessaire avant travaux.",
+  "faq.4q":"Puis-je demander un remboursement ?","faq.4a":"Oui, tant que le rapport n'a pas été livré. Une fois le PDF envoyé, la prestation est exécutée.",
+  "ft.a":"diagnostic thermique assisté par IA","ft.b":"Les montants sont des estimations. Aucune donnée n'est envoyée sans votre accord.",
+  "pay.off":"Lien de paiement non configuré pour cette formule.",
+  "pay.go":"Ouverture du paiement sécurisé…" },
+
+ en:{ "nav.offers":"Plans","nav.score":"Free score","nav.faq":"FAQ",
+  "hero.k":"AI-assisted thermal diagnosis","hero.h1":"Find out where your building loses money",
+  "hero.s":"A costed report within 48 hours: heat losses, priority works, subsidies and payback.",
+  "hero.cta1":"Get my free score","hero.cta2":"See the plans",
+  "stat.1":"Delivery time","stat.2":"Average saving observed","stat.3":"Plans, no subscription","stat.4":"Report languages",
+  "offers.h":"Three plans, one goal: decide fast","offers.s":"Pay online, report delivered by email. No subscription.","offers.note":"Secure payment by Stripe",
+  "offers.tag":"Most chosen","o.cta":"Order","o1.n":"Essential","o1.d":"The full room-by-room diagnosis","o1.f1":"20-page PDF report","o1.f2":"Heat-loss map","o1.f3":"Prioritised works list",
+  "o2.n":"Complete","o2.d":"Diagnosis and costed works plan","o2.f1":"Everything in Essential","o2.f2":"Cost estimate per work item","o2.f3":"Subsidies and net cost",
+  "o3.n":"Premium","o3.d":"Support until the works are finished","o3.f1":"Everything in Complete","o3.f2":"On-site technical visit","o3.f3":"Six months of follow-up",
+  "sc.h":"Your energy score in 30 seconds","sc.s":"Free, no sign-up. The result stays on your device.",
+  "sc.t":"Building type","sc.t1":"Detached house","sc.t2":"Flat","sc.t3":"Commercial premises",
+  "sc.surf":"Floor area (m²)","sc.heat":"Heating","sc.h1":"Heat pump","sc.h2":"Gas","sc.h3":"Wood","sc.h4":"Electric","sc.h5":"Oil",
+  "sc.year":"Year built","sc.btn":"Calculate my score","sc.out":"score out of 100","sc.wait":"Fill in the fields, then calculate.",
+  "sc.a1":"Efficient building: little headroom, focus on usage rather than the envelope.",
+  "sc.a2":"Recoverable losses: insulation and heating are the two items to address.",
+  "sc.a3":"High potential: a costed works plan changes the bill, not just comfort.",
+  "how.h":"How it works","how.s":"Three steps, no visit required.",
+  "how.1t":"Describe","how.1p":"Type, area, heating, year. Thirty seconds.",
+  "how.2t":"Receive","how.2p":"The score, the losses and the costliest item.",
+  "how.3t":"Decide","how.3p":"Costed works, subsidies deducted, real net cost.",
+  "faq.h":"Frequently asked","faq.s":"Short answers, no hidden conditions.",
+  "faq.1q":"Is a visit required?","faq.1a":"No. The diagnosis is based on the information you provide. A visit exists only in the Premium plan.",
+  "faq.2q":"How long until I get the report?","faq.2a":"48 working hours after receiving the information, by email in PDF.",
+  "faq.3q":"Are the works amounts firm?","faq.3a":"No, they are market estimates. A contractor quote is still required before works.",
+  "faq.4q":"Can I ask for a refund?","faq.4a":"Yes, as long as the report has not been delivered. Once the PDF is sent, the service is performed.",
+  "ft.a":"AI-assisted thermal diagnosis","ft.b":"Amounts are estimates. No data is sent without your consent.",
+  "pay.off":"Payment link not configured for this plan.","pay.go":"Opening secure payment…" },
+
+ es:{ "nav.offers":"Ofertas","nav.score":"Puntuación gratis","nav.faq":"Preguntas",
+  "hero.k":"Diagnóstico térmico asistido por IA","hero.h1":"Descubra dónde pierde dinero su edificio",
+  "hero.s":"Un informe cifrado en 48 h: pérdidas, obras prioritarias, ayudas y retorno de la inversión.",
+  "hero.cta1":"Obtener mi puntuación gratis","hero.cta2":"Ver las ofertas",
+  "stat.1":"Plazo de entrega","stat.2":"Ahorro medio observado","stat.3":"Fórmulas, sin suscripción","stat.4":"Idiomas del informe",
+  "offers.h":"Tres fórmulas, un objetivo: decidir rápido","offers.s":"Pago en línea, informe por email. Sin suscripción.","offers.note":"Pago seguro con Stripe",
+  "offers.tag":"La más elegida","o.cta":"Pedir","o1.n":"Esencial","o1.d":"El diagnóstico completo habitación por habitación","o1.f1":"Informe PDF de 20 páginas","o1.f2":"Mapa de pérdidas","o1.f3":"Obras prioritarias ordenadas",
+  "o2.n":"Completo","o2.d":"Diagnóstico y plan de obras cifrado","o2.f1":"Todo lo del Esencial","o2.f2":"Estimación por partida de obra","o2.f3":"Ayudas y coste restante",
+  "o3.n":"Premium","o3.d":"Acompañamiento hasta el final de las obras","o3.f1":"Todo lo del Completo","o3.f2":"Visita técnica en obra","o3.f3":"Seguimiento de seis meses",
+  "sc.h":"Su puntuación energética en 30 segundos","sc.s":"Gratis, sin registro. El resultado queda en su dispositivo.",
+  "sc.t":"Tipo de edificio","sc.t1":"Casa individual","sc.t2":"Piso","sc.t3":"Local comercial",
+  "sc.surf":"Superficie (m²)","sc.heat":"Calefacción","sc.h1":"Bomba de calor","sc.h2":"Gas","sc.h3":"Leña","sc.h4":"Eléctrica","sc.h5":"Gasóleo",
+  "sc.year":"Año de construcción","sc.btn":"Calcular mi puntuación","sc.out":"puntos sobre 100","sc.wait":"Rellene los campos y calcule.",
+  "sc.a1":"Edificio eficiente: poco margen, céntrese en el uso más que en la envolvente.",
+  "sc.a2":"Pérdidas recuperables: aislamiento y calefacción son las dos partidas a tratar.",
+  "sc.a3":"Potencial alto: un plan de obras cifrado cambia la factura, no solo el confort.",
+  "how.h":"Cómo funciona","how.s":"Tres pasos, sin visita obligatoria.",
+  "how.1t":"Describa","how.1p":"Tipo, superficie, calefacción, año. Treinta segundos.",
+  "how.2t":"Reciba","how.2p":"La puntuación, las pérdidas y la partida más cara.",
+  "how.3t":"Decida","how.3p":"Obras cifradas, ayudas descontadas, coste real.",
+  "faq.h":"Preguntas frecuentes","faq.s":"Respuestas cortas, sin condiciones ocultas.",
+  "faq.1q":"¿Hace falta una visita?","faq.1a":"No. El diagnóstico se basa en la información que transmite. La visita solo existe en la fórmula Premium.",
+  "faq.2q":"¿Cuánto tarda el informe?","faq.2a":"48 horas laborables tras recibir la información, por email en PDF.",
+  "faq.3q":"¿Los importes de obra son firmes?","faq.3a":"No, son estimaciones de mercado. Sigue siendo necesario un presupuesto de empresa.",
+  "faq.4q":"¿Puedo pedir un reembolso?","faq.4a":"Sí, mientras el informe no se haya entregado. Una vez enviado el PDF, el servicio está prestado.",
+  "ft.a":"diagnóstico térmico asistido por IA","ft.b":"Los importes son estimaciones. Ningún dato se envía sin su acuerdo.",
+  "pay.off":"Enlace de pago no configurado para esta fórmula.","pay.go":"Abriendo el pago seguro…" },
+
+ ar:{ "nav.offers":"العروض","nav.score":"النتيجة المجانية","nav.faq":"الأسئلة",
+  "hero.k":"تشخيص حراري بمساعدة الذكاء الاصطناعي","hero.h1":"اعرف أين يخسر مبنيك المال",
+  "hero.s":"تقرير مرقّم خلال 48 ساعة: الفاقد الحراري، الأشغال ذات الأولوية، المساعدات، ومردودية الاستثمار.",
+  "hero.cta1":"احصل على نتيجتي مجانًا","hero.cta2":"اطّلع على العروض",
+  "stat.1":"مدة التسليم","stat.2":"متوسط التوفير الملاحظ","stat.3":"صيغ بدون اشتراك","stat.4":"لغات التقرير",
+  "offers.h":"ثلاث صيغ وهدف واحد: القرار السريع","offers.s":"دفع إلكتروني وتقرير بالبريد. بدون اشتراك.","offers.note":"دفع آمن عبر Stripe",
+  "offers.tag":"الأكثر اختيارًا","o.cta":"اطلب","o1.n":"الأساسية","o1.d":"التشخيص الكامل غرفة بغرفة","o1.f1":"تقرير PDF من 20 صفحة","o1.f2":"خريطة الفاقد الحراري","o1.f3":"الأشغال ذات الأولوية",
+  "o2.n":"الكاملة","o2.d":"تشخيص ومخطط أشغال مرقّم","o2.f1":"كل ما في الأساسية","o2.f2":"تقدير لكل بند من الأشغال","o2.f3":"المساعدات والكلفة المتبقية",
+  "o3.n":"الممتازة","o3.d":"مواكبة حتى نهاية الأشغال","o3.f1":"كل ما في الكاملة","o3.f2":"زيارة تقنية في الموقع","o3.f3":"متابعة لستة أشهر",
+  "sc.h":"نتيجتك الطاقية في 30 ثانية","sc.s":"مجانًا وبدون تسجيل. النتيجة تبقى على جهازك.",
+  "sc.t":"نوع المبنى","sc.t1":"منزل مستقل","sc.t2":"شقة","sc.t3":"محل تجاري",
+  "sc.surf":"المساحة (م²)","sc.heat":"التدفئة","sc.h1":"مضخة حرارية","sc.h2":"غاز","sc.h3":"خشب","sc.h4":"كهرباء","sc.h5":"فيول",
+  "sc.year":"سنة البناء","sc.btn":"احسب نتيجتي","sc.out":"من 100","sc.wait":"املأ الحقول ثم احسب.",
+  "sc.a1":"مبنى جيد الأداء: الهوامش ضعيفة، ركّز على الاستعمال لا على الغلاف.",
+  "sc.a2":"فاقد قابل للاسترجاع: العزل والتدفئة هما البندان الأساسيان.",
+  "sc.a3":"إمكان كبير: مخطط أشغال مرقّم يغيّر الفاتورة وليس الراحة فقط.",
+  "how.h":"كيف يعمل","how.s":"ثلاث خطوات، دون زيارة إلزامية.",
+  "how.1t":"صِف","how.1p":"النوع، المساحة، التدفئة، السنة. ثلاثون ثانية.",
+  "how.2t":"استلم","how.2p":"النتيجة، الفاقد، والبند الأكثر كلفة.",
+  "how.3t":"قرّر","how.3p":"أشغال مرقّمة، مساعدات مخصومة، كلفة حقيقية.",
+  "faq.h":"الأسئلة الشائعة","faq.s":"أجوبة قصيرة بدون شروط خفية.",
+  "faq.1q":"هل الزيارة ضرورية؟","faq.1a":"لا. التشخيص يعتمد على المعلومات التي ترسلها. الزيارة موجودة فقط في الصيغة الممتازة.",
+  "faq.2q":"كم يستغرق التقرير؟","faq.2a":"48 ساعة عمل بعد استلام المعلومات، عبر البريد في ملف PDF.",
+  "faq.3q":"هل مبالغ الأشغال نهائية؟","faq.3a":"لا، هي تقديرات سوقية. تبقى الحاجة إلى عرض سعر من مقاول.",
+  "faq.4q":"هل يمكنني طلب استرجاع؟","faq.4a":"نعم، ما دام التقرير لم يُسلَّم. بعد إرسال الملف تُعدّ الخدمة منجزة.",
+  "ft.a":"تشخيص حراري بمساعدة الذكاء الاصطناعي","ft.b":"المبالغ تقديرية. لا تُرسل أي بيانات دون موافقتك.",
+  "pay.off":"رابط الدفع غير مهيّأ لهذه الصيغة.","pay.go":"جارٍ فتح الدفع الآمن…" }
+};
+
+var LANGS=[["fr","FR"],["en","EN"],["es","ES"],["ar","AR"]];
+var lang="fr";
+
+function setLang(l){
+  lang=l; var d=I18N[l]||I18N.fr;
+  document.documentElement.lang=l;
+  document.documentElement.dir=(l==="ar")?"rtl":"ltr";
+  document.querySelectorAll("[data-i18n]").forEach(function(el){
+    var k=el.getAttribute("data-i18n");
+    if(d[k]) el.textContent=d[k];
+  });
+  document.querySelectorAll("#langs button").forEach(function(b){b.classList.toggle("on",b.dataset.lang===l);});
+  var tg=document.querySelector(".offer.hl");if(tg&&d["offers.tag"])tg.setAttribute("data-tag",d["offers.tag"]);
+  try{localStorage.setItem("ts_lang",l);}catch(e){}
+  document.getElementById("ga").textContent=d["sc.wait"];
+  document.getElementById("gv").textContent="—";
+}
+(function(){
+  var box=document.getElementById("langs");
+  LANGS.forEach(function(p){
+    var b=document.createElement("button");b.textContent=p[1];b.dataset.lang=p[0];
+    b.addEventListener("click",function(){setLang(p[0]);});
+    box.appendChild(b);
+  });
+  var saved=null; try{saved=localStorage.getItem("ts_lang");}catch(e){}
+  setLang(saved&&I18N[saved]?saved:"fr");
+})();
+
+document.querySelectorAll("[data-scroll]").forEach(function(b){
+  b.addEventListener("click",function(){var t=document.querySelector(b.dataset.scroll);if(t)t.scrollIntoView({behavior:"smooth"});});
+});
+
+/* score */
+document.getElementById("calc").addEventListener("click",function(){
+  var d=I18N[lang];
+  var heat=Number(document.getElementById("fHeat").value);
+  var year=Number(document.getElementById("fYear").value);
+  var surf=Math.max(10,Number(document.getElementById("fSurf").value)||100);
+  var base=100;
+  base-=(heat-1)*7;
+  base-=(year-1)*6;
+  if(surf>180) base-=4;
+  if(surf>400) base-=4;
+  var score=Math.max(12,Math.min(96,Math.round(base)));
+  document.getElementById("gv").textContent=score;
+  var a=score>=70?d["sc.a1"]:(score>=45?d["sc.a2"]:d["sc.a3"]);
+  document.getElementById("ga").textContent=a;
+});
+
+/* paiement */
+function toast(m){var t=document.getElementById("toast");t.textContent=m;t.classList.add("on");setTimeout(function(){t.classList.remove("on");},2600);}
+document.querySelectorAll("[data-pay]").forEach(function(b){
+  b.addEventListener("click",function(){
+    var key=b.dataset.pay, url=STRIPE[key], d=I18N[lang];
+    if(!url){ toast(d["pay.off"]); return; }
+    toast(d["pay.go"]);
+    window.location.href=url;
+  });
+});
+</script>
+</body>
+</html>
