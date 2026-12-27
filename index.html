@@ -9,11 +9,11 @@
 <meta name="theme-color" content="#0b6b5b">
 <meta property="og:type" content="website">
 <meta property="og:title" content="ThermoScanAI — pré-audit thermique assisté par IA">
-<meta property="og:description" content="Pré-audit thermique assisté par IA. Ce n’est pas un diagnostic de performance énergétique (DPE) ni un audit énergétique réglementaire.">
+<meta property="og:description" content="Pré-audit thermique assisté par IA et registre de 179 outils pour la rénovation énergétique et le BTP. Ce n’est pas un DPE ni un audit réglementaire.">
 <meta property="og:url" content="https://endenemoudoumboujossv-web.github.io/thermoscanai/">
 <meta property="og:image" content="https://endenemoudoumboujossv-web.github.io/thermoscanai/icon-512.png">
 <meta name="twitter:card" content="summary">
-<title>ThermoScanAI — pré-audit thermique assisté par IA</title>
+<title>ThermoScanAI — pré-audit thermique assisté par IA et registre technique BTP</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{--ink:#0f1a26;--muted:#5d6b7a;--line:#e2e8ef;--bg:#f7f9fb;--card:#fff;--accent:#0b6b5b;--accent2:#0a5749;--gold:#c98a15;--cold:#1d4ed8}
@@ -23,7 +23,7 @@ html[dir="rtl"] body{font-family:"Segoe UI",Tahoma,Arial,sans-serif}
 header{position:sticky;top:0;z-index:40;background:rgba(255,255,255,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 header .wrap{display:flex;align-items:center;gap:14px;height:62px}
 .logo{font-weight:800;letter-spacing:-.02em;font-size:17px;color:var(--accent);display:flex;align-items:center;gap:8px}
-.logo i{width:22px;height:22px;border-radius:6px;background:url('icon-192.png') center/cover no-repeat;display:inline-block}
+.logo i{width:30px;height:30px;border-radius:8px;background:url('icon-192.png') center/cover no-repeat;display:inline-block;box-shadow:0 3px 10px rgba(15,26,38,.18)}
 nav{display:flex;gap:4px;margin-inline-start:12px}
 nav button{background:none;border:0;font:inherit;font-size:14px;color:var(--muted);padding:7px 10px;border-radius:8px;cursor:pointer}
 nav button:hover{background:#eef3f7;color:var(--ink)}
@@ -83,15 +83,37 @@ footer{background:#0f1a26;color:#93a5b6;padding:28px 0;font-size:12.5px}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 .toast{position:fixed;inset-inline:0;bottom:20px;margin:auto;width:max-content;max-width:90vw;background:#0f1a26;color:#fff;padding:12px 18px;border-radius:10px;font-size:13.5px;opacity:0;transition:.25s;z-index:99}
 .toast.on{opacity:1}
+.ts-logo img{display:block;width:160px;height:160px;object-fit:cover;border-radius:22px;margin-bottom:18px;box-shadow:0 18px 46px rgba(15,26,38,.2)}
+#outils{padding:48px 0;background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.ts-reghead{display:flex;justify-content:space-between;gap:18px;align-items:flex-start;flex-wrap:wrap}
+.ts-kicker{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:800;margin-bottom:6px}
+.ts-count{font-size:12px;font-weight:800;color:var(--accent);background:#e8f5f1;border:1px solid #b8dfd3;padding:6px 11px;border-radius:99px;white-space:nowrap}
+.ts-toolbar{display:grid;grid-template-columns:1.6fr repeat(3,1fr);gap:10px;margin:18px 0 8px}
+.ts-toolbar input,.ts-toolbar select{width:100%;border:1px solid var(--line);border-radius:10px;padding:10px 12px;background:var(--bg);color:var(--ink);font:inherit;font-size:14px}
+.ts-meta{font-size:12.5px;color:var(--muted);margin:6px 0 14px}
+.ts-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:12px}
+.ts-card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:15px;display:flex;flex-direction:column;gap:6px}
+.ts-card.ts-integrated{border-color:rgba(11,107,91,.42);background:linear-gradient(180deg,#f3fbf8,#fff)}
+.ts-card h3{font-size:15px;line-height:1.3;margin:0}
+.ts-family{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:var(--accent);font-weight:800}
+.ts-card p{font-size:13px;color:var(--muted);margin:0}
+.ts-tags{display:flex;gap:6px;flex-wrap:wrap}
+.ts-tag{font-size:10px;font-weight:800;padding:3px 7px;border-radius:99px;background:#eef3f7;border:1px solid var(--line);color:var(--muted)}
+.ts-tag.ok{color:var(--accent);border-color:#b8dfd3;background:#e8f5f1}.ts-tag.warn{color:#8a5a00;border-color:#eed49a;background:#fff7e3}
+.ts-link{border-top:1px solid var(--line);padding-top:7px;margin-top:auto;font-size:11.5px;color:#455366}
+.ts-note{font-size:12px;color:var(--muted);margin-top:14px;line-height:1.55}
+.ts-cta{display:inline-flex;margin-top:12px}
+@media(max-width:720px){.ts-toolbar{grid-template-columns:1fr 1fr}.ts-logo img{width:128px;height:128px}}
 </style>
 </head>
 <body>
 
 <header><div class="wrap">
-  <div class="logo"><i></i>ThermoscanAI</div>
+  <div class="logo"><i></i>ThermoScanAI</div>
   <nav>
     <button data-scroll="#offres" data-i18n="nav.offers">Offres</button>
     <button data-scroll="#score" data-i18n="nav.score">Score gratuit</button>
+    <button data-scroll="#outils" id="navTools">Outils</button>
     <button data-scroll="#faq" data-i18n="nav.faq">Questions</button>
   </nav>
   <div class="spacer"></div>
@@ -99,6 +121,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 </div></header>
 
 <div class="hero"><div class="wrap">
+  <div class="ts-logo"><img src="logo-officiel.png" alt="Logo officiel ThermoScanAI - pré-audit thermique assisté par IA"></div>
   <p class="k" data-i18n="hero.k">Pré-audit thermique assisté par IA</p>
   <h1 data-i18n="hero.h1">Identifiez les déperditions thermiques de votre bâtiment</h1>
   <p class="s" data-i18n="hero.s">Un rapport chiffré sous 48 h ouvrées après réception des informations : déperditions, travaux prioritaires, aides et reste à charge estimatifs.</p>
@@ -187,6 +210,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   </div>
 </div></section>
 
+<section id="outils"><div class="wrap">
+<div class="ts-reghead"><div><p class="ts-kicker" id="tsKicker">Registre technique</p><h2 id="tsTitle">Registre technique - rénovation énergétique et BTP</h2><p class="sub" id="tsSub">Appareils de mesure, équipements de chantier, méthodes, logiciels BIM et outils IA.</p><a class="btn g ts-cta" id="tsCta" href="https://endenemoudoumboujossv-web.github.io/thermoscanai-pro-bim/">Ouvrir le cockpit ThermoScanAI PRO BIM</a></div><span class="ts-count" id="tsCount">Registre</span></div>
+<div class="ts-toolbar"><input id="tsSearch" type="search" placeholder="Rechercher : thermique, humidité, PAC, BIM..." aria-label="Rechercher un outil"><select id="tsFamily" aria-label="Famille"></select><select id="tsPhase" aria-label="Phase"></select><select id="tsType" aria-label="Type"></select></div>
+<div class="ts-meta" id="tsMeta">Chargement du registre...</div>
+<div class="ts-grid" id="tsGrid"></div>
+<p class="ts-note" id="tsNote">Transparence : les fiches « Intégré au cockpit » sont exécutées par le moteur déterministe. Les appareils sont des moyens de mission à mobiliser sur site et ne sont pas fournis. Les IA externes sont référencées mais non branchées.</p>
+</div></section>
 <section id="faq"><div class="wrap">
   <h2 data-i18n="faq.h">Questions fréquentes</h2>
   <p class="sub" data-i18n="faq.s">Les réponses courtes, sans conditions cachées.</p>
@@ -388,6 +418,18 @@ document.querySelectorAll("[data-pay]").forEach(function(b){
     window.location.href=url;
   });
 });
+</script>
+<script type="module">
+import { TOOL_COUNTS, TOOL_FAMILIES, TOOL_PHASES, TOOL_TYPES, filterTools } from './tools.js';
+const $=id=>document.getElementById(id), esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const NAMES={cadreur:'Cadreur de mission',collecteur:'Collecteur de données',qualificateur:'Qualificateur de données',geometre:'Géomètre des surfaces',verificateur:'Vérificateur de cohérence',murs:'Murs',toiture:'Toiture',menuiseries:'Menuiseries',plancher:'Plancher bas',ponts:'Ponts thermiques',etancheite:'Étanchéité à l air',ventilation:'Ventilation',chauffage:'Chauffage',ecs:'Eau chaude sanitaire',eclairage:'Éclairage',enr:'Énergies renouvelables',aides:'Aides',couts:'Coûts',carbone:'Carbone',reglementation:'Réglementation',risques:'Risques',planificateur:'Planificateur',priorisateur:'Priorisateur',redacteur:'Rédacteur',controle:'Contrôleur qualité'};
+const LAB={fr:{k:'Registre technique',t:TOOL_COUNTS.total+' outils - rénovation énergétique et BTP',s:'Appareils de mesure, équipements de chantier, méthodes, logiciels BIM et outils IA référencés.',cta:'Ouvrir le cockpit ThermoScanAI PRO BIM',fa:'Toutes les familles',ph:'Toutes les phases',ty:'Tous les types',q:'Rechercher : thermique, humidité, PAC, BIM...',note:'Transparence : les fiches « Intégré au cockpit » sont exécutées par le moteur déterministe. Les appareils sont des moyens de mission à mobiliser sur site et ne sont pas fournis. Les IA externes sont référencées mais non branchées.'},en:{k:'Technical register',t:TOOL_COUNTS.total+' tools - energy renovation and construction',s:'Measurement instruments, site equipment, methods, BIM software and AI tools referenced.',cta:'Open the ThermoScanAI PRO BIM cockpit',fa:'All families',ph:'All phases',ty:'All types',q:'Search: thermal, moisture, heat pump, BIM...',note:'Transparency: Integrated entries are executed by the deterministic engine. Instruments are field resources, not supplied equipment. External AI tools are referenced but not connected.'},es:{k:'Registro técnico',t:TOOL_COUNTS.total+' herramientas - rehabilitación energética y construcción',s:'Instrumentos de medida, equipos de obra, métodos, software BIM y herramientas de IA referenciadas.',cta:'Abrir el cockpit ThermoScanAI PRO BIM',fa:'Todas las familias',ph:'Todas las fases',ty:'Todos los tipos',q:'Buscar: térmica, humedad, bomba de calor, BIM...',note:'Transparencia: las fichas Integrado se ejecutan en el motor determinista. Los aparatos son medios de misión y no se suministran. Las IA externas están referenciadas pero no conectadas.'}};
+let lang='fr';
+function setLabels(){const l=LAB[lang]?lang:'en',d=LAB[l]; $('tsKicker').textContent=d.k;$('tsTitle').textContent=d.t;$('tsSub').textContent=d.s;$('tsCta').textContent=d.cta;$('tsSearch').placeholder=d.q;$('tsNote').textContent=d.note;$('tsFamily').options[0].textContent=d.fa;$('tsPhase').options[0].textContent=d.ph;$('tsType').options[0].textContent=d.ty;document.getElementById('navTools').textContent=l==='fr'?'Outils':l==='es'?'Herramientas':'Tools';$('tsCount').textContent=TOOL_COUNTS.total+' · '+TOOL_COUNTS.families;}
+function fill(id,all){const el=$(id); el.innerHTML='<option value="">'+esc(all)+'</option>'+TOOL_FAMILIES.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join(''); if(id==='tsPhase')el.innerHTML='<option value="">'+esc(all)+'</option>'+TOOL_PHASES.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join(''); if(id==='tsType')el.innerHTML='<option value="">'+esc(all)+'</option>'+TOOL_TYPES.map(v=>'<option value="'+esc(v)+'">'+esc(v)+'</option>').join('');}
+function render(){const list=filterTools({q:$('tsSearch').value,family:$('tsFamily').value,phase:$('tsPhase').value,type:$('tsType').value}); $('tsMeta').textContent=list.length+' / '+TOOL_COUNTS.total+' outils · '+TOOL_COUNTS.families+' familles · '+TOOL_COUNTS.integrated+' modules intégrés · '+TOOL_COUNTS.externalAI+' IA externes non branchées'; $('tsGrid').innerHTML=list.length?list.map(t=>{const badge=t.integrated?'<span class="ts-tag ok">Intégré au cockpit</span>':t.type==='IA externe'?'<span class="ts-tag warn">IA externe - non branchée</span>':'<span class="ts-tag">'+esc(t.type)+'</span>';return '<article class="ts-card'+(t.integrated?' ts-integrated':'')+'"><div class="ts-tags">'+badge+'<span class="ts-tag">'+esc(t.phase)+'</span></div><h3>'+esc(t.name)+'</h3><div class="ts-family">'+esc(t.family)+'</div><p>'+esc(t.usage)+'</p><div class="ts-link">'+(t.agent?'Agent lié : '+esc(NAMES[t.agent]||t.agent):'Sans traitement automatique dans le cockpit actuel')+'</div></article>';}).join(''):'<p class="sub">Aucun outil ne correspond à ces filtres.</p>';}
+function init(){fill('tsFamily','Toutes les familles');fill('tsPhase','Toutes les phases');fill('tsType','Tous les types');['tsSearch','tsFamily','tsPhase','tsType'].forEach(id=>$(id).addEventListener(id==='tsSearch'?'input':'change',render));document.getElementById('langs').addEventListener('click',()=>setTimeout(()=>{lang=document.documentElement.lang||'fr';setLabels();},0));lang=document.documentElement.lang||'fr';setLabels();$('tsCount').textContent=TOOL_COUNTS.total+' · '+TOOL_COUNTS.families;$('tsCount').title=TOOL_COUNTS.integrated+' modules intégrés, '+TOOL_COUNTS.externalAI+' IA externes non branchées';render();}
+init();
 </script>
 </body>
 </html>
