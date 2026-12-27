@@ -100,8 +100,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 
 <div class="hero"><div class="wrap">
   <p class="k" data-i18n="hero.k">Pré-audit thermique assisté par IA</p>
-  <h1 data-i18n="hero.h1">Sachez où votre bâtiment perd de l'argent</h1>
-  <p class="s" data-i18n="hero.s">Un rapport chiffré sous 48 h : déperditions, travaux prioritaires, aides et retour sur investissement.</p>
+  <h1 data-i18n="hero.h1">Identifiez les déperditions thermiques de votre bâtiment</h1>
+  <p class="s" data-i18n="hero.s">Un rapport chiffré sous 48 h ouvrées après réception des informations : déperditions, travaux prioritaires, aides et reste à charge estimatifs.</p>
   <div class="row">
     <a class="btn p" href="#score" data-i18n="hero.cta1">Obtenir mon score gratuit</a>
     <a class="btn g" href="#offres" data-i18n="hero.cta2">Voir les offres</a>
@@ -121,7 +121,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="offer">
       <h3 data-i18n="o1.n">Essentiel</h3>
       <div class="pr">199 €</div>
-      <div class="pd" data-i18n="o1.d">Le pré-audit complet pièce par pièce</div>
+      <div class="pd" data-i18n="o1.d">Pré-audit thermique détaillé pièce par pièce</div>
       <ul>
         <li data-i18n="o1.f1">Rapport PDF de 20 pages</li>
         <li data-i18n="o1.f2">Cartographie des déperditions</li>
@@ -132,7 +132,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="offer hl" data-tag="Pour commencer">
       <h3 data-i18n="o2.n">Complet</h3>
       <div class="pr">349 €</div>
-      <div class="pd" data-i18n="o2.d">Pré-audit et plan de travaux chiffré</div>
+      <div class="pd" data-i18n="o2.d">Pré-audit et plan de travaux estimatif</div>
       <ul>
         <li data-i18n="o2.f1">Tout l'Essentiel</li>
         <li data-i18n="o2.f2">Estimation par poste de travaux</li>
@@ -143,7 +143,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     <div class="offer">
       <h3 data-i18n="o3.n">Premium</h3>
       <div class="pr">599 €</div>
-      <div class="pd" data-i18n="o3.d">Accompagnement jusqu'à la fin des travaux</div>
+      <div class="pd" data-i18n="o3.d">Visite technique et suivi de chantier 6 mois</div>
       <ul>
         <li data-i18n="o3.f1">Tout le Complet</li>
         <li data-i18n="o3.f2">Visite technique sur site</li>
@@ -183,7 +183,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
   <div class="steps">
     <div class="step"><b>1</b><h4 data-i18n="how.1t">Décrivez</h4><p data-i18n="how.1p">Type, surface, chauffage, année. Trente secondes.</p></div>
     <div class="step"><b>2</b><h4 data-i18n="how.2t">Recevez</h4><p data-i18n="how.2p">Le score, les déperditions et le poste qui coûte le plus.</p></div>
-    <div class="step"><b>3</b><h4 data-i18n="how.3t">Décidez</h4><p data-i18n="how.3p">Travaux chiffrés, aides déduites, reste à charge réel.</p></div>
+    <div class="step"><b>3</b><h4 data-i18n="how.3t">Décidez</h4><p data-i18n="how.3p">Travaux chiffrés et reste à charge estimatif après déduction des aides.</p></div>
   </div>
 </div></section>
 
@@ -216,25 +216,25 @@ var STRIPE = {
 
 var I18N = {
  fr:{ "nav.offers":"Offres","nav.score":"Score gratuit","nav.faq":"Questions",
-  "hero.k":"Pré-audit thermique assisté par IA","hero.h1":"Sachez où votre bâtiment perd de l'argent",
-  "hero.s":"Un rapport chiffré sous 48 h : déperditions, travaux prioritaires, aides et retour sur investissement.",
+  "hero.k":"Pré-audit thermique assisté par IA","hero.h1":"Identifiez les déperditions thermiques de votre bâtiment",
+  "hero.s":"Un rapport chiffré sous 48 h ouvrées après réception des informations : déperditions, travaux prioritaires, aides et reste à charge estimatifs.",
   "hero.cta1":"Obtenir mon score gratuit","hero.cta2":"Voir les offres",
-  "stat.1":"Délai de livraison","stat.2":"Économie moyenne constatée","stat.3":"Formules, sans abonnement","stat.4":"Langues de rapport",
+  "stat.1":"Délai de livraison","stat.2":"Montants estimatifs","stat.3":"Formules, sans abonnement","stat.4":"Langues de rapport",
   "offers.h":"Trois formules, un seul objectif : décider vite","offers.s":"Paiement en ligne, rapport livré par email. Aucun abonnement.","offers.note":"Paiement sécurisé par Stripe",
-  "offers.tag":"Pour commencer","o.cta":"Commander","o1.n":"Essentiel","o1.d":"Le pré-audit complet pièce par pièce","o1.f1":"Rapport PDF de 20 pages","o1.f2":"Cartographie des déperditions","o1.f3":"Travaux prioritaires classés",
-  "o2.n":"Complet","o2.d":"Pré-audit et plan de travaux chiffré","o2.f1":"Tout l'Essentiel","o2.f2":"Estimation par poste de travaux","o2.f3":"Aides et reste à charge",
-  "o3.n":"Premium","o3.d":"Accompagnement jusqu'à la fin des travaux","o3.f1":"Tout le Complet","o3.f2":"Visite technique sur site","o3.f3":"Suivi de chantier 6 mois",
+  "offers.tag":"Pour commencer","o.cta":"Commander","o1.n":"Essentiel","o1.d":"Pré-audit thermique détaillé pièce par pièce","o1.f1":"Rapport PDF de 20 pages","o1.f2":"Cartographie des déperditions","o1.f3":"Travaux prioritaires classés",
+  "o2.n":"Complet","o2.d":"Pré-audit et plan de travaux estimatif","o2.f1":"Tout l'Essentiel","o2.f2":"Estimation par poste de travaux","o2.f3":"Aides et reste à charge",
+  "o3.n":"Premium","o3.d":"Visite technique et suivi de chantier 6 mois","o3.f1":"Tout le Complet","o3.f2":"Visite technique sur site","o3.f3":"Suivi de chantier 6 mois",
   "sc.h":"Votre score énergétique en 30 secondes","sc.s":"Gratuit, sans inscription. Le résultat reste sur votre appareil.",
   "sc.t":"Type de bâtiment","sc.t1":"Maison individuelle","sc.t2":"Appartement","sc.t3":"Local professionnel",
   "sc.surf":"Surface (m²)","sc.heat":"Chauffage","sc.h1":"Pompe à chaleur","sc.h2":"Gaz","sc.h3":"Bois","sc.h4":"Électrique","sc.h5":"Fioul",
   "sc.year":"Année de construction","sc.btn":"Calculer mon score","sc.out":"score sur 100","sc.wait":"Renseignez les champs, puis calculez.",
   "sc.a1":"Bâtiment performant : les marges de gain sont faibles, ciblez l'usage plutôt que l'enveloppe.",
   "sc.a2":"Des pertes récupérables : l'isolation et le chauffage sont les deux postes à traiter.",
-  "sc.a3":"Potentiel élevé : un plan de travaux chiffré change la facture, pas seulement le confort.",
+  "sc.a3":"Potentiel élevé : un plan de travaux chiffré peut réduire la facture, pas seulement améliorer le confort.",
   "how.h":"Comment ça marche","how.s":"Trois étapes, aucune visite obligatoire.",
   "how.1t":"Décrivez","how.1p":"Type, surface, chauffage, année. Trente secondes.",
   "how.2t":"Recevez","how.2p":"Le score, les déperditions et le poste qui coûte le plus.",
-  "how.3t":"Décidez","how.3p":"Travaux chiffrés, aides déduites, reste à charge réel.",
+  "how.3t":"Décidez","how.3p":"Travaux chiffrés et reste à charge estimatif après déduction des aides.",
   "faq.h":"Questions fréquentes","faq.s":"Les réponses courtes, sans conditions cachées.",
   "faq.1q":"Faut-il une visite ?","faq.1a":"Non. Le pré-audit se fait sur les informations que vous transmettez. La visite n'existe que dans la formule Premium.",
   "faq.2q":"Combien de temps pour recevoir le rapport ?","faq.2a":"48 heures ouvrées après réception des informations, par email en PDF.",
@@ -245,25 +245,25 @@ var I18N = {
   "pay.go":"Ouverture du paiement sécurisé…" },
 
  en:{ "nav.offers":"Plans","nav.score":"Free score","nav.faq":"FAQ",
-  "hero.k":"AI-assisted thermal pre-audit","hero.h1":"Find out where your building loses money",
-  "hero.s":"A costed report within 48 hours: heat losses, priority works, subsidies and payback.",
+  "hero.k":"AI-assisted thermal pre-audit","hero.h1":"Identify heat losses in your building",
+  "hero.s":"A costed report within 48 business hours of receiving your information: heat losses, priority works, and estimated subsidies and net cost.",
   "hero.cta1":"Get my free score","hero.cta2":"See the plans",
-  "stat.1":"Delivery time","stat.2":"Average saving observed","stat.3":"Plans, no subscription","stat.4":"Report languages",
+  "stat.1":"Delivery time","stat.2":"Estimated amounts","stat.3":"Plans, no subscription","stat.4":"Report languages",
   "offers.h":"Three plans, one goal: decide fast","offers.s":"Pay online, report delivered by email. No subscription.","offers.note":"Secure payment by Stripe",
-  "offers.tag":"Most chosen","o.cta":"Order","o1.n":"Essential","o1.d":"The full room-by-room pre-audit","o1.f1":"20-page PDF report","o1.f2":"Heat-loss map","o1.f3":"Prioritised works list",
-  "o2.n":"Complete","o2.d":"Pre-audit and costed works plan","o2.f1":"Everything in Essential","o2.f2":"Cost estimate per work item","o2.f3":"Subsidies and net cost",
-  "o3.n":"Premium","o3.d":"Support until the works are finished","o3.f1":"Everything in Complete","o3.f2":"On-site technical visit","o3.f3":"Six months of follow-up",
+  "offers.tag":"Starter option","o.cta":"Order","o1.n":"Essential","o1.d":"Detailed room-by-room thermal pre-audit","o1.f1":"20-page PDF report","o1.f2":"Heat-loss map","o1.f3":"Prioritised works list",
+  "o2.n":"Complete","o2.d":"Pre-audit and estimated works plan","o2.f1":"Everything in Essential","o2.f2":"Cost estimate per work item","o2.f3":"Subsidies and net cost",
+  "o3.n":"Premium","o3.d":"Technical visit and six-month works follow-up","o3.f1":"Everything in Complete","o3.f2":"On-site technical visit","o3.f3":"Six months of follow-up",
   "sc.h":"Your energy score in 30 seconds","sc.s":"Free, no sign-up. The result stays on your device.",
   "sc.t":"Building type","sc.t1":"Detached house","sc.t2":"Flat","sc.t3":"Commercial premises",
   "sc.surf":"Floor area (m²)","sc.heat":"Heating","sc.h1":"Heat pump","sc.h2":"Gas","sc.h3":"Wood","sc.h4":"Electric","sc.h5":"Oil",
   "sc.year":"Year built","sc.btn":"Calculate my score","sc.out":"score out of 100","sc.wait":"Fill in the fields, then calculate.",
   "sc.a1":"Efficient building: little headroom, focus on usage rather than the envelope.",
   "sc.a2":"Recoverable losses: insulation and heating are the two items to address.",
-  "sc.a3":"High potential: a costed works plan changes the bill, not just comfort.",
+  "sc.a3":"High potential: a costed works plan can lower the bill, not just improve comfort.",
   "how.h":"How it works","how.s":"Three steps, no visit required.",
   "how.1t":"Describe","how.1p":"Type, area, heating, year. Thirty seconds.",
   "how.2t":"Receive","how.2p":"The score, the losses and the costliest item.",
-  "how.3t":"Decide","how.3p":"Costed works, subsidies deducted, real net cost.",
+  "how.3t":"Decide","how.3p":"Costed works and estimated net cost after subsidies.",
   "faq.h":"Frequently asked","faq.s":"Short answers, no hidden conditions.",
   "faq.1q":"Is a visit required?","faq.1a":"No. The pre-audit is based on the information you provide. A visit exists only in the Premium plan.",
   "faq.2q":"How long until I get the report?","faq.2a":"48 working hours after receiving the information, by email in PDF.",
@@ -273,25 +273,25 @@ var I18N = {
   "pay.off":"Payment link not configured for this plan.","pay.go":"Opening secure payment…" },
 
  es:{ "nav.offers":"Ofertas","nav.score":"Puntuación gratis","nav.faq":"Preguntas",
-  "hero.k":"Preauditoría térmica asistida por IA","hero.h1":"Descubra dónde pierde dinero su edificio",
-  "hero.s":"Un informe cifrado en 48 h: pérdidas, obras prioritarias, ayudas y retorno de la inversión.",
+  "hero.k":"Preauditoría térmica asistida por IA","hero.h1":"Identifique las pérdidas térmicas de su edificio",
+  "hero.s":"Un informe cifrado en 48 h laborables tras recibir la información: pérdidas térmicas, obras prioritarias y ayudas y coste neto estimativos.",
   "hero.cta1":"Obtener mi puntuación gratis","hero.cta2":"Ver las ofertas",
-  "stat.1":"Plazo de entrega","stat.2":"Ahorro medio observado","stat.3":"Fórmulas, sin suscripción","stat.4":"Idiomas del informe",
+  "stat.1":"Plazo de entrega","stat.2":"Importes estimativos","stat.3":"Fórmulas, sin suscripción","stat.4":"Idiomas del informe",
   "offers.h":"Tres fórmulas, un objetivo: decidir rápido","offers.s":"Pago en línea, informe por email. Sin suscripción.","offers.note":"Pago seguro con Stripe",
-  "offers.tag":"La más elegida","o.cta":"Pedir","o1.n":"Esencial","o1.d":"La preauditoría completa habitación por habitación","o1.f1":"Informe PDF de 20 páginas","o1.f2":"Mapa de pérdidas","o1.f3":"Obras prioritarias ordenadas",
-  "o2.n":"Completo","o2.d":"Preauditoría y plan de obras cifrado","o2.f1":"Todo lo del Esencial","o2.f2":"Estimación por partida de obra","o2.f3":"Ayudas y coste restante",
-  "o3.n":"Premium","o3.d":"Acompañamiento hasta el final de las obras","o3.f1":"Todo lo del Completo","o3.f2":"Visita técnica en obra","o3.f3":"Seguimiento de seis meses",
+  "offers.tag":"Opción inicial","o.cta":"Pedir","o1.n":"Esencial","o1.d":"Preauditoría térmica detallada habitación por habitación","o1.f1":"Informe PDF de 20 páginas","o1.f2":"Mapa de pérdidas","o1.f3":"Obras prioritarias ordenadas",
+  "o2.n":"Completo","o2.d":"Preauditoría y plan de obras estimativo","o2.f1":"Todo lo del Esencial","o2.f2":"Estimación por partida de obra","o2.f3":"Ayudas y coste restante",
+  "o3.n":"Premium","o3.d":"Visita técnica y seguimiento de obra seis meses","o3.f1":"Todo lo del Completo","o3.f2":"Visita técnica en obra","o3.f3":"Seguimiento de seis meses",
   "sc.h":"Su puntuación energética en 30 segundos","sc.s":"Gratis, sin registro. El resultado queda en su dispositivo.",
   "sc.t":"Tipo de edificio","sc.t1":"Casa individual","sc.t2":"Piso","sc.t3":"Local comercial",
   "sc.surf":"Superficie (m²)","sc.heat":"Calefacción","sc.h1":"Bomba de calor","sc.h2":"Gas","sc.h3":"Leña","sc.h4":"Eléctrica","sc.h5":"Gasóleo",
   "sc.year":"Año de construcción","sc.btn":"Calcular mi puntuación","sc.out":"puntos sobre 100","sc.wait":"Rellene los campos y calcule.",
   "sc.a1":"Edificio eficiente: poco margen, céntrese en el uso más que en la envolvente.",
   "sc.a2":"Pérdidas recuperables: aislamiento y calefacción son las dos partidas a tratar.",
-  "sc.a3":"Potencial alto: un plan de obras cifrado cambia la factura, no solo el confort.",
+  "sc.a3":"Potencial alto: un plan de obras cifrado puede reducir la factura, no solo mejorar el confort.",
   "how.h":"Cómo funciona","how.s":"Tres pasos, sin visita obligatoria.",
   "how.1t":"Describa","how.1p":"Tipo, superficie, calefacción, año. Treinta segundos.",
   "how.2t":"Reciba","how.2p":"La puntuación, las pérdidas y la partida más cara.",
-  "how.3t":"Decida","how.3p":"Obras cifradas, ayudas descontadas, coste real.",
+  "how.3t":"Decida","how.3p":"Obras cifradas y coste neto estimativo tras descontar las ayudas.",
   "faq.h":"Preguntas frecuentes","faq.s":"Respuestas cortas, sin condiciones ocultas.",
   "faq.1q":"¿Hace falta una visita?","faq.1a":"No. La preauditoría se basa en la información que transmite. La visita solo existe en la fórmula Premium.",
   "faq.2q":"¿Cuánto tarda el informe?","faq.2a":"48 horas laborables tras recibir la información, por email en PDF.",
@@ -301,27 +301,27 @@ var I18N = {
   "pay.off":"Enlace de pago no configurado para esta fórmula.","pay.go":"Abriendo el pago seguro…" },
 
  ar:{ "nav.offers":"العروض","nav.score":"النتيجة المجانية","nav.faq":"الأسئلة",
-  "hero.k":"تدقيق حراري أولي بمساعدة الذكاء الاصطناعي","hero.h1":"اعرف أين يخسر مبنيك المال",
-  "hero.s":"تقرير مرقّم خلال 48 ساعة: الفاقد الحراري، الأشغال ذات الأولوية، المساعدات، ومردودية الاستثمار.",
+  "hero.k":"تدقيق حراري أولي بمساعدة الذكاء الاصطناعي","hero.h1":"حدّد مواطن الفاقد الحراري في مبناك",
+  "hero.s":"تقرير مرقّم خلال 48 ساعة عمل بعد استلام المعلومات: الفاقد الحراري، الأشغال ذات الأولوية، والمساعدات والكلفة الصافية التقديرية.",
   "hero.cta1":"احصل على نتيجتي مجانًا","hero.cta2":"اطّلع على العروض",
-  "stat.1":"مدة التسليم","stat.2":"متوسط التوفير الملاحظ","stat.3":"صيغ بدون اشتراك","stat.4":"لغات التقرير",
+  "stat.1":"مدة التسليم","stat.2":"مبالغ تقديرية","stat.3":"صيغ بدون اشتراك","stat.4":"لغات التقرير",
   "offers.h":"ثلاث صيغ وهدف واحد: القرار السريع","offers.s":"دفع إلكتروني وتقرير بالبريد. بدون اشتراك.","offers.note":"دفع آمن عبر Stripe",
-  "offers.tag":"الأكثر اختيارًا","o.cta":"اطلب","o1.n":"الأساسية","o1.d":"التشخيص الكامل غرفة بغرفة","o1.f1":"تقرير PDF من 20 صفحة","o1.f2":"خريطة الفاقد الحراري","o1.f3":"الأشغال ذات الأولوية",
-  "o2.n":"الكاملة","o2.d":"تشخيص ومخطط أشغال مرقّم","o2.f1":"كل ما في الأساسية","o2.f2":"تقدير لكل بند من الأشغال","o2.f3":"المساعدات والكلفة المتبقية",
-  "o3.n":"الممتازة","o3.d":"مواكبة حتى نهاية الأشغال","o3.f1":"كل ما في الكاملة","o3.f2":"زيارة تقنية في الموقع","o3.f3":"متابعة لستة أشهر",
+  "offers.tag":"الخيار المبدئي","o.cta":"اطلب","o1.n":"الأساسية","o1.d":"تدقيق حراري أولي مفصّل غرفة بغرفة","o1.f1":"تقرير PDF من 20 صفحة","o1.f2":"خريطة الفاقد الحراري","o1.f3":"الأشغال ذات الأولوية",
+  "o2.n":"الكاملة","o2.d":"تدقيق أولي ومخطط أشغال تقديري","o2.f1":"كل ما في الأساسية","o2.f2":"تقدير لكل بند من الأشغال","o2.f3":"المساعدات والكلفة المتبقية",
+  "o3.n":"الممتازة","o3.d":"زيارة تقنية ومتابعة الأشغال لستة أشهر","o3.f1":"كل ما في الكاملة","o3.f2":"زيارة تقنية في الموقع","o3.f3":"متابعة لستة أشهر",
   "sc.h":"نتيجتك الطاقية في 30 ثانية","sc.s":"مجانًا وبدون تسجيل. النتيجة تبقى على جهازك.",
   "sc.t":"نوع المبنى","sc.t1":"منزل مستقل","sc.t2":"شقة","sc.t3":"محل تجاري",
   "sc.surf":"المساحة (م²)","sc.heat":"التدفئة","sc.h1":"مضخة حرارية","sc.h2":"غاز","sc.h3":"خشب","sc.h4":"كهرباء","sc.h5":"فيول",
   "sc.year":"سنة البناء","sc.btn":"احسب نتيجتي","sc.out":"من 100","sc.wait":"املأ الحقول ثم احسب.",
   "sc.a1":"مبنى جيد الأداء: الهوامش ضعيفة، ركّز على الاستعمال لا على الغلاف.",
   "sc.a2":"فاقد قابل للاسترجاع: العزل والتدفئة هما البندان الأساسيان.",
-  "sc.a3":"إمكان كبير: مخطط أشغال مرقّم يغيّر الفاتورة وليس الراحة فقط.",
+  "sc.a3":"إمكان كبير: مخطط أشغال مرقّم قد يخفّض الفاتورة وليس الراحة فقط.",
   "how.h":"كيف يعمل","how.s":"ثلاث خطوات، دون زيارة إلزامية.",
   "how.1t":"صِف","how.1p":"النوع، المساحة، التدفئة، السنة. ثلاثون ثانية.",
   "how.2t":"استلم","how.2p":"النتيجة، الفاقد، والبند الأكثر كلفة.",
-  "how.3t":"قرّر","how.3p":"أشغال مرقّمة، مساعدات مخصومة، كلفة حقيقية.",
+  "how.3t":"قرّر","how.3p":"أشغال مرقّمة وكلفة صافية تقديرية بعد خصم المساعدات.",
   "faq.h":"الأسئلة الشائعة","faq.s":"أجوبة قصيرة بدون شروط خفية.",
-  "faq.1q":"هل الزيارة ضرورية؟","faq.1a":"لا. التشخيص يعتمد على المعلومات التي ترسلها. الزيارة موجودة فقط في الصيغة الممتازة.",
+  "faq.1q":"هل الزيارة ضرورية؟","faq.1a":"لا. التدقيق الأولي يعتمد على المعلومات التي ترسلها. الزيارة موجودة فقط في الصيغة الممتازة.",
   "faq.2q":"كم يستغرق التقرير؟","faq.2a":"48 ساعة عمل بعد استلام المعلومات، عبر البريد في ملف PDF.",
   "faq.3q":"هل مبالغ الأشغال نهائية؟","faq.3a":"لا، هي تقديرات سوقية. تبقى الحاجة إلى عرض سعر من مقاول.",
   "faq.4q":"هل يمكنني طلب استرجاع؟","faq.4a":"نعم، ما دام التقرير لم يُسلَّم. بعد إرسال الملف تُعدّ الخدمة منجزة.",
