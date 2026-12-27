@@ -6,7 +6,7 @@
      like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=dd033b75-57b6-46d6-99ff-84d8124d2d20
      Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ThermoscanAI — Pré-audit thermique assisté par IA</title>
+<title>ThermoscanAI â PrÃ©-audit thermique assistÃ© par IA</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
 :root{
@@ -251,16 +251,20 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
 </style>
 </head>
 <body>
-<div id="ts-beta-banner" role="note" style="background:#2b1d0d;color:#ffe7bf;border-bottom:1px solid #d95f1a;padding:8px 12px;text-align:center;font:12px/1.5 sans-serif;position:relative;z-index:10000"><strong>Version bêta.</strong> Pré-audit thermique indicatif, non métrologique et non réglementaire : ce n'est pas un DPE ni un audit énergétique. Aucun partenariat, client ou résultat certifié n'est revendiqué.</div>
+<div id="ts-unified-links" style="position:fixed;right:12px;bottom:12px;z-index:2147483647;display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;font:700 13px system-ui,-apple-system,Segoe UI,Arial,sans-serif">
+<a href="../thermoscanai-pro-bim/atelier.html" style="background:#0f766e;color:#fff;padding:10px 14px;border-radius:999px;text-decoration:none;box-shadow:0 8px 24px rgba(0,0,0,.35)">Ouvrir l atelier PRO: plans, cartes, 3D/IFC, topo, Twin</a>
+<a href="../thermoscanai-pro-bim/" style="background:#0b1f33;color:#d9f3ff;padding:10px 14px;border-radius:999px;text-decoration:none;border:1px solid #2e4c66">ThermoScanAI PRO BIM</a>
+</div>
+<div id="ts-beta-banner" role="note" style="background:#2b1d0d;color:#ffe7bf;border-bottom:1px solid #d95f1a;padding:8px 12px;text-align:center;font:12px/1.5 sans-serif;position:relative;z-index:10000"><strong>Version bÃªta.</strong> PrÃ©-audit thermique indicatif, non mÃ©trologique et non rÃ©glementaire : ce n'est pas un DPE ni un audit Ã©nergÃ©tique. Aucun partenariat, client ou rÃ©sultat certifiÃ© n'est revendiquÃ©.</div>
 <div class="app">
 
 <!-- SIDEBAR -->
 <aside class="sb">
   <div class="brand">
     <div class="brand-name">Thermoscan<b>AI</b></div>
-    <div class="brand-sub" id="bsub">Rénovation énergétique mondiale</div>
-    <div class="brand-world">Pré-audit thermique — version bêta</div>
-    <div class="bstatus"><span class="dot"></span><span id="bst">Paiement sécurisé</span></div>
+    <div class="brand-sub" id="bsub">RÃ©novation Ã©nergÃ©tique mondiale</div>
+    <div class="brand-world">PrÃ©-audit thermique â version bÃªta</div>
+    <div class="bstatus"><span class="dot"></span><span id="bst">Paiement sÃ©curisÃ©</span></div>
   </div>
   <div class="lang-bar">
     <button class="lb on" onclick="setLang('fr',this)">FR</button>
@@ -275,50 +279,50 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
     <div class="ng">Principal</div>
     <button class="ni on" onclick="nav('dashboard')"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span id="n-dash">Tableau de bord</span></button>
     <button class="ni" onclick="nav('pricing')"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg><span id="n-pricing">Tarifs &amp; Stripe</span></button>
-    <button class="ni" onclick="nav('plans')"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3z"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg><span id="n-plans">Plans des bâtiments</span></button>
-    <button class="ni" onclick="nav('institutions')"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span id="n-inst">Institutions &amp; Réglementation</span></button>
+    <button class="ni" onclick="nav('plans')"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3z"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg><span id="n-plans">Plans des bÃ¢timents</span></button>
+    <button class="ni" onclick="nav('institutions')"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span id="n-inst">Institutions &amp; RÃ©glementation</span></button>
     <button class="ni" onclick="nav('site')"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2 12h20M12 3c-2.5 3-4 5.5-4 9s1.5 6 4 9M12 3c2.5 3 4 5.5 4 9s-1.5 6-4 9"/></svg><span id="n-site">Site vitrine</span></button>
-    <div class="ng">25 Guides thématiques</div>
+    <div class="ng">25 Guides thÃ©matiques</div>
     <button class="ni" onclick="nav('agents')"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg><span id="n-agents">Vue d'ensemble</span></button>
-    <button class="ni" onclick="nav('chat');sA(0)"><span class="adot" style="background:#d95f1a"></span>01 — Isolation</button>
-    <button class="ni" onclick="nav('chat');sA(1)"><span class="adot" style="background:#3a7bc8"></span>02 — Menuiseries</button>
-    <button class="ni" onclick="nav('chat');sA(2)"><span class="adot" style="background:#c8913a"></span>03 — Chauffage &amp; PAC</button>
-    <button class="ni" onclick="nav('chat');sA(3)"><span class="adot" style="background:#2cb870"></span>04 — Ventilation</button>
-    <button class="ni" onclick="nav('chat');sA(4)"><span class="adot" style="background:#7c5cba"></span>05 — Eau chaude</button>
-    <button class="ni" onclick="nav('chat');sA(5)"><span class="adot" style="background:#c83a3a"></span>06 — Énergies renouvelables</button>
-    <button class="ni" onclick="nav('chat');sA(6)"><span class="adot" style="background:#c8913a"></span>07 — Aides financières</button>
-    <button class="ni" onclick="nav('chat');sA(7)"><span class="adot" style="background:#3a7bc8"></span>08 — DPE &amp; Réglementation</button>
-    <button class="ni" onclick="nav('chat');sA(8)"><span class="adot" style="background:#2cb870"></span>09 — Pathologies structure</button>
-    <button class="ni" onclick="nav('chat');sA(9)"><span class="adot" style="background:#d95f1a"></span>10 — Prospection B2B</button>
-    <button class="ni" onclick="nav('chat');sA(10)"><span class="adot" style="background:#3a7bc8"></span>11 — Urbanisme &amp; Villes</button>
-    <button class="ni" onclick="nav('chat');sA(11)"><span class="adot" style="background:#2cb870"></span>12 — Pays en développement</button>
-    <button class="ni" onclick="nav('chat');sA(12)"><span class="adot" style="background:#7c5cba"></span>13 — Réglementation internationale</button>
-    <button class="ni" onclick="nav('chat');sA(13)"><span class="adot" style="background:#c8913a"></span>14 — Satellite &amp; Données</button>
-    <button class="ni" onclick="nav('chat');sA(14)"><span class="adot" style="background:#c83a3a"></span>15 — Financement international</button>
-    <button class="ni" onclick="nav('chat');sA(15)"><span class="adot" style="background:#d95f1a"></span>16 — Construction neuve</button>
-    <button class="ni" onclick="nav('chat');sA(16)"><span class="adot" style="background:#3a7bc8"></span>17 — Industrie &amp; Tertiaire</button>
-    <button class="ni" onclick="nav('chat');sA(17)"><span class="adot" style="background:#2cb870"></span>18 — Carbone &amp; GES</button>
-    <button class="ni" onclick="nav('chat');sA(18)"><span class="adot" style="background:#7c5cba"></span>19 — Smart Building</button>
-    <button class="ni" onclick="nav('chat');sA(19)"><span class="adot" style="background:#c8913a"></span>20 — Formation</button>
-    <button class="ni" onclick="nav('chat');sA(20)"><span class="adot" style="background:#c83a3a"></span>21 — Eau &amp; Assainissement</button>
-    <button class="ni" onclick="nav('chat');sA(21)"><span class="adot" style="background:#d95f1a"></span>22 — Acoustique &amp; Confort</button>
-    <button class="ni" onclick="nav('chat');sA(22)"><span class="adot" style="background:#3a7bc8"></span>23 — Incendie &amp; Sécurité</button>
-    <button class="ni" onclick="nav('chat');sA(23)"><span class="adot" style="background:#2cb870"></span>24 — Jumeaux numériques BIM</button>
-    <button class="ni" onclick="nav('chat');sA(24)"><span class="adot" style="background:#7c5cba"></span>25 — IA Prédictive</button>
-    <div class="ng">Opérations</div>
-    <button class="ni" onclick="nav('audit')"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><span id="n-audit">Pré-audit client</span></button>
+    <button class="ni" onclick="nav('chat');sA(0)"><span class="adot" style="background:#d95f1a"></span>01 â Isolation</button>
+    <button class="ni" onclick="nav('chat');sA(1)"><span class="adot" style="background:#3a7bc8"></span>02 â Menuiseries</button>
+    <button class="ni" onclick="nav('chat');sA(2)"><span class="adot" style="background:#c8913a"></span>03 â Chauffage &amp; PAC</button>
+    <button class="ni" onclick="nav('chat');sA(3)"><span class="adot" style="background:#2cb870"></span>04 â Ventilation</button>
+    <button class="ni" onclick="nav('chat');sA(4)"><span class="adot" style="background:#7c5cba"></span>05 â Eau chaude</button>
+    <button class="ni" onclick="nav('chat');sA(5)"><span class="adot" style="background:#c83a3a"></span>06 â Ãnergies renouvelables</button>
+    <button class="ni" onclick="nav('chat');sA(6)"><span class="adot" style="background:#c8913a"></span>07 â Aides financiÃ¨res</button>
+    <button class="ni" onclick="nav('chat');sA(7)"><span class="adot" style="background:#3a7bc8"></span>08 â DPE &amp; RÃ©glementation</button>
+    <button class="ni" onclick="nav('chat');sA(8)"><span class="adot" style="background:#2cb870"></span>09 â Pathologies structure</button>
+    <button class="ni" onclick="nav('chat');sA(9)"><span class="adot" style="background:#d95f1a"></span>10 â Prospection B2B</button>
+    <button class="ni" onclick="nav('chat');sA(10)"><span class="adot" style="background:#3a7bc8"></span>11 â Urbanisme &amp; Villes</button>
+    <button class="ni" onclick="nav('chat');sA(11)"><span class="adot" style="background:#2cb870"></span>12 â Pays en dÃ©veloppement</button>
+    <button class="ni" onclick="nav('chat');sA(12)"><span class="adot" style="background:#7c5cba"></span>13 â RÃ©glementation internationale</button>
+    <button class="ni" onclick="nav('chat');sA(13)"><span class="adot" style="background:#c8913a"></span>14 â Satellite &amp; DonnÃ©es</button>
+    <button class="ni" onclick="nav('chat');sA(14)"><span class="adot" style="background:#c83a3a"></span>15 â Financement international</button>
+    <button class="ni" onclick="nav('chat');sA(15)"><span class="adot" style="background:#d95f1a"></span>16 â Construction neuve</button>
+    <button class="ni" onclick="nav('chat');sA(16)"><span class="adot" style="background:#3a7bc8"></span>17 â Industrie &amp; Tertiaire</button>
+    <button class="ni" onclick="nav('chat');sA(17)"><span class="adot" style="background:#2cb870"></span>18 â Carbone &amp; GES</button>
+    <button class="ni" onclick="nav('chat');sA(18)"><span class="adot" style="background:#7c5cba"></span>19 â Smart Building</button>
+    <button class="ni" onclick="nav('chat');sA(19)"><span class="adot" style="background:#c8913a"></span>20 â Formation</button>
+    <button class="ni" onclick="nav('chat');sA(20)"><span class="adot" style="background:#c83a3a"></span>21 â Eau &amp; Assainissement</button>
+    <button class="ni" onclick="nav('chat');sA(21)"><span class="adot" style="background:#d95f1a"></span>22 â Acoustique &amp; Confort</button>
+    <button class="ni" onclick="nav('chat');sA(22)"><span class="adot" style="background:#3a7bc8"></span>23 â Incendie &amp; SÃ©curitÃ©</button>
+    <button class="ni" onclick="nav('chat');sA(23)"><span class="adot" style="background:#2cb870"></span>24 â Jumeaux numÃ©riques BIM</button>
+    <button class="ni" onclick="nav('chat');sA(24)"><span class="adot" style="background:#7c5cba"></span>25 â IA PrÃ©dictive</button>
+    <div class="ng">OpÃ©rations</div>
+    <button class="ni" onclick="nav('audit')"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><span id="n-audit">PrÃ©-audit client</span></button>
     <button class="ni" onclick="nav('devis')"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg><span id="n-devis">Devis automatique</span></button>
     <div class="ng">Croissance</div>
     <button class="ni" onclick="nav('prospects')"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg><span id="n-prospects">Prospects B2B</span></button>
     <button class="ni" onclick="nav('scripts')"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.38 2 2 0 0 1 3.62 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.06-1.06a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span id="n-scripts">Scripts &amp; Emails</span></button>
     <button class="ni" onclick="nav('pipeline')"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><span id="n-pipeline">Pipeline CRM</span></button>
     <div class="ng">Juridique</div>
-    <button class="ni" onclick="nav('cgv')"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span id="n-cgv">CGV &amp; Mentions légales</span></button>
+    <button class="ni" onclick="nav('cgv')"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span id="n-cgv">CGV &amp; Mentions lÃ©gales</span></button>
   </nav>
   <div class="sbfoot">
     <div>thermoscanai@gmail.com</div>
     <div>07 53 89 55 77</div>
-    <div style="margin-top:3px;color:rgba(82,88,106,.35)">Les Mureaux 78 — Monde</div>
+    <div style="margin-top:3px;color:rgba(82,88,106,.35)">Les Mureaux 78 â Monde</div>
   </div>
 </aside>
 
@@ -329,19 +333,19 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
 <div id="tab-dashboard" class="sec on">
   <div class="rule"></div>
   <div class="ph">
-    <div><div class="pt" id="dash-title">Tableau de bord mondial</div><div class="ps">ThermoscanAI — Pré-audit thermique — version bêta</div></div>
+    <div><div class="pt" id="dash-title">Tableau de bord mondial</div><div class="ps">ThermoscanAI â PrÃ©-audit thermique â version bÃªta</div></div>
     <div class="clock" id="clock"></div>
   </div>
   <div class="g4" style="margin-bottom:12px">
-    <div class="stat" style="border-color:rgba(44,184,112,.3)"><div class="sn" style="color:var(--grn)">STRIPE</div><div class="sl" id="s1">Paiement sécurisé</div></div>
-    <div class="stat"><div class="sn">25</div><div class="sl" id="s2">Guides thématiques</div></div>
+    <div class="stat" style="border-color:rgba(44,184,112,.3)"><div class="sn" style="color:var(--grn)">STRIPE</div><div class="sl" id="s1">Paiement sÃ©curisÃ©</div></div>
+    <div class="stat"><div class="sn">25</div><div class="sl" id="s2">Guides thÃ©matiques</div></div>
     <div class="stat"><div class="sn">7</div><div class="sl" id="s3">Langues d'interface</div></div>
-    <div class="stat"><div class="sn">0 €</div><div class="sl" id="s4">Encaissé à ce jour</div></div>
+    <div class="stat"><div class="sn">0 â¬</div><div class="sl" id="s4">EncaissÃ© Ã  ce jour</div></div>
   </div>
   <div style="background:rgba(44,184,112,.07);border:1px solid rgba(44,184,112,.25);border-radius:3px;padding:12px 16px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:12px">
     <div>
-      <div style="font-family:var(--cond);font-size:14px;font-weight:700;text-transform:uppercase;color:var(--grn);margin-bottom:2px" id="stripe-ok">Paiements Stripe sécurisés — offres indicatives</div>
-      <div style="font-size:12px;color:var(--tmid)" id="stripe-desc">Essentiel 199 € · Complet 349 € · Premium 599 € — pré-audit à distance. Paiement Stripe sécurisé.</div>
+      <div style="font-family:var(--cond);font-size:14px;font-weight:700;text-transform:uppercase;color:var(--grn);margin-bottom:2px" id="stripe-ok">Paiements Stripe sÃ©curisÃ©s â offres indicatives</div>
+      <div style="font-size:12px;color:var(--tmid)" id="stripe-desc">Essentiel 199 â¬ Â· Complet 349 â¬ Â· Premium 599 â¬ â prÃ©-audit Ã  distance. Paiement Stripe sÃ©curisÃ©.</div>
     </div>
     <button class="btn bgrn bsm" onclick="nav('pricing')" id="stripe-btn">Voir les liens</button>
   </div>
@@ -350,19 +354,19 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
       <div class="ch" id="ch-actions">Actions prioritaires</div>
       <div>
         <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t1">Envoyer les liens Stripe aux premiers prospects</div></div>
-        <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t2">Identifier un bailleur ou syndic à contacter (accord écrit préalable)</div></div>
-        <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t3">Préparer un message B2B neutre, sans citer de partenaire</div></div>
-        <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t4">Contacter France Rénov' — demande de référencement</div></div>
-        <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t5">Déployer V5 sur Netlify</div></div>
+        <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t2">Identifier un bailleur ou syndic Ã  contacter (accord Ã©crit prÃ©alable)</div></div>
+        <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t3">PrÃ©parer un message B2B neutre, sans citer de partenaire</div></div>
+        <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t4">Contacter France RÃ©nov' â demande de rÃ©fÃ©rencement</div></div>
+        <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t5">DÃ©ployer V5 sur Netlify</div></div>
       </div>
     </div>
     <div class="card">
-      <div class="ch" id="ch-access">Accès rapide</div>
+      <div class="ch" id="ch-access">AccÃ¨s rapide</div>
       <div class="mgrid4">
         <div class="mc" onclick="nav('pricing')"><div class="mi"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div class="ml" id="m1">Stripe</div><div class="md" id="m1d">3 liens live</div></div>
-        <div class="mc" onclick="nav('plans')"><div class="mi"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3z"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div><div class="ml" id="m2">Plans</div><div class="md" id="m2d">Bâtiments</div></div>
-        <div class="mc" onclick="nav('audit')"><div class="mi"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div><div class="ml" id="m3">Pré-audit</div><div class="md" id="m3d">Questionnaire IA</div></div>
-        <div class="mc" onclick="nav('agents')"><div class="mi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4"/></svg></div><div class="ml" id="m4">25 Guides</div><div class="md" id="m4d">thématiques</div></div>
+        <div class="mc" onclick="nav('plans')"><div class="mi"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3z"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div><div class="ml" id="m2">Plans</div><div class="md" id="m2d">BÃ¢timents</div></div>
+        <div class="mc" onclick="nav('audit')"><div class="mi"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div><div class="ml" id="m3">PrÃ©-audit</div><div class="md" id="m3d">Questionnaire IA</div></div>
+        <div class="mc" onclick="nav('agents')"><div class="mi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4"/></svg></div><div class="ml" id="m4">25 Guides</div><div class="md" id="m4d">thÃ©matiques</div></div>
       </div>
     </div>
   </div>
@@ -371,11 +375,11 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
     <div class="g2" style="align-items:center;gap:22px">
       <div>
         <div class="field"><label id="sim-l1">Audits par mois</label><input type="range" min="1" max="200" value="20" id="sa" oninput="sim()"><div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;color:var(--tdim);margin-top:2px"><span>1</span><span id="sav" style="color:var(--accent)">20</span><span>200</span></div></div>
-        <div class="field"><label id="sim-l2">Tarif moyen (€ HT)</label><input type="range" min="100" max="2000" step="50" value="349" id="sp" oninput="sim()"><div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;color:var(--tdim);margin-top:2px"><span>100€</span><span id="spv" style="color:var(--accent)">349€</span><span>2000€</span></div></div>
+        <div class="field"><label id="sim-l2">Tarif moyen (â¬ HT)</label><input type="range" min="100" max="2000" step="50" value="349" id="sp" oninput="sim()"><div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;color:var(--tdim);margin-top:2px"><span>100â¬</span><span id="spv" style="color:var(--accent)">349â¬</span><span>2000â¬</span></div></div>
       </div>
       <div>
-        <div class="simbox" style="margin-bottom:8px"><div class="siml" id="sim-m-l">Revenu mensuel</div><div class="simamt" id="sm">6 980 €</div></div>
-        <div class="simbox"><div class="siml" id="sim-y-l">Revenu annuel</div><div class="simamt" id="sy" style="font-size:22px;color:var(--gold)">83 760 €</div></div>
+        <div class="simbox" style="margin-bottom:8px"><div class="siml" id="sim-m-l">Revenu mensuel</div><div class="simamt" id="sm">6 980 â¬</div></div>
+        <div class="simbox"><div class="siml" id="sim-y-l">Revenu annuel</div><div class="simamt" id="sy" style="font-size:22px;color:var(--gold)">83 760 â¬</div></div>
       </div>
     </div>
   </div>
@@ -384,85 +388,85 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
 <!-- TARIFS & STRIPE -->
 <div id="tab-pricing" class="sec">
   <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="pt-pricing">Tarifs &amp; Paiement Stripe</div><div class="ps" id="ps-pricing">Paiement sécurisé Stripe — pré-audit à distance</div></div><span class="badge bg2">3 offres + devis</span></div>
+  <div class="ph"><div><div class="pt" id="pt-pricing">Tarifs &amp; Paiement Stripe</div><div class="ps" id="ps-pricing">Paiement sÃ©curisÃ© Stripe â prÃ©-audit Ã  distance</div></div><span class="badge bg2">3 offres + devis</span></div>
   <div class="fbanner">
-    <div><div class="fb-t" id="free-t">Freemium — Score gratuit mondial</div><div class="fb-s" id="free-s">Score thermique gratuit pour tout bâtiment. Conversion vers les offres payantes intégrée.</div></div>
+    <div><div class="fb-t" id="free-t">Freemium â Score gratuit mondial</div><div class="fb-s" id="free-s">Score thermique gratuit pour tout bÃ¢timent. Conversion vers les offres payantes intÃ©grÃ©e.</div></div>
     <button class="btn bgrn bsm" onclick="nav('audit')" id="free-btn">Tester</button>
   </div>
   <div class="card">
-    <div class="ch" id="ch-stripe">Liens de paiement Stripe — offres publiques</div>
+    <div class="ch" id="ch-stripe">Liens de paiement Stripe â offres publiques</div>
     <div class="pay-card free">
-      <div><div class="pay-name" style="color:var(--grn)" id="pay0n">Freemium</div><div class="pay-desc" id="pay0d">Score thermique /100 — 2 recommandations — sans inscription</div></div>
-      <div style="text-align:right"><div class="pay-price" style="color:var(--grn)">0 €</div><div class="pay-period" id="pay0p">toujours gratuit</div><button class="btn bgrn bsm" onclick="nav('audit')" id="pay0btn">Accéder</button></div>
+      <div><div class="pay-name" style="color:var(--grn)" id="pay0n">Freemium</div><div class="pay-desc" id="pay0d">Score thermique /100 â 2 recommandations â sans inscription</div></div>
+      <div style="text-align:right"><div class="pay-price" style="color:var(--grn)">0 â¬</div><div class="pay-period" id="pay0p">toujours gratuit</div><button class="btn bgrn bsm" onclick="nav('audit')" id="pay0btn">AccÃ©der</button></div>
     </div>
     <div class="pay-card">
-      <div><div class="pay-name" id="pay1n">Essentiel</div><div class="pay-desc" id="pay1d">Résidentiel 150 m² — Rapport PDF 48h — pistes d'aides (MaPrimeRénov', CEE, Eco-PTZ) — accès guides 30 jours</div></div>
-      <div style="text-align:right"><div class="pay-price">199 €</div><div class="pay-period" id="pay1p">paiement unique TTC</div><a href="https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05" target="_blank" class="btn bp bsm" id="pay1btn">Commander — Stripe</a></div>
+      <div><div class="pay-name" id="pay1n">Essentiel</div><div class="pay-desc" id="pay1d">RÃ©sidentiel 150 mÂ² â Rapport PDF 48h â pistes d'aides (MaPrimeRÃ©nov', CEE, Eco-PTZ) â accÃ¨s guides 30 jours</div></div>
+      <div style="text-align:right"><div class="pay-price">199 â¬</div><div class="pay-period" id="pay1p">paiement unique TTC</div><a href="https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05" target="_blank" class="btn bp bsm" id="pay1btn">Commander â Stripe</a></div>
     </div>
     <div class="pay-card feat">
-      <div><div class="pay-name" id="pay2n">Complet <span class="badge bo2" style="font-size:9px;margin-left:6px;vertical-align:middle">Recommandé</span></div><div class="pay-desc" id="pay2d">300 m², tertiaire, logement social — Rapport détaillé — Appel conseil 30 min — accès guides 60 jours</div></div>
-      <div style="text-align:right"><div class="pay-price">349 €</div><div class="pay-period" id="pay2p">paiement unique TTC</div><a href="https://buy.stripe.com/6oUcN4etC0LY6Id74QeUU04" target="_blank" class="btn bp bsm" id="pay2btn">Commander — Stripe</a></div>
+      <div><div class="pay-name" id="pay2n">Complet <span class="badge bo2" style="font-size:9px;margin-left:6px;vertical-align:middle">RecommandÃ©</span></div><div class="pay-desc" id="pay2d">300 mÂ², tertiaire, logement social â Rapport dÃ©taillÃ© â Appel conseil 30 min â accÃ¨s guides 60 jours</div></div>
+      <div style="text-align:right"><div class="pay-price">349 â¬</div><div class="pay-period" id="pay2p">paiement unique TTC</div><a href="https://buy.stripe.com/6oUcN4etC0LY6Id74QeUU04" target="_blank" class="btn bp bsm" id="pay2btn">Commander â Stripe</a></div>
     </div>
     <div class="pay-card">
-      <div><div class="pay-name" id="pay3n">Premium</div><div class="pay-desc" id="pay3d">Toutes surfaces — Industrie, EHPAD, data centers — Accompagnement renforcé — Suivi 3 mois</div></div>
-      <div style="text-align:right"><div class="pay-price">599 €</div><div class="pay-period" id="pay3p">paiement unique TTC</div><a href="https://buy.stripe.com/cNi9AS2KU7am3w1gFqeUU06" target="_blank" class="btn bp bsm" id="pay3btn">Commander — Stripe</a></div>
+      <div><div class="pay-name" id="pay3n">Premium</div><div class="pay-desc" id="pay3d">Toutes surfaces â Industrie, EHPAD, data centers â Accompagnement renforcÃ© â Suivi 3 mois</div></div>
+      <div style="text-align:right"><div class="pay-price">599 â¬</div><div class="pay-period" id="pay3p">paiement unique TTC</div><a href="https://buy.stripe.com/cNi9AS2KU7am3w1gFqeUU06" target="_blank" class="btn bp bsm" id="pay3btn">Commander â Stripe</a></div>
     </div>
     <div class="pay-card">
-      <div><div class="pay-name" id="pay4n">B2B Gestionnaire</div><div class="pay-desc" id="pay4d">Parcs immobiliers, bailleurs sociaux, collectivités — offre sur devis — étude au cas par cas</div></div>
-      <div style="text-align:right"><div class="pay-price">Sur devis</div><div class="pay-period" id="pay4p">étude au cas par cas</div><a href="mailto:thermoscanai@gmail.com?subject=ThermoscanAI B2B Gestionnaire" class="btn bgld bsm" id="pay4btn">Contacter</a></div>
+      <div><div class="pay-name" id="pay4n">B2B Gestionnaire</div><div class="pay-desc" id="pay4d">Parcs immobiliers, bailleurs sociaux, collectivitÃ©s â offre sur devis â Ã©tude au cas par cas</div></div>
+      <div style="text-align:right"><div class="pay-price">Sur devis</div><div class="pay-period" id="pay4p">Ã©tude au cas par cas</div><a href="mailto:thermoscanai@gmail.com?subject=ThermoscanAI B2B Gestionnaire" class="btn bgld bsm" id="pay4btn">Contacter</a></div>
     </div>
     <div class="pay-card" style="border-color:var(--gold)">
-      <div><div class="pay-name" style="color:var(--gold)" id="pay5n">B2B Entreprise</div><div class="pay-desc" id="pay5d">Grands sites industriels, tertiaires et collectivités — offre à définir — aucune référence client à ce jour</div></div>
-      <div style="text-align:right"><div class="pay-price" style="color:var(--gold)">Sur devis</div><div class="pay-period" id="pay5p">étude au cas par cas</div><a href="mailto:thermoscanai@gmail.com?subject=ThermoscanAI B2B Entreprise" class="btn bgld bsm" id="pay5btn">Contacter</a></div>
+      <div><div class="pay-name" style="color:var(--gold)" id="pay5n">B2B Entreprise</div><div class="pay-desc" id="pay5d">Grands sites industriels, tertiaires et collectivitÃ©s â offre Ã  dÃ©finir â aucune rÃ©fÃ©rence client Ã  ce jour</div></div>
+      <div style="text-align:right"><div class="pay-price" style="color:var(--gold)">Sur devis</div><div class="pay-period" id="pay5p">Ã©tude au cas par cas</div><a href="mailto:thermoscanai@gmail.com?subject=ThermoscanAI B2B Entreprise" class="btn bgld bsm" id="pay5btn">Contacter</a></div>
     </div>
     <div class="pay-card" style="border-color:var(--purple)">
-      <div><div class="pay-name" style="color:var(--purple)" id="pay6n">Gouvernemental &amp; International</div><div class="pay-desc" id="pay6d">Collectivités, bailleurs, ONG — projet pilote à définir — aucune certification ni partenariat institutionnel à ce jour</div></div>
-      <div style="text-align:right"><div class="pay-price" style="color:var(--purple)">Sur devis</div><div class="pay-period" id="pay6p">projet pilote — nous consulter</div><a href="mailto:thermoscanai@gmail.com?subject=ThermoscanAI Licence Gouvernementale" class="btn bsm" style="background:var(--purple);color:#fff" id="pay6btn">Négocier</a></div>
+      <div><div class="pay-name" style="color:var(--purple)" id="pay6n">Gouvernemental &amp; International</div><div class="pay-desc" id="pay6d">CollectivitÃ©s, bailleurs, ONG â projet pilote Ã  dÃ©finir â aucune certification ni partenariat institutionnel Ã  ce jour</div></div>
+      <div style="text-align:right"><div class="pay-price" style="color:var(--purple)">Sur devis</div><div class="pay-period" id="pay6p">projet pilote â nous consulter</div><a href="mailto:thermoscanai@gmail.com?subject=ThermoscanAI Licence Gouvernementale" class="btn bsm" style="background:var(--purple);color:#fff" id="pay6btn">NÃ©gocier</a></div>
     </div>
     <div class="pay-card">
-      <div><div class="pay-name" id="pay7n">API Développeurs</div><div class="pay-desc" id="pay7d">API en préparation — accès pilote sur demande — aucun tarif public garanti</div></div>
-      <div style="text-align:right"><div class="pay-price">—</div><div class="pay-period" id="pay7p">accès pilote sur demande</div><a href="mailto:thermoscanai@gmail.com?subject=ThermoscanAI API" class="btn bo bsm" id="pay7btn">Accès API</a></div>
+      <div><div class="pay-name" id="pay7n">API DÃ©veloppeurs</div><div class="pay-desc" id="pay7d">API en prÃ©paration â accÃ¨s pilote sur demande â aucun tarif public garanti</div></div>
+      <div style="text-align:right"><div class="pay-price">â</div><div class="pay-period" id="pay7p">accÃ¨s pilote sur demande</div><a href="mailto:thermoscanai@gmail.com?subject=ThermoscanAI API" class="btn bo bsm" id="pay7btn">AccÃ¨s API</a></div>
     </div>
     <div style="padding:11px 13px;background:rgba(58,123,200,.06);border:1px solid rgba(58,123,200,.14);border-radius:3px;font-size:12px;color:var(--tmid);line-height:1.65;margin-top:4px" id="stripe-how">
-      <strong style="color:var(--cool)">Fonctionnement :</strong> Le client paie via Stripe. Le rapport indicatif est livré sous 48 h ouvrées après réception du paiement et des informations utiles. Aucun résultat réglementaire n'est garanti.
+      <strong style="color:var(--cool)">Fonctionnement :</strong> Le client paie via Stripe. Le rapport indicatif est livrÃ© sous 48 h ouvrÃ©es aprÃ¨s rÃ©ception du paiement et des informations utiles. Aucun rÃ©sultat rÃ©glementaire n'est garanti.
     </div>
   </div>
 </div>
 
-<!-- PLANS DES BÂTIMENTS -->
+<!-- PLANS DES BÃTIMENTS -->
 <div id="tab-plans" class="sec">
   <div class="rule"></div>
   <div class="ph">
-    <div><div class="pt" id="pt-plans">Plans des bâtiments</div><div class="ps" id="ps-plans">Analyse thermique — Cartographie — Google Maps — Cadastre</div></div>
-    <a href="https://www.geoportail.gouv.fr" target="_blank" class="btn bo bsm">Géoportail IGN</a>
+    <div><div class="pt" id="pt-plans">Plans des bÃ¢timents</div><div class="ps" id="ps-plans">Analyse thermique â Cartographie â Google Maps â Cadastre</div></div>
+    <a href="https://www.geoportail.gouv.fr" target="_blank" class="btn bo bsm">GÃ©oportail IGN</a>
   </div>
   <div class="g2">
     <div class="card">
-      <div class="ch" id="ch-upload">Importer un plan de bâtiment</div>
+      <div class="ch" id="ch-upload">Importer un plan de bÃ¢timent</div>
       <div class="plan-drop-zone" id="pdrop" onclick="document.getElementById('pfile').click()" ondragover="event.preventDefault();this.classList.add('drag')" ondragleave="this.classList.remove('drag')" ondrop="dropPlan(event)">
         <svg viewBox="0 0 24 24" style="width:32px;height:32px;stroke:var(--accent);fill:none;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round;margin:0 auto 8px;display:block"><path d="M3 3h18v18H3z"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
-        <div style="font-family:var(--mono);font-size:11px;letter-spacing:1.5px;color:var(--accent);text-transform:uppercase" id="drop-t">Déposer le plan ici</div>
-        <div style="font-size:11.5px;color:var(--tdim);margin-top:4px" id="drop-s">JPG, PNG — Plan architectural, photo satellite</div>
+        <div style="font-family:var(--mono);font-size:11px;letter-spacing:1.5px;color:var(--accent);text-transform:uppercase" id="drop-t">DÃ©poser le plan ici</div>
+        <div style="font-size:11.5px;color:var(--tdim);margin-top:4px" id="drop-s">JPG, PNG â Plan architectural, photo satellite</div>
       </div>
       <input type="file" id="pfile" accept="image/*" style="display:none" onchange="loadPlan(this)">
       <div style="display:flex;gap:6px;flex-wrap:wrap">
         <button class="btn bp bsm" onclick="document.getElementById('pfile').click()" id="btn-import">Importer un plan</button>
         <button class="btn bcl bsm" onclick="showMaps()" id="btn-maps">Google Maps</button>
         <button class="btn bg bsm" onclick="window.open('https://cadastre.gouv.fr/scpc/rechercherPlan.do','_blank')" id="btn-cad">Cadastre France</button>
-        <button class="btn bg bsm" onclick="window.open('https://www.geoportail.gouv.fr','_blank')" id="btn-geo">IGN Géoportail</button>
+        <button class="btn bg bsm" onclick="window.open('https://www.geoportail.gouv.fr','_blank')" id="btn-geo">IGN GÃ©oportail</button>
       </div>
     </div>
     <div class="card">
-      <div class="ch" id="ch-zones">Zones thermiques détectées</div>
+      <div class="ch" id="ch-zones">Zones thermiques dÃ©tectÃ©es</div>
       <div id="zone-list">
-        <div class="zone-row"><div class="zone-dot" style="background:#c83a3a"></div><div style="flex:1" id="z1">Toiture — Zone Nord</div><div style="font-family:var(--mono);font-size:11px;color:#e07a7a">32/100</div><span class="badge br" style="font-size:9px" id="z1b">Critique</span></div>
-        <div class="zone-row"><div class="zone-dot" style="background:#d95f1a"></div><div style="flex:1" id="z2">Mur façade Est</div><div style="font-family:var(--mono);font-size:11px;color:#df9060">48/100</div><span class="badge bo2" style="font-size:9px" id="z2b">Dégradé</span></div>
+        <div class="zone-row"><div class="zone-dot" style="background:#c83a3a"></div><div style="flex:1" id="z1">Toiture â Zone Nord</div><div style="font-family:var(--mono);font-size:11px;color:#e07a7a">32/100</div><span class="badge br" style="font-size:9px" id="z1b">Critique</span></div>
+        <div class="zone-row"><div class="zone-dot" style="background:#d95f1a"></div><div style="flex:1" id="z2">Mur faÃ§ade Est</div><div style="font-family:var(--mono);font-size:11px;color:#df9060">48/100</div><span class="badge bo2" style="font-size:9px" id="z2b">DÃ©gradÃ©</span></div>
         <div class="zone-row"><div class="zone-dot" style="background:#c8913a"></div><div style="flex:1" id="z3">Menuiseries RDC</div><div style="font-family:var(--mono);font-size:11px;color:#dfbf6a">55/100</div><span class="badge by" style="font-size:9px" id="z3b">Moyen</span></div>
-        <div class="zone-row"><div class="zone-dot" style="background:#2cb870"></div><div style="flex:1" id="z4">Mur façade Ouest</div><div style="font-family:var(--mono);font-size:11px;color:#74d4a0">76/100</div><span class="badge bg2" style="font-size:9px" id="z4b">Correct</span></div>
+        <div class="zone-row"><div class="zone-dot" style="background:#2cb870"></div><div style="flex:1" id="z4">Mur faÃ§ade Ouest</div><div style="font-family:var(--mono);font-size:11px;color:#74d4a0">76/100</div><span class="badge bg2" style="font-size:9px" id="z4b">Correct</span></div>
         <div class="zone-row"><div class="zone-dot" style="background:#2cb870"></div><div style="flex:1" id="z5">Plancher bas</div><div style="font-family:var(--mono);font-size:11px;color:#74d4a0">82/100</div><span class="badge bg2" style="font-size:9px" id="z5b">Bon</span></div>
       </div>
       <div style="margin-top:10px;padding:9px 11px;background:var(--bg3);border-radius:3px;font-size:12px;color:var(--tdim);line-height:1.6">
-        <strong style="color:var(--accent)" id="ai-lbl">Analyse IA :</strong> <span id="ai-txt">2 zones critiques détectées — Toiture Nord et Façade Est. ROI estimé à 18 mois.</span>
+        <strong style="color:var(--accent)" id="ai-lbl">Analyse IA :</strong> <span id="ai-txt">2 zones critiques dÃ©tectÃ©es â Toiture Nord et FaÃ§ade Est. ROI estimÃ© Ã  18 mois.</span>
       </div>
     </div>
   </div>
@@ -479,7 +483,7 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
     <div class="plan-viewer-wrap" id="plan-wrap">
       <div id="plan-ph" style="padding:50px 20px;text-align:center;color:var(--tdim)">
         <svg viewBox="0 0 24 24" style="width:40px;height:40px;stroke:var(--tdim);fill:none;stroke-width:1;margin:0 auto 10px;display:block"><path d="M3 3h18v18H3z"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg>
-        <div style="font-family:var(--mono);font-size:11px;letter-spacing:1.5px;text-transform:uppercase" id="no-plan">Aucun plan importé</div>
+        <div style="font-family:var(--mono);font-size:11px;letter-spacing:1.5px;text-transform:uppercase" id="no-plan">Aucun plan importÃ©</div>
         <div style="font-size:12px;margin-top:4px" id="no-plan-s">Importez un plan ou utilisez Google Maps / Cadastre</div>
       </div>
       <img id="plan-img" style="display:none;max-width:100%;cursor:crosshair" onclick="placeMarker(event)" title="Cliquez pour annoter une zone thermique">
@@ -493,7 +497,7 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
       <button class="btn bg bsm" onclick="document.getElementById('maps-card').style.display='none'">Fermer</button>
     </div>
     <div class="field">
-      <label id="maps-addr-l">Adresse du bâtiment</label>
+      <label id="maps-addr-l">Adresse du bÃ¢timent</label>
       <div style="display:flex;gap:6px">
         <input id="maps-in" type="text" placeholder="Ex : 12 rue des Acacias, 78200 Les Mureaux" style="flex:1;background:var(--bg2);border:1px solid var(--bdr2);border-radius:3px;padding:8px 10px;color:var(--txt);font-size:12.5px;outline:none">
         <button class="btn bp bsm" onclick="searchMaps()" id="maps-search-btn">Rechercher</button>
@@ -509,14 +513,14 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
   </div>
 
   <div class="card">
-    <div class="ch" id="ch-opendata">Sources de données ouvertes — Plans &amp; Cadastre</div>
+    <div class="ch" id="ch-opendata">Sources de donnÃ©es ouvertes â Plans &amp; Cadastre</div>
     <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:9px">
-      <a href="https://cadastre.gouv.fr" target="_blank" class="data-source-card"><div class="dsc-name" style="color:var(--accent)">Cadastre.gouv.fr</div><div class="dsc-desc">Plans cadastraux officiels — Toutes parcelles France</div></a>
-      <a href="https://bdnb.io" target="_blank" class="data-source-card"><div class="dsc-name" style="color:var(--cool)">BDNB</div><div class="dsc-desc">Base Données Nationale Bâtiments — 28M logements</div></a>
-      <a href="https://www.geoportail.gouv.fr" target="_blank" class="data-source-card"><div class="dsc-name" style="color:var(--grn)">Géoportail IGN</div><div class="dsc-desc">Vue aérienne HD — Orthophotos — France entière</div></a>
-      <a href="https://data.gouv.fr" target="_blank" class="data-source-card"><div class="dsc-name" style="color:var(--gold)">data.gouv.fr</div><div class="dsc-desc">Données ouvertes DPE, consommations, bâtiments</div></a>
+      <a href="https://cadastre.gouv.fr" target="_blank" class="data-source-card"><div class="dsc-name" style="color:var(--accent)">Cadastre.gouv.fr</div><div class="dsc-desc">Plans cadastraux officiels â Toutes parcelles France</div></a>
+      <a href="https://bdnb.io" target="_blank" class="data-source-card"><div class="dsc-name" style="color:var(--cool)">BDNB</div><div class="dsc-desc">Base DonnÃ©es Nationale BÃ¢timents â 28M logements</div></a>
+      <a href="https://www.geoportail.gouv.fr" target="_blank" class="data-source-card"><div class="dsc-name" style="color:var(--grn)">GÃ©oportail IGN</div><div class="dsc-desc">Vue aÃ©rienne HD â Orthophotos â France entiÃ¨re</div></a>
+      <a href="https://data.gouv.fr" target="_blank" class="data-source-card"><div class="dsc-name" style="color:var(--gold)">data.gouv.fr</div><div class="dsc-desc">DonnÃ©es ouvertes DPE, consommations, bÃ¢timents</div></a>
       <a href="https://www.openstreetmap.org" target="_blank" class="data-source-card"><div class="dsc-name" style="color:var(--grn)">OpenStreetMap</div><div class="dsc-desc">Cartographie mondiale ouverte</div></a>
-      <a href="https://browser.dataspace.copernicus.eu" target="_blank" class="data-source-card"><div class="dsc-name" style="color:var(--purple)">Copernicus ESA</div><div class="dsc-desc">Images satellite thermiques infrarouges — Monde</div></a>
+      <a href="https://browser.dataspace.copernicus.eu" target="_blank" class="data-source-card"><div class="dsc-name" style="color:var(--purple)">Copernicus ESA</div><div class="dsc-desc">Images satellite thermiques infrarouges â Monde</div></a>
     </div>
   </div>
 </div>
@@ -524,61 +528,61 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
 <!-- INSTITUTIONS -->
 <div id="tab-institutions" class="sec">
   <div class="rule"></div>
-  <div style="background:rgba(200,145,58,.08);border:1px solid rgba(200,145,58,.25);border-radius:3px;padding:10px 14px;margin-bottom:12px;font-size:12px;color:var(--tmid)">Annuaire de veille : ces organismes sont cités à titre informatif. Aucun n'est client, partenaire ou ne valide ThermoScanAI, et aucun logo n'est utilisé.</div>
-  <div class="ph"><div><div class="pt" id="pt-inst">Institutions &amp; Réglementation</div><div class="ps">France — Europe — International</div></div></div>
+  <div style="background:rgba(200,145,58,.08);border:1px solid rgba(200,145,58,.25);border-radius:3px;padding:10px 14px;margin-bottom:12px;font-size:12px;color:var(--tmid)">Annuaire de veille : ces organismes sont citÃ©s Ã  titre informatif. Aucun n'est client, partenaire ou ne valide ThermoScanAI, et aucun logo n'est utilisÃ©.</div>
+  <div class="ph"><div><div class="pt" id="pt-inst">Institutions &amp; RÃ©glementation</div><div class="ps">France â Europe â International</div></div></div>
   <div class="card">
-    <div class="ch" id="ch-min">Ministères français</div>
+    <div class="ch" id="ch-min">MinistÃ¨res franÃ§ais</div>
     <div class="inst-grid">
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(58,123,200,.15);color:var(--cool)">MIN</div><div><div class="inst-name">Min. Transition Écologique</div><div class="inst-role">Tutelle rénovation énergétique</div><div class="inst-desc">Pilote RE2020, Décret Tertiaire, MaPrimeRénov'.</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(58,123,200,.15);color:var(--cool)">MIN</div><div><div class="inst-name">Min. Transition Ãcologique</div><div class="inst-role">Tutelle rÃ©novation Ã©nergÃ©tique</div><div class="inst-desc">Pilote RE2020, DÃ©cret Tertiaire, MaPrimeRÃ©nov'.</div></div></div>
       <div class="inst-card"><div class="inst-icon" style="background:rgba(217,95,26,.15);color:var(--accent)">LOG</div><div><div class="inst-name">Min. du Logement</div><div class="inst-role">Politique logement social</div><div class="inst-desc">Supervise OPH, ESH, passoires thermiques 2025-2034.</div></div></div>
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(44,184,112,.15);color:var(--grn)">ECO</div><div><div class="inst-name">Min. de l'Économie</div><div class="inst-role">Financement CEE, Eco-PTZ</div><div class="inst-desc">Gère les Certificats d'Économies d'Énergie.</div></div></div>
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(124,92,186,.15);color:var(--purple)">INT</div><div><div class="inst-name">Min. de l'Intérieur</div><div class="inst-role">Collectivités territoriales</div><div class="inst-desc">Tutelle mairies, communes, EPCI.</div></div></div>
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(200,145,58,.15);color:var(--gold)">EDU</div><div><div class="inst-name">Min. Éducation Nationale</div><div class="inst-role">55 000 établissements scolaires</div><div class="inst-desc">Parc immobilier éducatif énergivore.</div></div></div>
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(200,58,58,.15);color:var(--red)">SAN</div><div><div class="inst-name">Min. de la Santé</div><div class="inst-role">3 000 hôpitaux et cliniques</div><div class="inst-desc">Obligation Décret Tertiaire, potentiel massif.</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(44,184,112,.15);color:var(--grn)">ECO</div><div><div class="inst-name">Min. de l'Ãconomie</div><div class="inst-role">Financement CEE, Eco-PTZ</div><div class="inst-desc">GÃ¨re les Certificats d'Ãconomies d'Ãnergie.</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(124,92,186,.15);color:var(--purple)">INT</div><div><div class="inst-name">Min. de l'IntÃ©rieur</div><div class="inst-role">CollectivitÃ©s territoriales</div><div class="inst-desc">Tutelle mairies, communes, EPCI.</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(200,145,58,.15);color:var(--gold)">EDU</div><div><div class="inst-name">Min. Ãducation Nationale</div><div class="inst-role">55 000 Ã©tablissements scolaires</div><div class="inst-desc">Parc immobilier Ã©ducatif Ã©nergivore.</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(200,58,58,.15);color:var(--red)">SAN</div><div><div class="inst-name">Min. de la SantÃ©</div><div class="inst-role">3 000 hÃ´pitaux et cliniques</div><div class="inst-desc">Obligation DÃ©cret Tertiaire, potentiel massif.</div></div></div>
     </div>
   </div>
   <div class="card">
-    <div class="ch" id="ch-agencies">Agences publiques — Partenariats prioritaires</div>
+    <div class="ch" id="ch-agencies">Agences publiques â Partenariats prioritaires</div>
     <div class="inst-grid">
-      <div class="inst-card" style="border-color:rgba(217,95,26,.3)"><div class="inst-icon" style="background:rgba(217,95,26,.2);color:var(--accent)">FR</div><div><div class="inst-name">France Rénov'</div><div class="inst-role">Priorité 1 — Référencement</div><div class="inst-desc">Service public rénovation. Visibilité auprès de millions de propriétaires. france-renov.gouv.fr</div></div></div>
-      <div class="inst-card" style="border-color:rgba(44,184,112,.3)"><div class="inst-icon" style="background:rgba(44,184,112,.2);color:var(--grn)">AD</div><div><div class="inst-name">ADEME</div><div class="inst-role">Priorité 2 — Programme FAIRE</div><div class="inst-desc">Référencement d'outils numériques d'analyse. Certification nationale. ademe.fr</div></div></div>
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(58,123,200,.15);color:var(--cool)">AN</div><div><div class="inst-name">ANAH</div><div class="inst-role">Gestion MaPrimeRénov'</div><div class="inst-desc">Agrément opérateur = accompagnement dossiers clients. anah.gouv.fr</div></div></div>
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(200,145,58,.15);color:var(--gold)">CS</div><div><div class="inst-name">CSTB</div><div class="inst-role">Certification technique</div><div class="inst-desc">Labels de performance, référencement outils. cstb.fr</div></div></div>
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(124,92,186,.15);color:var(--purple)">CE</div><div><div class="inst-name">CEREMA</div><div class="inst-role">Data bâtiments — BDNB</div><div class="inst-desc">Partenariat data, bases territoriales. cerema.fr</div></div></div>
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(200,58,58,.15);color:var(--red)">PB</div><div><div class="inst-name">Plan Bâtiment Durable</div><div class="inst-role">Programme interministériel</div><div class="inst-desc">Réseau professionnel, marchés publics. planbatimentdurable.fr</div></div></div>
+      <div class="inst-card" style="border-color:rgba(217,95,26,.3)"><div class="inst-icon" style="background:rgba(217,95,26,.2);color:var(--accent)">FR</div><div><div class="inst-name">France RÃ©nov'</div><div class="inst-role">PrioritÃ© 1 â RÃ©fÃ©rencement</div><div class="inst-desc">Service public rÃ©novation. VisibilitÃ© auprÃ¨s de millions de propriÃ©taires. france-renov.gouv.fr</div></div></div>
+      <div class="inst-card" style="border-color:rgba(44,184,112,.3)"><div class="inst-icon" style="background:rgba(44,184,112,.2);color:var(--grn)">AD</div><div><div class="inst-name">ADEME</div><div class="inst-role">PrioritÃ© 2 â Programme FAIRE</div><div class="inst-desc">RÃ©fÃ©rencement d'outils numÃ©riques d'analyse. Certification nationale. ademe.fr</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(58,123,200,.15);color:var(--cool)">AN</div><div><div class="inst-name">ANAH</div><div class="inst-role">Gestion MaPrimeRÃ©nov'</div><div class="inst-desc">AgrÃ©ment opÃ©rateur = accompagnement dossiers clients. anah.gouv.fr</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(200,145,58,.15);color:var(--gold)">CS</div><div><div class="inst-name">CSTB</div><div class="inst-role">Certification technique</div><div class="inst-desc">Labels de performance, rÃ©fÃ©rencement outils. cstb.fr</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(124,92,186,.15);color:var(--purple)">CE</div><div><div class="inst-name">CEREMA</div><div class="inst-role">Data bÃ¢timents â BDNB</div><div class="inst-desc">Partenariat data, bases territoriales. cerema.fr</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(200,58,58,.15);color:var(--red)">PB</div><div><div class="inst-name">Plan BÃ¢timent Durable</div><div class="inst-role">Programme interministÃ©riel</div><div class="inst-desc">RÃ©seau professionnel, marchÃ©s publics. planbatimentdurable.fr</div></div></div>
     </div>
   </div>
   <div class="card">
     <div class="ch" id="ch-intl">Organismes internationaux</div>
     <div class="inst-grid">
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(58,123,200,.2);color:var(--cool)">BM</div><div><div class="inst-name">Banque Mondiale</div><div class="inst-role">189 pays — Programmes logement</div><div class="inst-desc">Finance construction et rénovation mondiale. worldbank.org</div></div></div>
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(44,184,112,.15);color:var(--grn)">PN</div><div><div class="inst-name">PNUD</div><div class="inst-role">Nations Unies — Efficacité énergétique</div><div class="inst-desc">Programmes pays en développement. undp.org</div></div></div>
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(217,95,26,.15);color:var(--accent)">AF</div><div><div class="inst-name">AFD</div><div class="inst-role">Afrique, Asie, Amérique latine</div><div class="inst-desc">Financement projets énergétiques. afd.fr</div></div></div>
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(200,145,58,.15);color:var(--gold)">BA</div><div><div class="inst-name">BAD</div><div class="inst-role">Banque Africaine — 54 pays</div><div class="inst-desc">Construction durable Afrique. afdb.org</div></div></div>
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(44,184,112,.15);color:var(--grn)">GC</div><div><div class="inst-name">Green Climate Fund</div><div class="inst-role">Fonds Vert ONU — Carbone</div><div class="inst-desc">Finance projets décarbonation. greenclimate.fund</div></div></div>
-      <div class="inst-card"><div class="inst-icon" style="background:rgba(124,92,186,.15);color:var(--purple)">AI</div><div><div class="inst-name">AIE</div><div class="inst-role">Agence Internationale Énergie</div><div class="inst-desc">Standards mondiaux efficacité. iea.org</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(58,123,200,.2);color:var(--cool)">BM</div><div><div class="inst-name">Banque Mondiale</div><div class="inst-role">189 pays â Programmes logement</div><div class="inst-desc">Finance construction et rÃ©novation mondiale. worldbank.org</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(44,184,112,.15);color:var(--grn)">PN</div><div><div class="inst-name">PNUD</div><div class="inst-role">Nations Unies â EfficacitÃ© Ã©nergÃ©tique</div><div class="inst-desc">Programmes pays en dÃ©veloppement. undp.org</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(217,95,26,.15);color:var(--accent)">AF</div><div><div class="inst-name">AFD</div><div class="inst-role">Afrique, Asie, AmÃ©rique latine</div><div class="inst-desc">Financement projets Ã©nergÃ©tiques. afd.fr</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(200,145,58,.15);color:var(--gold)">BA</div><div><div class="inst-name">BAD</div><div class="inst-role">Banque Africaine â 54 pays</div><div class="inst-desc">Construction durable Afrique. afdb.org</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(44,184,112,.15);color:var(--grn)">GC</div><div><div class="inst-name">Green Climate Fund</div><div class="inst-role">Fonds Vert ONU â Carbone</div><div class="inst-desc">Finance projets dÃ©carbonation. greenclimate.fund</div></div></div>
+      <div class="inst-card"><div class="inst-icon" style="background:rgba(124,92,186,.15);color:var(--purple)">AI</div><div><div class="inst-name">AIE</div><div class="inst-role">Agence Internationale Ãnergie</div><div class="inst-desc">Standards mondiaux efficacitÃ©. iea.org</div></div></div>
     </div>
   </div>
   <div class="card">
-    <div class="ch" id="ch-reg">Réglementation française</div>
+    <div class="ch" id="ch-reg">RÃ©glementation franÃ§aise</div>
     <div class="reg-wrap" id="reg-fr">
       <div class="rtag" style="background:rgba(217,95,26,.12);color:var(--accent);border-color:rgba(217,95,26,.3)">RE2020</div>
-      <div class="rtag" style="background:rgba(58,123,200,.12);color:var(--cool);border-color:rgba(58,123,200,.3)">Décret Tertiaire</div>
+      <div class="rtag" style="background:rgba(58,123,200,.12);color:var(--cool);border-color:rgba(58,123,200,.3)">DÃ©cret Tertiaire</div>
       <div class="rtag" style="background:rgba(200,145,58,.12);color:var(--gold);border-color:rgba(200,145,58,.3)">BACS 2025</div>
       <div class="rtag" style="background:rgba(44,184,112,.12);color:var(--grn);border-color:rgba(44,184,112,.3)">DPE 3CL</div>
-      <div class="rtag" style="background:rgba(124,92,186,.12);color:var(--purple);border-color:rgba(124,92,186,.3)">MaPrimeRénov'</div>
+      <div class="rtag" style="background:rgba(124,92,186,.12);color:var(--purple);border-color:rgba(124,92,186,.3)">MaPrimeRÃ©nov'</div>
       <div class="rtag" style="background:rgba(217,95,26,.12);color:var(--accent);border-color:rgba(217,95,26,.3)">CEE</div>
       <div class="rtag" style="background:rgba(58,123,200,.12);color:var(--cool);border-color:rgba(58,123,200,.3)">Eco-PTZ</div>
       <div class="rtag" style="background:rgba(44,184,112,.12);color:var(--grn);border-color:rgba(44,184,112,.3)">TVA 5,5%</div>
       <div class="rtag" style="background:rgba(200,145,58,.12);color:var(--gold);border-color:rgba(200,145,58,.3)">BBC Effinergie</div>
       <div class="rtag" style="background:rgba(124,92,186,.12);color:var(--purple);border-color:rgba(124,92,186,.3)">HQE</div>
-      <div class="rtag" style="background:rgba(200,58,58,.12);color:var(--red);border-color:rgba(200,58,58,.3)">Passoires G — 2025</div>
-      <div class="rtag" style="background:rgba(200,58,58,.12);color:var(--red);border-color:rgba(200,58,58,.3)">Passoires F — 2028</div>
-      <div class="rtag" style="background:rgba(200,58,58,.12);color:var(--red);border-color:rgba(200,58,58,.3)">Passoires E — 2034</div>
+      <div class="rtag" style="background:rgba(200,58,58,.12);color:var(--red);border-color:rgba(200,58,58,.3)">Passoires G â 2025</div>
+      <div class="rtag" style="background:rgba(200,58,58,.12);color:var(--red);border-color:rgba(200,58,58,.3)">Passoires F â 2028</div>
+      <div class="rtag" style="background:rgba(200,58,58,.12);color:var(--red);border-color:rgba(200,58,58,.3)">Passoires E â 2034</div>
     </div>
   </div>
   <div class="card">
-    <div class="ch" id="ch-intlreg">Réglementation internationale</div>
+    <div class="ch" id="ch-intlreg">RÃ©glementation internationale</div>
     <div class="reg-wrap">
       <div class="rtag" style="background:rgba(58,123,200,.12);color:var(--cool);border-color:rgba(58,123,200,.3)">ASHRAE 90.1 (USA)</div>
       <div class="rtag" style="background:rgba(44,184,112,.12);color:var(--grn);border-color:rgba(44,184,112,.3)">EPBD (Europe)</div>
@@ -588,7 +592,7 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
       <div class="rtag" style="background:rgba(200,58,58,.12);color:var(--red);border-color:rgba(200,58,58,.3)">ISO 50001</div>
       <div class="rtag" style="background:rgba(58,123,200,.12);color:var(--cool);border-color:rgba(58,123,200,.3)">GEG (Allemagne)</div>
       <div class="rtag" style="background:rgba(44,184,112,.12);color:var(--grn);border-color:rgba(44,184,112,.3)">EPC (Royaume-Uni)</div>
-      <div class="rtag" style="background:rgba(200,145,58,.12);color:var(--gold);border-color:rgba(200,145,58,.3)">ESTIDAMA (Émirats)</div>
+      <div class="rtag" style="background:rgba(200,145,58,.12);color:var(--gold);border-color:rgba(200,145,58,.3)">ESTIDAMA (Ãmirats)</div>
       <div class="rtag" style="background:rgba(217,95,26,.12);color:var(--accent);border-color:rgba(217,95,26,.3)">GRIHA (Inde)</div>
       <div class="rtag" style="background:rgba(124,92,186,.12);color:var(--purple);border-color:rgba(124,92,186,.3)">Accord de Paris Art.6</div>
     </div>
@@ -598,7 +602,7 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
 <!-- SITE VITRINE -->
 <div id="tab-site" class="sec">
   <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="pt-site">Site vitrine</div><div class="ps">Déployé sur Netlify</div></div><a href="https://endenemoudoumboujossv-web.github.io/thermoscanai/" target="_blank" class="btn bo bsm" id="site-live-btn">Voir la page GitHub</a></div>
+  <div class="ph"><div><div class="pt" id="pt-site">Site vitrine</div><div class="ps">DÃ©ployÃ© sur Netlify</div></div><a href="https://endenemoudoumboujossv-web.github.io/thermoscanai/" target="_blank" class="btn bo bsm" id="site-live-btn">Voir la page GitHub</a></div>
   <div style="background:var(--bg1);border:1px solid var(--bdr2);border-radius:3px;overflow:hidden">
     <div style="background:var(--bg2);border-bottom:1px solid var(--bdr);padding:10px 22px;display:flex;justify-content:space-between;align-items:center">
       <div style="font-family:var(--cond);font-size:17px;font-weight:800;text-transform:uppercase">Thermoscan<b style="color:var(--accent)">AI</b></div>
@@ -606,19 +610,19 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
       <a href="#audit" onclick="nav('audit');return false;" class="btn bp bsm" id="lp-cta1">Tester le score gratuit</a>
     </div>
     <div style="padding:46px 34px 40px;text-align:center;background:radial-gradient(ellipse 80% 60% at 50% -10%,rgba(217,95,26,.07) 0%,transparent 70%)">
-      <div style="font-family:var(--mono);font-size:10px;letter-spacing:3px;color:var(--accent);text-transform:uppercase;margin-bottom:13px;display:flex;align-items:center;justify-content:center;gap:8px"><span style="width:26px;height:1px;background:var(--accent);opacity:.4;display:block"></span><span id="lp-badge">Pré-audit thermique assisté par IA — version bêta</span><span style="width:26px;height:1px;background:var(--accent);opacity:.4;display:block"></span></div>
-      <h1 style="font-family:var(--cond);font-size:38px;font-weight:800;line-height:1.06;text-transform:uppercase;margin-bottom:12px"><span id="lp-h1a">Détectez les pertes thermiques</span><br><span id="lp-h1b">avec l'IA</span></h1>
-      <p style="font-size:14px;color:var(--tmid);max-width:490px;margin:0 auto 24px;line-height:1.65;font-weight:300" id="lp-sub">Pré-audit thermique indicatif. Rapport sous 48 heures après réception des informations. Du logement individuel aux bâtiments tertiaires. Paiement Stripe sécurisé.</p>
+      <div style="font-family:var(--mono);font-size:10px;letter-spacing:3px;color:var(--accent);text-transform:uppercase;margin-bottom:13px;display:flex;align-items:center;justify-content:center;gap:8px"><span style="width:26px;height:1px;background:var(--accent);opacity:.4;display:block"></span><span id="lp-badge">PrÃ©-audit thermique assistÃ© par IA â version bÃªta</span><span style="width:26px;height:1px;background:var(--accent);opacity:.4;display:block"></span></div>
+      <h1 style="font-family:var(--cond);font-size:38px;font-weight:800;line-height:1.06;text-transform:uppercase;margin-bottom:12px"><span id="lp-h1a">DÃ©tectez les pertes thermiques</span><br><span id="lp-h1b">avec l'IA</span></h1>
+      <p style="font-size:14px;color:var(--tmid);max-width:490px;margin:0 auto 24px;line-height:1.65;font-weight:300" id="lp-sub">PrÃ©-audit thermique indicatif. Rapport sous 48 heures aprÃ¨s rÃ©ception des informations. Du logement individuel aux bÃ¢timents tertiaires. Paiement Stripe sÃ©curisÃ©.</p>
       <div style="display:flex;gap:9px;justify-content:center;flex-wrap:wrap">
-        <a href="https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05" target="_blank" class="btn bp" style="padding:9px 20px;font-size:13px" id="lp-btn1">Score gratuit — puis Audit 199 €</a>
-        <button class="btn bcl" style="padding:9px 16px;font-size:13px" onclick="nav('agents')" id="lp-btn2">25 guides thématiques</button>
+        <a href="https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05" target="_blank" class="btn bp" style="padding:9px 20px;font-size:13px" id="lp-btn1">Score gratuit â puis Audit 199 â¬</a>
+        <button class="btn bcl" style="padding:9px 16px;font-size:13px" onclick="nav('agents')" id="lp-btn2">25 guides thÃ©matiques</button>
       </div>
     </div>
     <div style="display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--bdr)">
-      <div style="padding:16px;border-right:1px solid var(--bdr)"><div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:4px" id="feat1-l">Stripe</div><div style="font-family:var(--cond);font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:2px" id="feat1-t">Paiement sécurisé</div><div style="font-size:11px;color:var(--tdim)" id="feat1-d">199 € / 349 € / 599 € — à distance</div></div>
-      <div style="padding:16px;border-right:1px solid var(--bdr)"><div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:4px" id="feat2-l">Langues</div><div style="font-family:var(--cond);font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:2px" id="feat2-t">7 langues</div><div style="font-size:11px;color:var(--tdim)" id="feat2-d">FR · EN · AR · ES · PT · SW · ZH</div></div>
-      <div style="padding:16px;border-right:1px solid var(--bdr)"><div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:4px" id="feat3-l">Thèmes</div><div style="font-family:var(--cond);font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:2px" id="feat3-t">25 guides</div><div style="font-size:11px;color:var(--tdim)" id="feat3-d">Isolation, chauffage, aides, réglementation, BIM</div></div>
-      <div style="padding:16px"><div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:4px" id="feat4-l">Sources publiques</div><div style="font-family:var(--cond);font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:2px" id="feat4-t">ADEME · ANAH</div><div style="font-size:11px;color:var(--tdim)" id="feat4-d">ADEME · ANAH · France Rénov' — cités à titre informatif, sans partenariat</div></div>
+      <div style="padding:16px;border-right:1px solid var(--bdr)"><div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:4px" id="feat1-l">Stripe</div><div style="font-family:var(--cond);font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:2px" id="feat1-t">Paiement sÃ©curisÃ©</div><div style="font-size:11px;color:var(--tdim)" id="feat1-d">199 â¬ / 349 â¬ / 599 â¬ â Ã  distance</div></div>
+      <div style="padding:16px;border-right:1px solid var(--bdr)"><div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:4px" id="feat2-l">Langues</div><div style="font-family:var(--cond);font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:2px" id="feat2-t">7 langues</div><div style="font-size:11px;color:var(--tdim)" id="feat2-d">FR Â· EN Â· AR Â· ES Â· PT Â· SW Â· ZH</div></div>
+      <div style="padding:16px;border-right:1px solid var(--bdr)"><div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:4px" id="feat3-l">ThÃ¨mes</div><div style="font-family:var(--cond);font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:2px" id="feat3-t">25 guides</div><div style="font-size:11px;color:var(--tdim)" id="feat3-d">Isolation, chauffage, aides, rÃ©glementation, BIM</div></div>
+      <div style="padding:16px"><div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:4px" id="feat4-l">Sources publiques</div><div style="font-family:var(--cond);font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:2px" id="feat4-t">ADEME Â· ANAH</div><div style="font-size:11px;color:var(--tdim)" id="feat4-d">ADEME Â· ANAH Â· France RÃ©nov' â citÃ©s Ã  titre informatif, sans partenariat</div></div>
     </div>
   </div>
 </div>
@@ -626,14 +630,14 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
 <!-- AGENTS OVERVIEW -->
 <div id="tab-agents" class="sec">
   <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="pt-agents">25 Guides thématiques</div><div class="ps">25 sujets de rénovation — réponses indicatives hors ligne</div></div><span class="badge bg2">25 guides disponibles</span></div>
+  <div class="ph"><div><div class="pt" id="pt-agents">25 Guides thÃ©matiques</div><div class="ps">25 sujets de rÃ©novation â rÃ©ponses indicatives hors ligne</div></div><span class="badge bg2">25 guides disponibles</span></div>
   <div style="display:grid;grid-template-columns:repeat(2,1fr);gap:11px" id="agents-grid"></div>
 </div>
 
 <!-- CHAT -->
 <div id="tab-chat" class="sec">
   <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="chat-pt">Guide thématique</div><div class="ps" id="chat-ps">Réponses indicatives hors ligne — ne remplace pas un professionnel</div></div></div>
+  <div class="ph"><div><div class="pt" id="chat-pt">Guide thÃ©matique</div><div class="ps" id="chat-ps">RÃ©ponses indicatives hors ligne â ne remplace pas un professionnel</div></div></div>
   <div class="agent-wrap">
     <div class="agent-list" id="agent-list-panel"></div>
     <div class="chat-panel">
@@ -645,7 +649,7 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
       <div class="chat-msgs" id="chat-msgs"></div>
       <div class="chat-in-area">
         <div class="chat-row">
-          <textarea id="chat-in" placeholder="Posez votre question (réponse locale, sans IA générative)..." onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendMsg()}"></textarea>
+          <textarea id="chat-in" placeholder="Posez votre question (rÃ©ponse locale, sans IA gÃ©nÃ©rative)..." onkeydown="if(event.key==='Enter'&&!event.shiftKey){event.preventDefault();sendMsg()}"></textarea>
           <button class="btn bp" onclick="sendMsg()" id="chat-send-btn">Envoyer</button>
         </div>
       </div>
@@ -653,13 +657,13 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
   </div>
 </div>
 
-<!-- PRÉ-AUDIT -->
+<!-- PRÃ-AUDIT -->
 <div id="tab-audit" class="sec">
   <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="pt-audit">Pré-audit client</div><div class="ps" id="ps-audit">Questionnaire intelligent — Freemium mondial</div></div></div>
+  <div class="ph"><div><div class="pt" id="pt-audit">PrÃ©-audit client</div><div class="ps" id="ps-audit">Questionnaire intelligent â Freemium mondial</div></div></div>
   <div class="fbanner">
-    <div><div class="fb-t" id="aud-free-t">Score thermique gratuit</div><div class="fb-s" id="aud-free-s">Résultat immédiat. Rapport PDF complet à partir de 199 € via Stripe.</div></div>
-    <a href="https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05" target="_blank" class="btn bp bsm" id="aud-free-btn">Commander 199 €</a>
+    <div><div class="fb-t" id="aud-free-t">Score thermique gratuit</div><div class="fb-s" id="aud-free-s">RÃ©sultat immÃ©diat. Rapport PDF complet Ã  partir de 199 â¬ via Stripe.</div></div>
+    <a href="https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05" target="_blank" class="btn bp bsm" id="aud-free-btn">Commander 199 â¬</a>
   </div>
   <div class="card">
     <div class="wsteps">
@@ -669,30 +673,30 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
       <div class="g2">
         <div class="field"><label id="fl-nom">Nom du client</label><input id="an" type="text" placeholder="Ex : Jean Dupont"></div>
         <div class="field"><label id="fl-adr">Adresse ou ville du bien</label><input id="aa" type="text" placeholder="Ex : 12 rue des Acacias, 78200 Les Mureaux"></div>
-        <div class="field"><label id="fl-pays">Pays</label><select id="apays"><option>France</option><option>Belgique</option><option>Suisse</option><option>Cameroun</option><option>Sénégal</option><option>Côte d'Ivoire</option><option>Maroc</option><option>Algérie</option><option>Tunisie</option><option>Nigeria</option><option>États-Unis</option><option>Royaume-Uni</option><option>Allemagne</option><option>Autre pays</option></select></div>
-        <div class="field"><label id="fl-type">Type de bâtiment</label><select id="at"><option value="">Sélectionner</option><option>Maison individuelle</option><option>Appartement</option><option>Immeuble collectif</option><option>Logement social HLM</option><option>Bureaux / tertiaire</option><option>École / université</option><option>Hôpital / clinique</option><option>EHPAD / résidence senior</option><option>Entrepôt / industrie</option><option>Commerce</option><option>Data center</option></select></div>
-        <div class="field"><label id="fl-surf">Surface (m²)</label><input id="as2" type="number" placeholder="Ex : 120" min="10"></div>
-        <div class="field"><label id="fl-annee">Année de construction</label><select id="ay"><option value="">Sélectionner</option><option value="avant1948">Avant 1948</option><option value="1948-1974">1948 — 1974</option><option value="1975-1988">1975 — 1988</option><option value="1989-2000">1989 — 2000</option><option value="2001-2012">2001 — 2012</option><option value="apres2012">Après 2012</option></select></div>
+        <div class="field"><label id="fl-pays">Pays</label><select id="apays"><option>France</option><option>Belgique</option><option>Suisse</option><option>Cameroun</option><option>SÃ©nÃ©gal</option><option>CÃ´te d'Ivoire</option><option>Maroc</option><option>AlgÃ©rie</option><option>Tunisie</option><option>Nigeria</option><option>Ãtats-Unis</option><option>Royaume-Uni</option><option>Allemagne</option><option>Autre pays</option></select></div>
+        <div class="field"><label id="fl-type">Type de bÃ¢timent</label><select id="at"><option value="">SÃ©lectionner</option><option>Maison individuelle</option><option>Appartement</option><option>Immeuble collectif</option><option>Logement social HLM</option><option>Bureaux / tertiaire</option><option>Ãcole / universitÃ©</option><option>HÃ´pital / clinique</option><option>EHPAD / rÃ©sidence senior</option><option>EntrepÃ´t / industrie</option><option>Commerce</option><option>Data center</option></select></div>
+        <div class="field"><label id="fl-surf">Surface (mÂ²)</label><input id="as2" type="number" placeholder="Ex : 120" min="10"></div>
+        <div class="field"><label id="fl-annee">AnnÃ©e de construction</label><select id="ay"><option value="">SÃ©lectionner</option><option value="avant1948">Avant 1948</option><option value="1948-1974">1948 â 1974</option><option value="1975-1988">1975 â 1988</option><option value="1989-2000">1989 â 2000</option><option value="2001-2012">2001 â 2012</option><option value="apres2012">AprÃ¨s 2012</option></select></div>
       </div>
       <button class="btn bp" onclick="ws(2)" id="btn-next1">Continuer</button>
     </div>
     <div class="wb" id="step2">
       <div class="g2">
-        <div class="field"><label id="fl-to">Isolation toiture</label><select id="ato"><option value="aucune">Aucune</option><option value="faible">Faible — inférieure à 100 mm</option><option value="moyenne">Moyenne — 100 à 200 mm</option><option value="bonne">Bonne — supérieure à 200 mm</option></select></div>
-        <div class="field"><label id="fl-mu">Isolation des murs</label><select id="amu"><option value="aucune">Aucune</option><option value="int">Intérieure (ITI)</option><option value="ext">Extérieure (ITE)</option><option value="inc">Non déterminé</option></select></div>
+        <div class="field"><label id="fl-to">Isolation toiture</label><select id="ato"><option value="aucune">Aucune</option><option value="faible">Faible â infÃ©rieure Ã  100 mm</option><option value="moyenne">Moyenne â 100 Ã  200 mm</option><option value="bonne">Bonne â supÃ©rieure Ã  200 mm</option></select></div>
+        <div class="field"><label id="fl-mu">Isolation des murs</label><select id="amu"><option value="aucune">Aucune</option><option value="int">IntÃ©rieure (ITI)</option><option value="ext">ExtÃ©rieure (ITE)</option><option value="inc">Non dÃ©terminÃ©</option></select></div>
         <div class="field"><label id="fl-vi">Type de vitrage</label><select id="avi"><option value="simple">Simple vitrage</option><option value="double">Double vitrage</option><option value="dperf">Double vitrage performant</option><option value="triple">Triple vitrage</option><option value="aucun">Pas de vitrage</option></select></div>
-        <div class="field"><label id="fl-pl">Isolation plancher bas</label><select id="apl"><option value="aucune">Non isolé</option><option value="part">Partiellement isolé</option><option value="ok">Bien isolé</option></select></div>
-        <div class="field"><label id="fl-pt">Ponts thermiques visibles</label><select id="apt"><option value="oui">Oui — humidité, moisissures</option><option value="prob">Probables</option><option value="non">Non / Inconnu</option></select></div>
-        <div class="field"><label id="fl-fa">Facture énergie annuelle (€)</label><input id="afa" type="number" placeholder="Ex : 2 400"></div>
+        <div class="field"><label id="fl-pl">Isolation plancher bas</label><select id="apl"><option value="aucune">Non isolÃ©</option><option value="part">Partiellement isolÃ©</option><option value="ok">Bien isolÃ©</option></select></div>
+        <div class="field"><label id="fl-pt">Ponts thermiques visibles</label><select id="apt"><option value="oui">Oui â humiditÃ©, moisissures</option><option value="prob">Probables</option><option value="non">Non / Inconnu</option></select></div>
+        <div class="field"><label id="fl-fa">Facture Ã©nergie annuelle (â¬)</label><input id="afa" type="number" placeholder="Ex : 2 400"></div>
       </div>
       <div style="display:flex;gap:7px"><button class="btn bg" onclick="ws(1)" id="btn-back2">Retour</button><button class="btn bp" onclick="ws(3)" id="btn-next2">Continuer</button></div>
     </div>
     <div class="wb" id="step3">
       <div class="g2">
-        <div class="field"><label id="fl-ch">Chauffage principal</label><select id="ach"><option value="fuel">Chaudière fioul</option><option value="gaz">Chaudière gaz ancienne</option><option value="gazc">Chaudière gaz condensation</option><option value="elec">Radiateurs électriques</option><option value="pac">Pompe à chaleur</option><option value="bois">Bois / biomasse</option><option value="clim">Climatisation réversible</option><option value="aucun">Aucun</option></select></div>
-        <div class="field"><label id="fl-ec">Eau chaude sanitaire</label><select id="aec"><option value="elec">Chauffe-eau électrique</option><option value="gaz">Chaudière gaz</option><option value="thermo">Thermodynamique</option><option value="sol">Solaire thermique</option></select></div>
+        <div class="field"><label id="fl-ch">Chauffage principal</label><select id="ach"><option value="fuel">ChaudiÃ¨re fioul</option><option value="gaz">ChaudiÃ¨re gaz ancienne</option><option value="gazc">ChaudiÃ¨re gaz condensation</option><option value="elec">Radiateurs Ã©lectriques</option><option value="pac">Pompe Ã  chaleur</option><option value="bois">Bois / biomasse</option><option value="clim">Climatisation rÃ©versible</option><option value="aucun">Aucun</option></select></div>
+        <div class="field"><label id="fl-ec">Eau chaude sanitaire</label><select id="aec"><option value="elec">Chauffe-eau Ã©lectrique</option><option value="gaz">ChaudiÃ¨re gaz</option><option value="thermo">Thermodynamique</option><option value="sol">Solaire thermique</option></select></div>
         <div class="field"><label id="fl-vm">Ventilation</label><select id="avm"><option value="aucune">Aucune / naturelle</option><option value="simple">VMC simple flux</option><option value="double">VMC double flux</option></select></div>
-        <div class="field"><label id="fl-ob">Objectif principal</label><select id="aob"><option value="eco">Réduire les factures</option><option value="dpe">Améliorer le DPE</option><option value="conf">Améliorer le confort</option><option value="reno">Préparer des travaux</option><option value="aide">Accéder aux aides</option><option value="ville">Programme municipal</option></select></div>
+        <div class="field"><label id="fl-ob">Objectif principal</label><select id="aob"><option value="eco">RÃ©duire les factures</option><option value="dpe">AmÃ©liorer le DPE</option><option value="conf">AmÃ©liorer le confort</option><option value="reno">PrÃ©parer des travaux</option><option value="aide">AccÃ©der aux aides</option><option value="ville">Programme municipal</option></select></div>
       </div>
       <div style="display:flex;gap:7px"><button class="btn bg" onclick="ws(2)" id="btn-back3">Retour</button><button class="btn bp" onclick="calcS()" id="btn-calc">Calculer le score thermique</button></div>
     </div>
@@ -704,11 +708,11 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
       </div>
       <div class="card" style="margin:0 0 11px"><div class="ch" id="ch-postes">Analyse par poste</div><div id="sdets"></div></div>
       <div style="background:var(--adim);border:1px solid var(--abdr);border-radius:3px;padding:11px 14px;margin-bottom:11px;font-size:12.5px;line-height:1.6">
-        <strong style="color:var(--accent)" id="free-lbl">Freemium :</strong> <span id="free-txt">Score et 2 recommandations visibles. Rapport PDF complet avec plan d'action chiffré :</span>
+        <strong style="color:var(--accent)" id="free-lbl">Freemium :</strong> <span id="free-txt">Score et 2 recommandations visibles. Rapport PDF complet avec plan d'action chiffrÃ© :</span>
         <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
-          <a href="https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05" target="_blank" class="btn bp bxs" id="aud-p1">Essentiel — 199 €</a>
-          <a href="https://buy.stripe.com/6oUcN4etC0LY6Id74QeUU04" target="_blank" class="btn bp bxs" id="aud-p2">Complet — 349 €</a>
-          <a href="https://buy.stripe.com/cNi9AS2KU7am3w1gFqeUU06" target="_blank" class="btn bp bxs" id="aud-p3">Premium — 599 €</a>
+          <a href="https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05" target="_blank" class="btn bp bxs" id="aud-p1">Essentiel â 199 â¬</a>
+          <a href="https://buy.stripe.com/6oUcN4etC0LY6Id74QeUU04" target="_blank" class="btn bp bxs" id="aud-p2">Complet â 349 â¬</a>
+          <a href="https://buy.stripe.com/cNi9AS2KU7am3w1gFqeUU06" target="_blank" class="btn bp bxs" id="aud-p3">Premium â 599 â¬</a>
         </div>
       </div>
       <div style="display:flex;gap:7px;flex-wrap:wrap">
@@ -723,37 +727,37 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
 <!-- DEVIS -->
 <div id="tab-devis" class="sec">
   <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="pt-devis">Devis automatique</div><div class="ps" id="ps-devis">Document commercial — personnalisable</div></div><button class="btn bp bsm" onclick="window.print()" id="print-btn">Imprimer / PDF</button></div>
+  <div class="ph"><div><div class="pt" id="pt-devis">Devis automatique</div><div class="ps" id="ps-devis">Document commercial â personnalisable</div></div><button class="btn bp bsm" onclick="window.print()" id="print-btn">Imprimer / PDF</button></div>
   <div class="card">
     <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px">
       <div>
         <div class="dbrand">Thermoscan<b>AI</b></div>
-        <div style="font-family:var(--mono);font-size:10px;color:var(--tdim);letter-spacing:2px;margin-top:2px" id="d-sub">Pré-audit énergétique intelligent — Mondial</div>
-        <div style="font-size:12px;color:var(--tdim);margin-top:6px;line-height:1.65">thermoscanai@gmail.com &nbsp;|&nbsp; 07 53 89 55 77<br>Les Mureaux, 78130 — France</div>
+        <div style="font-family:var(--mono);font-size:10px;color:var(--tdim);letter-spacing:2px;margin-top:2px" id="d-sub">PrÃ©-audit Ã©nergÃ©tique intelligent â Mondial</div>
+        <div style="font-size:12px;color:var(--tdim);margin-top:6px;line-height:1.65">thermoscanai@gmail.com &nbsp;|&nbsp; 07 53 89 55 77<br>Les Mureaux, 78130 â France</div>
       </div>
       <div style="text-align:right">
-        <div style="font-family:var(--mono);font-size:11px;color:var(--tdim)" id="d-num-l">Devis n° <span id="dnum" style="color:var(--accent)">D-2024-001</span></div>
+        <div style="font-family:var(--mono);font-size:11px;color:var(--tdim)" id="d-num-l">Devis nÂ° <span id="dnum" style="color:var(--accent)">D-2024-001</span></div>
         <div style="font-family:var(--mono);font-size:11px;color:var(--tdim);margin-top:3px" id="ddate"></div>
         <div style="margin-top:7px"><span class="badge by" id="d-status">En attente</span></div>
       </div>
     </div>
-    <div class="iblk" style="margin-bottom:14px"><div class="lbl" id="d-cli-l">Client</div><div style="font-size:13px;font-weight:500" id="dcli">— Compléter depuis Pré-Audit —</div><div style="font-size:12px;color:var(--tdim);margin-top:2px" id="dadr"></div></div>
+    <div class="iblk" style="margin-bottom:14px"><div class="lbl" id="d-cli-l">Client</div><div style="font-size:13px;font-weight:500" id="dcli">â ComplÃ©ter depuis PrÃ©-Audit â</div><div style="font-size:12px;color:var(--tdim);margin-top:2px" id="dadr"></div></div>
     <div>
-      <div style="display:flex;gap:8px;padding:6px 0;border-bottom:1px solid var(--bdr2);font-family:var(--mono);font-size:9px;letter-spacing:1.5px;color:var(--tdim);text-transform:uppercase"><span style="flex:4" id="d-h1">Désignation</span><span style="flex:1;text-align:right" id="d-h2">Qté</span><span style="flex:1.5;text-align:right" id="d-h3">P.U. HT</span><span style="flex:1.5;text-align:right" id="d-h4">Total HT</span></div>
-      <div class="li"><span style="flex:4" id="d-l1">Pré-audit énergétique thermique intelligent</span><span style="flex:1;text-align:right;color:var(--tdim)">1</span><span style="flex:1.5;text-align:right;font-family:var(--mono)" id="dpu">249,00 €</span><span style="flex:1.5;text-align:right;font-family:var(--mono)" id="dt1">249,00 €</span></div>
-      <div class="li"><span style="flex:4" id="d-l2">Rapport PDF + cartographie thermique IA</span><span style="flex:1;text-align:right;color:var(--tdim)">1</span><span style="flex:1.5;text-align:right;color:var(--tdim)" id="d-inc">inclus</span><span style="flex:1.5;text-align:right;color:var(--tdim)">—</span></div>
-      <div class="li" id="dopt" style="display:none"><span style="flex:4" id="d-l3">Appel conseil 30 min</span><span style="flex:1;text-align:right;color:var(--tdim)">1</span><span style="flex:1.5;text-align:right;font-family:var(--mono)">100,00 €</span><span style="flex:1.5;text-align:right;font-family:var(--mono)">100,00 €</span></div>
+      <div style="display:flex;gap:8px;padding:6px 0;border-bottom:1px solid var(--bdr2);font-family:var(--mono);font-size:9px;letter-spacing:1.5px;color:var(--tdim);text-transform:uppercase"><span style="flex:4" id="d-h1">DÃ©signation</span><span style="flex:1;text-align:right" id="d-h2">QtÃ©</span><span style="flex:1.5;text-align:right" id="d-h3">P.U. HT</span><span style="flex:1.5;text-align:right" id="d-h4">Total HT</span></div>
+      <div class="li"><span style="flex:4" id="d-l1">PrÃ©-audit Ã©nergÃ©tique thermique intelligent</span><span style="flex:1;text-align:right;color:var(--tdim)">1</span><span style="flex:1.5;text-align:right;font-family:var(--mono)" id="dpu">249,00 â¬</span><span style="flex:1.5;text-align:right;font-family:var(--mono)" id="dt1">249,00 â¬</span></div>
+      <div class="li"><span style="flex:4" id="d-l2">Rapport PDF + cartographie thermique IA</span><span style="flex:1;text-align:right;color:var(--tdim)">1</span><span style="flex:1.5;text-align:right;color:var(--tdim)" id="d-inc">inclus</span><span style="flex:1.5;text-align:right;color:var(--tdim)">â</span></div>
+      <div class="li" id="dopt" style="display:none"><span style="flex:4" id="d-l3">Appel conseil 30 min</span><span style="flex:1;text-align:right;color:var(--tdim)">1</span><span style="flex:1.5;text-align:right;font-family:var(--mono)">100,00 â¬</span><span style="flex:1.5;text-align:right;font-family:var(--mono)">100,00 â¬</span></div>
     </div>
     <div style="max-width:280px;margin:0 0 0 auto">
-      <div style="display:flex;justify-content:space-between;padding:6px 0;font-size:12px;color:var(--tdim)"><span id="d-ht-l">Sous-total HT</span><span id="dht" style="font-family:var(--mono)">249,00 €</span></div>
-      <div style="display:flex;justify-content:space-between;padding:6px 0;font-size:12px;color:var(--tdim)"><span id="d-tva-l">TVA (non applicable — art. 293B CGI)</span><span style="font-family:var(--mono)">0,00 €</span></div>
-      <div class="ltot"><span id="d-tot-l">Total TTC</span><span id="dttc" style="font-family:var(--mono)">249,00 €</span></div>
+      <div style="display:flex;justify-content:space-between;padding:6px 0;font-size:12px;color:var(--tdim)"><span id="d-ht-l">Sous-total HT</span><span id="dht" style="font-family:var(--mono)">249,00 â¬</span></div>
+      <div style="display:flex;justify-content:space-between;padding:6px 0;font-size:12px;color:var(--tdim)"><span id="d-tva-l">TVA (non applicable â art. 293B CGI)</span><span style="font-family:var(--mono)">0,00 â¬</span></div>
+      <div class="ltot"><span id="d-tot-l">Total TTC</span><span id="dttc" style="font-family:var(--mono)">249,00 â¬</span></div>
     </div>
     <div style="margin-top:12px;padding:9px 12px;background:rgba(58,123,200,.06);border:1px solid rgba(58,123,200,.14);border-radius:3px;font-size:12px;color:var(--tdim);line-height:1.65" id="d-cond">
-      <strong style="color:var(--tmid)">Conditions :</strong> Paiement via Stripe (lien sécurisé). Rapport 48h. TVA non applicable.
+      <strong style="color:var(--tmid)">Conditions :</strong> Paiement via Stripe (lien sÃ©curisÃ©). Rapport 48h. TVA non applicable.
     </div>
     <div style="display:flex;gap:7px;margin-top:11px;flex-wrap:wrap;align-items:flex-end">
-      <div class="field" style="flex:1;min-width:145px;margin:0"><label id="d-custom-l">Tarif (€ HT)</label><input type="number" id="dcust" placeholder="249" oninput="updD(this.value)"></div>
+      <div class="field" style="flex:1;min-width:145px;margin:0"><label id="d-custom-l">Tarif (â¬ HT)</label><input type="number" id="dcust" placeholder="249" oninput="updD(this.value)"></div>
       <button class="btn bo bsm" onclick="tglOpt()" id="d-opt-btn">+ Option appel conseil</button>
       <button class="btn bp bsm" onclick="toast('Envoyez ce devis avec le lien Stripe.')" id="d-send-btn">Envoyer au client</button>
     </div>
@@ -763,7 +767,7 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
 <!-- PROSPECTS -->
 <div id="tab-prospects" class="sec">
   <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="pt-prospects">Prospects B2B</div><div class="ps">France &amp; International — 15 cibles qualifiées</div></div><input type="text" placeholder="Filtrer..." oninput="flP(this.value)" style="background:var(--bg2);border:1px solid var(--bdr2);border-radius:3px;padding:6px 11px;color:var(--txt);font-size:12px;outline:none;width:170px"></div>
+  <div class="ph"><div><div class="pt" id="pt-prospects">Prospects B2B</div><div class="ps">France &amp; International â 15 cibles qualifiÃ©es</div></div><input type="text" placeholder="Filtrer..." oninput="flP(this.value)" style="background:var(--bg2);border:1px solid var(--bdr2);border-radius:3px;padding:6px 11px;color:var(--txt);font-size:12px;outline:none;width:170px"></div>
   <div class="card" style="padding:0;overflow:hidden">
     <table class="tbl"><thead><tr><th id="th1">Entreprise</th><th id="th2">Secteur</th><th id="th3">Zone</th><th id="th4">Interlocuteur</th><th id="th5">Potentiel</th><th id="th6">Statut</th><th id="th7">Actions</th></tr></thead><tbody id="ptb"></tbody></table>
   </div>
@@ -774,7 +778,7 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
   <div class="rule"></div>
   <div class="ph"><div><div class="pt" id="pt-scripts">Scripts &amp; Emails</div><div class="ps">Kit de prospection complet</div></div></div>
   <div class="ttabs">
-    <button class="tt on" onclick="scr('phone',this)" id="tab-phone">Script téléphonique</button>
+    <button class="tt on" onclick="scr('phone',this)" id="tab-phone">Script tÃ©lÃ©phonique</button>
     <button class="tt" onclick="scr('b2c',this)" id="tab-b2c">Email B2C</button>
     <button class="tt" onclick="scr('b2b',this)" id="tab-b2b">Email B2B</button>
     <button class="tt" onclick="scr('li',this)" id="tab-li">LinkedIn</button>
@@ -783,49 +787,49 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
   </div>
   <div id="sc-phone">
     <div class="card">
-      <div class="ch" id="ch-script">Script d'appel — Prospection B2B</div>
-      <div class="sbk ag"><div class="slbl" id="sc-ag1">Agent — Prise de contact</div>"Bonjour, je souhaite parler au responsable technique ou au directeur de patrimoine, s'il vous plaît."</div>
-      <div class="sbk ag"><div class="slbl" id="sc-ag2">Agent — Accroche (15 secondes)</div>"Bonjour [Prénom], je suis [Nom] de ThermoscanAI à Les Mureaux. Nous aidons les gestionnaires de patrimoine à détecter les déperditions thermiques de leurs bâtiments en 48 heures — à partir de 199 €. Gain indicatif à confirmer sur site ; aucun résultat n’est garanti. Vous avez deux minutes ?"</div>
-      <div class="sbk cl"><div class="slbl" id="sc-cl1">Client — "Nous avons déjà un DPE."</div>"C'est complémentaire. Le DPE donne la note — nous identifions précisément où et quoi rénover pour le meilleur ROI. On couvre aussi Décret Tertiaire et BACS."</div>
-      <div class="sbk cl"><div class="slbl" id="sc-cl2">Client — "Pas de budget."</div>"Notre pré-audit identifie les travaux qui s'autofinancent et constitue votre dossier MaPrimeRénov'. Un bâtiment pilote d'abord ?"</div>
-      <div class="sbk ag"><div class="slbl" id="sc-ag3">Agent — Closing</div>"Je vous envoie un exemple de rapport et le lien de paiement par email. Disponible 20 minutes cette semaine ?"</div>
+      <div class="ch" id="ch-script">Script d'appel â Prospection B2B</div>
+      <div class="sbk ag"><div class="slbl" id="sc-ag1">Agent â Prise de contact</div>"Bonjour, je souhaite parler au responsable technique ou au directeur de patrimoine, s'il vous plaÃ®t."</div>
+      <div class="sbk ag"><div class="slbl" id="sc-ag2">Agent â Accroche (15 secondes)</div>"Bonjour [PrÃ©nom], je suis [Nom] de ThermoscanAI Ã  Les Mureaux. Nous aidons les gestionnaires de patrimoine Ã  dÃ©tecter les dÃ©perditions thermiques de leurs bÃ¢timents en 48 heures â Ã  partir de 199 â¬. Gain indicatif Ã  confirmer sur site ; aucun rÃ©sultat nâest garanti. Vous avez deux minutes ?"</div>
+      <div class="sbk cl"><div class="slbl" id="sc-cl1">Client â "Nous avons dÃ©jÃ  un DPE."</div>"C'est complÃ©mentaire. Le DPE donne la note â nous identifions prÃ©cisÃ©ment oÃ¹ et quoi rÃ©nover pour le meilleur ROI. On couvre aussi DÃ©cret Tertiaire et BACS."</div>
+      <div class="sbk cl"><div class="slbl" id="sc-cl2">Client â "Pas de budget."</div>"Notre prÃ©-audit identifie les travaux qui s'autofinancent et constitue votre dossier MaPrimeRÃ©nov'. Un bÃ¢timent pilote d'abord ?"</div>
+      <div class="sbk ag"><div class="slbl" id="sc-ag3">Agent â Closing</div>"Je vous envoie un exemple de rapport et le lien de paiement par email. Disponible 20 minutes cette semaine ?"</div>
     </div>
   </div>
   <div id="sc-b2c" style="display:none">
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><div style="font-family:var(--mono);font-size:10px;color:var(--tdim);letter-spacing:1.5px;text-transform:uppercase" id="sc-b2c-l">Email B2C</div><button class="cpb" onclick="cp('eb2c')">Copier</button></div>
-    <div class="eb"><div class="eh"><strong>Objet :</strong> Votre logement perd peut-être de la chaleur — score indicatif gratuit en 5 min</div>
-    <div class="ebody" id="eb2c">Bonjour [Prénom],
+    <div class="eb"><div class="eh"><strong>Objet :</strong> Votre logement perd peut-Ãªtre de la chaleur â score indicatif gratuit en 5 min</div>
+    <div class="ebody" id="eb2c">Bonjour [PrÃ©nom],
 
-Vos factures d'énergie restent élevées ? ThermoscanAI réalise votre pré-audit énergétique en 48 heures — score gratuit immédiat.
+Vos factures d'Ã©nergie restent Ã©levÃ©es ? ThermoscanAI rÃ©alise votre prÃ©-audit Ã©nergÃ©tique en 48 heures â score gratuit immÃ©diat.
 
-Rapport PDF complet dès 199 € — lien de paiement sécurisé :
+Rapport PDF complet dÃ¨s 199 â¬ â lien de paiement sÃ©curisÃ© :
 https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05
 
-thermoscanai@gmail.com — 07 53 89 55 77</div></div>
+thermoscanai@gmail.com â 07 53 89 55 77</div></div>
   </div>
   <div id="sc-b2b" style="display:none">
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><div style="font-family:var(--mono);font-size:10px;color:var(--tdim);letter-spacing:1.5px;text-transform:uppercase" id="sc-b2b-l">Email B2B</div><button class="cpb" onclick="cp('eb2b')">Copier</button></div>
-    <div class="eb"><div class="eh"><strong>Objet :</strong> Optimisation énergétique [Entreprise] — pré-audit IA 48h</div>
-    <div class="ebody" id="eb2b">Bonjour [Prénom],
+    <div class="eb"><div class="eh"><strong>Objet :</strong> Optimisation Ã©nergÃ©tique [Entreprise] â prÃ©-audit IA 48h</div>
+    <div class="ebody" id="eb2b">Bonjour [PrÃ©nom],
 
-ThermoscanAI réalise un pré-audit thermique indicatif assisté par IA, à distance, livré sous 48 h ouvrées après paiement.
+ThermoscanAI rÃ©alise un prÃ©-audit thermique indicatif assistÃ© par IA, Ã  distance, livrÃ© sous 48 h ouvrÃ©es aprÃ¨s paiement.
 
-Ce pré-audit n'est ni un diagnostic, ni un DPE, ni un audit énergétique réglementaire ; aucun résultat n'est garanti.
+Ce prÃ©-audit n'est ni un diagnostic, ni un DPE, ni un audit Ã©nergÃ©tique rÃ©glementaire ; aucun rÃ©sultat n'est garanti.
 
 Lien de commande : https://buy.stripe.com/cNi9AS2KU7am3w1gFqeUU06
 
-07 53 89 55 77 — thermoscanai@gmail.com</div></div>
+07 53 89 55 77 â thermoscanai@gmail.com</div></div>
   </div>
   <div id="sc-li" style="display:none">
     <div class="card">
       <div class="ch" id="ch-linkedin">Messages LinkedIn</div>
-      <div class="eb" style="margin-bottom:9px"><div class="eh" id="li-h1">Message de connexion</div><div class="ebody" id="li-b1">Bonjour [Prénom], je développe ThermoscanAI, un pré-audit thermique assisté par IA, à distance. Votre profil m'a semblé pertinent. Au plaisir d'échanger.</div></div>
-      <div class="eb"><div class="eh" id="li-h2">Suivi J+2</div><div class="ebody" id="li-b2">Merci pour la connexion [Prénom]. ThermoscanAI réalise un pré-audit thermique indicatif assisté par IA, à distance, sous 48 h ouvrées. À partir de 199 €. Sujet d'actualité ?</div></div>
+      <div class="eb" style="margin-bottom:9px"><div class="eh" id="li-h1">Message de connexion</div><div class="ebody" id="li-b1">Bonjour [PrÃ©nom], je dÃ©veloppe ThermoscanAI, un prÃ©-audit thermique assistÃ© par IA, Ã  distance. Votre profil m'a semblÃ© pertinent. Au plaisir d'Ã©changer.</div></div>
+      <div class="eb"><div class="eh" id="li-h2">Suivi J+2</div><div class="ebody" id="li-b2">Merci pour la connexion [PrÃ©nom]. ThermoscanAI rÃ©alise un prÃ©-audit thermique indicatif assistÃ© par IA, Ã  distance, sous 48 h ouvrÃ©es. Ã partir de 199 â¬. Sujet d'actualitÃ© ?</div></div>
     </div>
   </div>
   <div id="sc-intl" style="display:none">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><div style="font-family:var(--mono);font-size:10px;color:var(--tdim);letter-spacing:1.5px;text-transform:uppercase">Email — English</div><button class="cpb" onclick="cp('eintl')">Copy</button></div>
-    <div class="eb"><div class="eh"><strong>Subject:</strong> AI-powered building energy pre-audit — ThermoscanAI</div>
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><div style="font-family:var(--mono);font-size:10px;color:var(--tdim);letter-spacing:1.5px;text-transform:uppercase">Email â English</div><button class="cpb" onclick="cp('eintl')">Copy</button></div>
+    <div class="eb"><div class="eh"><strong>Subject:</strong> AI-powered building energy pre-audit â ThermoscanAI</div>
     <div class="ebody" id="eintl">Dear [First Name],
 
 ThermoscanAI provides an indicative AI-assisted thermal pre-audit, delivered within 48 business hours after payment; secure online payment.
@@ -834,19 +838,19 @@ This is not a regulatory DPE or energy audit; no results are guaranteed.
 
 Direct payment: https://buy.stripe.com/cNi9AS2KU7am3w1gFqeUU06
 
-thermoscanai@gmail.com — +33 7 53 89 55 77</div></div>
+thermoscanai@gmail.com â +33 7 53 89 55 77</div></div>
   </div>
   <div id="sc-rel" style="display:none">
     <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><div style="font-family:var(--mono);font-size:10px;color:var(--tdim);letter-spacing:1.5px;text-transform:uppercase" id="sc-rel-l">Email Relance J+7</div><button class="cpb" onclick="cp('erel')">Copier</button></div>
-    <div class="eb"><div class="eh"><strong>Objet :</strong> Suite — ThermoscanAI</div>
-    <div class="ebody" id="erel">Bonjour [Prénom],
+    <div class="eb"><div class="eh"><strong>Objet :</strong> Suite â ThermoscanAI</div>
+    <div class="ebody" id="erel">Bonjour [PrÃ©nom],
 
-Un pré-audit indicatif permet d’abord de repérer les postes à vérifier ; aucun résultat n’est garanti.
+Un prÃ©-audit indicatif permet dâabord de repÃ©rer les postes Ã  vÃ©rifier ; aucun rÃ©sultat nâest garanti.
 
 Lien direct : https://buy.stripe.com/6oUcN4etC0LY6Id74QeUU04
 
 Disponible pour 15 minutes ?
-ThermoscanAI — 07 53 89 55 77</div></div>
+ThermoscanAI â 07 53 89 55 77</div></div>
   </div>
 </div>
 
@@ -860,32 +864,32 @@ ThermoscanAI — 07 53 89 55 77</div></div>
 <!-- CGV -->
 <div id="tab-cgv" class="sec">
   <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="pt-cgv">CGV &amp; Mentions légales</div><div class="ps">ThermoscanAI — 2024 — Mondial</div></div><button class="cpb" onclick="cp('cgv')">Copier</button></div>
+  <div class="ph"><div><div class="pt" id="pt-cgv">CGV &amp; Mentions lÃ©gales</div><div class="ps">ThermoscanAI â 2024 â Mondial</div></div><button class="cpb" onclick="cp('cgv')">Copier</button></div>
   <div class="dv" id="cgv">
-<h2>Conditions générales de vente — ThermoScanAI</h2>
-<h3>Article 1 — Prestataire</h3>
+<h2>Conditions gÃ©nÃ©rales de vente â ThermoScanAI</h2>
+<h3>Article 1 â Prestataire</h3>
 <p>ThermoScanAI, micro-entreprise. thermoscanai@gmail.com / 07 53 89 55 77 / Les Mureaux 78130. SIRET sur facture. Service en ligne.</p>
-<h3>Article 2 — Objet</h3>
-<p>Pré-audit thermique assisté par IA, indicatif et non réglementaire. Ne se substitue pas au DPE, à un audit énergétique réglementaire ni à une étude technique. Service accessible en ligne.</p>
-<h3>Article 3 — Niveaux de service</h3>
-<p><strong>Freemium (0 €) :</strong> score thermique indicatif gratuit, sans inscription.</p>
-<p><strong>Essentiel (199 € TTC) :</strong> résidentiel jusqu'à 150 m², rapport indicatif sous 48 h ouvrées. Lien : https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05</p>
-<p><strong>Complet (349 € TTC) :</strong> jusqu'à 300 m², tertiaire ou logement social, rapport détaillé et appel conseil de 30 min. Lien : https://buy.stripe.com/6oUcN4etC0LY6Id74QeUU04</p>
-<p><strong>Premium (599 € TTC) :</strong> toutes surfaces, accompagnement renforcé et suivi 3 mois. Lien : https://buy.stripe.com/cNi9AS2KU7am3w1gFqeUU06</p>
-<p><strong>B2B Gestionnaire :</strong> offre sur devis — nous consulter.</p>
-<p><strong>B2B Entreprise et institutions :</strong> sur devis, étude au cas par cas.</p>
-<h3>Article 4 — Paiement</h3>
-<p>Paiement via Stripe. TVA non applicable — art. 293B CGI. Clients internationaux : TVA locale applicable.</p>
-<h3>Article 5 — Délais</h3>
-<p>Rapport indicatif sous 48 h ouvrées après paiement et réception des informations utiles.</p>
-<h3>Article 6 — Responsabilité</h3>
-<p>Prestation limitée au montant payé. Les résultats sont indicatifs et peuvent différer d'une analyse sur site. Travaux significatifs : étude par un professionnel certifié.</p>
-<h3>Article 7 — RGPD</h3>
-<p>Les données du questionnaire restent dans votre navigateur et ne sont pas transmises à nos serveurs. En cas de contact par e-mail, les données servent uniquement à répondre. Droits : thermoscanai@gmail.com. CNIL : www.cnil.fr.</p>
-<h3>Article 8 — Litiges</h3>
-<p>Clients français : tribunaux de Versailles. International : arbitrage CCI. Droit français applicable.</p>
-<h2>Mentions légales</h2>
-<p>ThermoScanAI (micro-entreprise) — thermoscanai@gmail.com — 07 53 89 55 77 — Les Mureaux 78130 — Code APE : 7120B — Hébergement : Netlify</p>
+<h3>Article 2 â Objet</h3>
+<p>PrÃ©-audit thermique assistÃ© par IA, indicatif et non rÃ©glementaire. Ne se substitue pas au DPE, Ã  un audit Ã©nergÃ©tique rÃ©glementaire ni Ã  une Ã©tude technique. Service accessible en ligne.</p>
+<h3>Article 3 â Niveaux de service</h3>
+<p><strong>Freemium (0 â¬) :</strong> score thermique indicatif gratuit, sans inscription.</p>
+<p><strong>Essentiel (199 â¬ TTC) :</strong> rÃ©sidentiel jusqu'Ã  150 mÂ², rapport indicatif sous 48 h ouvrÃ©es. Lien : https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05</p>
+<p><strong>Complet (349 â¬ TTC) :</strong> jusqu'Ã  300 mÂ², tertiaire ou logement social, rapport dÃ©taillÃ© et appel conseil de 30 min. Lien : https://buy.stripe.com/6oUcN4etC0LY6Id74QeUU04</p>
+<p><strong>Premium (599 â¬ TTC) :</strong> toutes surfaces, accompagnement renforcÃ© et suivi 3 mois. Lien : https://buy.stripe.com/cNi9AS2KU7am3w1gFqeUU06</p>
+<p><strong>B2B Gestionnaire :</strong> offre sur devis â nous consulter.</p>
+<p><strong>B2B Entreprise et institutions :</strong> sur devis, Ã©tude au cas par cas.</p>
+<h3>Article 4 â Paiement</h3>
+<p>Paiement via Stripe. TVA non applicable â art. 293B CGI. Clients internationaux : TVA locale applicable.</p>
+<h3>Article 5 â DÃ©lais</h3>
+<p>Rapport indicatif sous 48 h ouvrÃ©es aprÃ¨s paiement et rÃ©ception des informations utiles.</p>
+<h3>Article 6 â ResponsabilitÃ©</h3>
+<p>Prestation limitÃ©e au montant payÃ©. Les rÃ©sultats sont indicatifs et peuvent diffÃ©rer d'une analyse sur site. Travaux significatifs : Ã©tude par un professionnel certifiÃ©.</p>
+<h3>Article 7 â RGPD</h3>
+<p>Les donnÃ©es du questionnaire restent dans votre navigateur et ne sont pas transmises Ã  nos serveurs. En cas de contact par e-mail, les donnÃ©es servent uniquement Ã  rÃ©pondre. Droits : thermoscanai@gmail.com. CNIL : www.cnil.fr.</p>
+<h3>Article 8 â Litiges</h3>
+<p>Clients franÃ§ais : tribunaux de Versailles. International : arbitrage CCI. Droit franÃ§ais applicable.</p>
+<h2>Mentions lÃ©gales</h2>
+<p>ThermoScanAI (micro-entreprise) â thermoscanai@gmail.com â 07 53 89 55 77 â Les Mureaux 78130 â Code APE : 7120B â HÃ©bergement : Netlify</p>
   </div>  </div>
 </div>
 
@@ -894,172 +898,172 @@ ThermoscanAI — 07 53 89 55 77</div></div>
 <div id="toast"></div>
 
 <script>
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 // STRIPE LINKS
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 const S = {
   e:'https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05',
   c:'https://buy.stripe.com/6oUcN4etC0LY6Id74QeUU04',
   p:'https://buy.stripe.com/cNi9AS2KU7am3w1gFqeUU06'
 };
 
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 // LANGUAGES
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 const L = {
-  fr:{dir:'ltr',brand:'Rénovation énergétique mondiale',status:'Stripe actif — 3 liens live',
-    dash:'Tableau de bord mondial',pricing:'Tarifs & Stripe',plans:'Plans des bâtiments',
-    inst:'Institutions & Réglementation',site:'Site vitrine',agents:'Vue d\'ensemble',
-    audit:'Pré-audit client',devis:'Devis automatique',prospects:'Prospects B2B',
-    scripts:'Scripts & Emails',pipeline:'Pipeline CRM',cgv:'CGV & Mentions légales',
+  fr:{dir:'ltr',brand:'RÃ©novation Ã©nergÃ©tique mondiale',status:'Stripe actif â 3 liens live',
+    dash:'Tableau de bord mondial',pricing:'Tarifs & Stripe',plans:'Plans des bÃ¢timents',
+    inst:'Institutions & RÃ©glementation',site:'Site vitrine',agents:'Vue d\'ensemble',
+    audit:'PrÃ©-audit client',devis:'Devis automatique',prospects:'Prospects B2B',
+    scripts:'Scripts & Emails',pipeline:'Pipeline CRM',cgv:'CGV & Mentions lÃ©gales',
     send:'Envoyer',back:'Retour',next:'Continuer',calc:'Calculer le score',
-    free_t:'Score thermique gratuit',free_s:'Résultat immédiat. Rapport PDF complet à partir de 199 €.',
-    drop_t:'Déposer le plan ici',drop_s:'JPG, PNG — Plan architectural, photo satellite',
-    import:'Importer un plan',maps_btn:'Google Maps',cad:'Cadastre France',geo:'IGN Géoportail',
-    zones:'Zones thermiques détectées',ai_lbl:'Analyse IA :',
-    ai_txt:'2 zones critiques — Toiture Nord et Façade Est. ROI estimé 18 mois.',
+    free_t:'Score thermique gratuit',free_s:'RÃ©sultat immÃ©diat. Rapport PDF complet Ã  partir de 199 â¬.',
+    drop_t:'DÃ©poser le plan ici',drop_s:'JPG, PNG â Plan architectural, photo satellite',
+    import:'Importer un plan',maps_btn:'Google Maps',cad:'Cadastre France',geo:'IGN GÃ©oportail',
+    zones:'Zones thermiques dÃ©tectÃ©es',ai_lbl:'Analyse IA :',
+    ai_txt:'2 zones critiques â Toiture Nord et FaÃ§ade Est. ROI estimÃ© 18 mois.',
     viewer:'Visualisation du plan',overlay:'Afficher zones thermiques',annotate:'Annoter',export:'Exporter rapport',
-    no_plan:'Aucun plan importé',no_plan_s:'Importez un plan ou utilisez Google Maps',
-    maps_title:'Vue Google Maps',addr_l:'Adresse du bâtiment',search:'Rechercher',
+    no_plan:'Aucun plan importÃ©',no_plan_s:'Importez un plan ou utilisez Google Maps',
+    maps_title:'Vue Google Maps',addr_l:'Adresse du bÃ¢timent',search:'Rechercher',
     map1:'Plan cadastral',map2:'Vue satellite',map3:'Hybride',map4:'Street View',
-    opendata:'Sources de données ouvertes',
-    s1:'Stripe opérationnel',s2:'Guides disponibles',s3:'Pays couverts',s4:'Premier client',
-    sim_m:'Revenu mensuel',sim_y:'Revenu annuel',sim_l1:'Audits par mois',sim_l2:'Tarif moyen (€ HT)',
+    opendata:'Sources de donnÃ©es ouvertes',
+    s1:'Stripe opÃ©rationnel',s2:'Guides disponibles',s3:'Pays couverts',s4:'Premier client',
+    sim_m:'Revenu mensuel',sim_y:'Revenu annuel',sim_l1:'Audits par mois',sim_l2:'Tarif moyen (â¬ HT)',
     agent_online:'En ligne',chat_send:'Envoyer',
-    z1:'Toiture — Zone Nord',z2:'Mur façade Est',z3:'Menuiseries RDC',z4:'Mur façade Ouest',z5:'Plancher bas',
-    z1b:'Critique',z2b:'Dégradé',z3b:'Moyen',z4b:'Correct',z5b:'Bon'
+    z1:'Toiture â Zone Nord',z2:'Mur faÃ§ade Est',z3:'Menuiseries RDC',z4:'Mur faÃ§ade Ouest',z5:'Plancher bas',
+    z1b:'Critique',z2b:'DÃ©gradÃ©',z3b:'Moyen',z4b:'Correct',z5b:'Bon'
   },
-  en:{dir:'ltr',brand:'Global building energy platform',status:'Stripe live — 4 payment links',
+  en:{dir:'ltr',brand:'Global building energy platform',status:'Stripe live â 4 payment links',
     dash:'Global Dashboard',pricing:'Pricing & Stripe',plans:'Building Plans',
     inst:'Institutions & Regulations',site:'Landing page',agents:'Overview',
     audit:'Client pre-audit',devis:'Automatic quote',prospects:'B2B Prospects',
     scripts:'Scripts & Emails',pipeline:'CRM Pipeline',cgv:'Terms & Legal',
     send:'Send',back:'Back',next:'Continue',calc:'Calculate thermal score',
-    free_t:'Free thermal score',free_s:'Immediate result. Full PDF report from €199.',
-    drop_t:'Drop your plan here',drop_s:'JPG, PNG — Architectural plan, satellite photo',
+    free_t:'Free thermal score',free_s:'Immediate result. Full PDF report from â¬199.',
+    drop_t:'Drop your plan here',drop_s:'JPG, PNG â Architectural plan, satellite photo',
     import:'Upload plan',maps_btn:'Google Maps',cad:'French Cadastre',geo:'IGN Satellite',
     zones:'Detected thermal zones',ai_lbl:'AI analysis:',
-    ai_txt:'2 critical zones — North Roof and East Facade. Estimated ROI 18 months.',
+    ai_txt:'2 critical zones â North Roof and East Facade. Estimated ROI 18 months.',
     viewer:'Plan viewer',overlay:'Show thermal zones',annotate:'Annotate',export:'Export report',
     no_plan:'No plan uploaded',no_plan_s:'Upload a plan or use Google Maps',
     maps_title:'Google Maps view',addr_l:'Building address',search:'Search',
     map1:'Cadastral plan',map2:'Satellite view',map3:'Hybrid',map4:'Street View',
     opendata:'Open data sources',
     s1:'Stripe operational',s2:'Active AI agents',s3:'Countries covered',s4:'First client',
-    sim_m:'Monthly revenue',sim_y:'Annual revenue',sim_l1:'Audits per month',sim_l2:'Average price (€)',
+    sim_m:'Monthly revenue',sim_y:'Annual revenue',sim_l1:'Audits per month',sim_l2:'Average price (â¬)',
     agent_online:'Online',chat_send:'Send',
-    z1:'Roof — North Zone',z2:'East facade wall',z3:'Ground floor joinery',z4:'West facade wall',z5:'Ground floor slab',
+    z1:'Roof â North Zone',z2:'East facade wall',z3:'Ground floor joinery',z4:'West facade wall',z5:'Ground floor slab',
     z1b:'Critical',z2b:'Degraded',z3b:'Average',z4b:'Correct',z5b:'Good'
   },
-  ar:{dir:'rtl',brand:'منصة الطاقة العالمية للمباني',status:'Stripe نشط — 4 روابط دفع',
-    dash:'لوحة القيادة العالمية',pricing:'الأسعار و Stripe',plans:'مخططات المباني',
-    inst:'المؤسسات والتنظيم',site:'الموقع الرئيسي',agents:'نظرة عامة',
-    audit:'التدقيق المسبق',devis:'عرض السعر التلقائي',prospects:'عملاء B2B',
-    scripts:'نصوص وبريد إلكتروني',pipeline:'CRM',cgv:'الشروط والأحكام',
-    send:'إرسال',back:'رجوع',next:'متابعة',calc:'حساب النتيجة الحرارية',
-    free_t:'نتيجة حرارية مجانية',free_s:'نتيجة فورية. تقرير PDF كامل من 199 €.',
-    drop_t:'أسقط المخطط هنا',drop_s:'JPG، PNG — مخطط معماري، صورة الأقمار الصناعية',
-    import:'استيراد مخطط',maps_btn:'خرائط Google',cad:'السجل العقاري الفرنسي',geo:'IGN الأقمار الصناعية',
-    zones:'المناطق الحرارية المكتشفة',ai_lbl:'تحليل الذكاء الاصطناعي:',
-    ai_txt:'منطقتان حرجتان — السقف الشمالي والواجهة الشرقية. ROI المتوقع 18 شهراً.',
-    viewer:'عارض المخططات',overlay:'إظهار المناطق الحرارية',annotate:'التعليق',export:'تصدير التقرير',
-    no_plan:'لم يتم استيراد مخطط',no_plan_s:'استورد مخططاً أو استخدم خرائط Google',
-    maps_title:'خرائط Google',addr_l:'عنوان المبنى',search:'بحث',
-    map1:'مخطط السجل العقاري',map2:'عرض الأقمار الصناعية',map3:'هجين',map4:'عرض الشارع',
-    opendata:'مصادر البيانات المفتوحة',
-    s1:'Stripe يعمل',s2:'وكلاء AI نشطون',s3:'البلدان المشمولة',s4:'أول عميل',
-    sim_m:'الإيراد الشهري',sim_y:'الإيراد السنوي',sim_l1:'عمليات تدقيق شهرياً',sim_l2:'متوسط السعر (€)',
-    agent_online:'متصل',chat_send:'إرسال',
-    z1:'السقف — المنطقة الشمالية',z2:'جدار الواجهة الشرقية',z3:'نوافذ الطابق الأرضي',z4:'جدار الواجهة الغربية',z5:'بلاطة الأرضية',
-    z1b:'حرج',z2b:'متدهور',z3b:'متوسط',z4b:'جيد',z5b:'ممتاز'
+  ar:{dir:'rtl',brand:'ÙÙØµØ© Ø§ÙØ·Ø§ÙØ© Ø§ÙØ¹Ø§ÙÙÙØ© ÙÙÙØ¨Ø§ÙÙ',status:'Stripe ÙØ´Ø· â 4 Ø±ÙØ§Ø¨Ø· Ø¯ÙØ¹',
+    dash:'ÙÙØ­Ø© Ø§ÙÙÙØ§Ø¯Ø© Ø§ÙØ¹Ø§ÙÙÙØ©',pricing:'Ø§ÙØ£Ø³Ø¹Ø§Ø± Ù Stripe',plans:'ÙØ®Ø·Ø·Ø§Øª Ø§ÙÙØ¨Ø§ÙÙ',
+    inst:'Ø§ÙÙØ¤Ø³Ø³Ø§Øª ÙØ§ÙØªÙØ¸ÙÙ',site:'Ø§ÙÙÙÙØ¹ Ø§ÙØ±Ø¦ÙØ³Ù',agents:'ÙØ¸Ø±Ø© Ø¹Ø§ÙØ©',
+    audit:'Ø§ÙØªØ¯ÙÙÙ Ø§ÙÙØ³Ø¨Ù',devis:'Ø¹Ø±Ø¶ Ø§ÙØ³Ø¹Ø± Ø§ÙØªÙÙØ§Ø¦Ù',prospects:'Ø¹ÙÙØ§Ø¡ B2B',
+    scripts:'ÙØµÙØµ ÙØ¨Ø±ÙØ¯ Ø¥ÙÙØªØ±ÙÙÙ',pipeline:'CRM',cgv:'Ø§ÙØ´Ø±ÙØ· ÙØ§ÙØ£Ø­ÙØ§Ù',
+    send:'Ø¥Ø±Ø³Ø§Ù',back:'Ø±Ø¬ÙØ¹',next:'ÙØªØ§Ø¨Ø¹Ø©',calc:'Ø­Ø³Ø§Ø¨ Ø§ÙÙØªÙØ¬Ø© Ø§ÙØ­Ø±Ø§Ø±ÙØ©',
+    free_t:'ÙØªÙØ¬Ø© Ø­Ø±Ø§Ø±ÙØ© ÙØ¬Ø§ÙÙØ©',free_s:'ÙØªÙØ¬Ø© ÙÙØ±ÙØ©. ØªÙØ±ÙØ± PDF ÙØ§ÙÙ ÙÙ 199 â¬.',
+    drop_t:'Ø£Ø³ÙØ· Ø§ÙÙØ®Ø·Ø· ÙÙØ§',drop_s:'JPGØ PNG â ÙØ®Ø·Ø· ÙØ¹ÙØ§Ø±ÙØ ØµÙØ±Ø© Ø§ÙØ£ÙÙØ§Ø± Ø§ÙØµÙØ§Ø¹ÙØ©',
+    import:'Ø§Ø³ØªÙØ±Ø§Ø¯ ÙØ®Ø·Ø·',maps_btn:'Ø®Ø±Ø§Ø¦Ø· Google',cad:'Ø§ÙØ³Ø¬Ù Ø§ÙØ¹ÙØ§Ø±Ù Ø§ÙÙØ±ÙØ³Ù',geo:'IGN Ø§ÙØ£ÙÙØ§Ø± Ø§ÙØµÙØ§Ø¹ÙØ©',
+    zones:'Ø§ÙÙÙØ§Ø·Ù Ø§ÙØ­Ø±Ø§Ø±ÙØ© Ø§ÙÙÙØªØ´ÙØ©',ai_lbl:'ØªØ­ÙÙÙ Ø§ÙØ°ÙØ§Ø¡ Ø§ÙØ§ØµØ·ÙØ§Ø¹Ù:',
+    ai_txt:'ÙÙØ·ÙØªØ§Ù Ø­Ø±Ø¬ØªØ§Ù â Ø§ÙØ³ÙÙ Ø§ÙØ´ÙØ§ÙÙ ÙØ§ÙÙØ§Ø¬ÙØ© Ø§ÙØ´Ø±ÙÙØ©. ROI Ø§ÙÙØªÙÙØ¹ 18 Ø´ÙØ±Ø§Ù.',
+    viewer:'Ø¹Ø§Ø±Ø¶ Ø§ÙÙØ®Ø·Ø·Ø§Øª',overlay:'Ø¥Ø¸ÙØ§Ø± Ø§ÙÙÙØ§Ø·Ù Ø§ÙØ­Ø±Ø§Ø±ÙØ©',annotate:'Ø§ÙØªØ¹ÙÙÙ',export:'ØªØµØ¯ÙØ± Ø§ÙØªÙØ±ÙØ±',
+    no_plan:'ÙÙ ÙØªÙ Ø§Ø³ØªÙØ±Ø§Ø¯ ÙØ®Ø·Ø·',no_plan_s:'Ø§Ø³ØªÙØ±Ø¯ ÙØ®Ø·Ø·Ø§Ù Ø£Ù Ø§Ø³ØªØ®Ø¯Ù Ø®Ø±Ø§Ø¦Ø· Google',
+    maps_title:'Ø®Ø±Ø§Ø¦Ø· Google',addr_l:'Ø¹ÙÙØ§Ù Ø§ÙÙØ¨ÙÙ',search:'Ø¨Ø­Ø«',
+    map1:'ÙØ®Ø·Ø· Ø§ÙØ³Ø¬Ù Ø§ÙØ¹ÙØ§Ø±Ù',map2:'Ø¹Ø±Ø¶ Ø§ÙØ£ÙÙØ§Ø± Ø§ÙØµÙØ§Ø¹ÙØ©',map3:'ÙØ¬ÙÙ',map4:'Ø¹Ø±Ø¶ Ø§ÙØ´Ø§Ø±Ø¹',
+    opendata:'ÙØµØ§Ø¯Ø± Ø§ÙØ¨ÙØ§ÙØ§Øª Ø§ÙÙÙØªÙØ­Ø©',
+    s1:'Stripe ÙØ¹ÙÙ',s2:'ÙÙÙØ§Ø¡ AI ÙØ´Ø·ÙÙ',s3:'Ø§ÙØ¨ÙØ¯Ø§Ù Ø§ÙÙØ´ÙÙÙØ©',s4:'Ø£ÙÙ Ø¹ÙÙÙ',
+    sim_m:'Ø§ÙØ¥ÙØ±Ø§Ø¯ Ø§ÙØ´ÙØ±Ù',sim_y:'Ø§ÙØ¥ÙØ±Ø§Ø¯ Ø§ÙØ³ÙÙÙ',sim_l1:'Ø¹ÙÙÙØ§Øª ØªØ¯ÙÙÙ Ø´ÙØ±ÙØ§Ù',sim_l2:'ÙØªÙØ³Ø· Ø§ÙØ³Ø¹Ø± (â¬)',
+    agent_online:'ÙØªØµÙ',chat_send:'Ø¥Ø±Ø³Ø§Ù',
+    z1:'Ø§ÙØ³ÙÙ â Ø§ÙÙÙØ·ÙØ© Ø§ÙØ´ÙØ§ÙÙØ©',z2:'Ø¬Ø¯Ø§Ø± Ø§ÙÙØ§Ø¬ÙØ© Ø§ÙØ´Ø±ÙÙØ©',z3:'ÙÙØ§ÙØ° Ø§ÙØ·Ø§Ø¨Ù Ø§ÙØ£Ø±Ø¶Ù',z4:'Ø¬Ø¯Ø§Ø± Ø§ÙÙØ§Ø¬ÙØ© Ø§ÙØºØ±Ø¨ÙØ©',z5:'Ø¨ÙØ§Ø·Ø© Ø§ÙØ£Ø±Ø¶ÙØ©',
+    z1b:'Ø­Ø±Ø¬',z2b:'ÙØªØ¯ÙÙØ±',z3b:'ÙØªÙØ³Ø·',z4b:'Ø¬ÙØ¯',z5b:'ÙÙØªØ§Ø²'
   },
-  es:{dir:'ltr',brand:'Plataforma energética mundial',status:'Stripe activo — 4 enlaces de pago',
+  es:{dir:'ltr',brand:'Plataforma energÃ©tica mundial',status:'Stripe activo â 4 enlaces de pago',
     dash:'Panel de control mundial',pricing:'Tarifas & Stripe',plans:'Planos de edificios',
-    inst:'Instituciones y Reglamentación',site:'Sitio web',agents:'Vista general',
-    audit:'Pre-auditoría cliente',devis:'Presupuesto automático',prospects:'Prospectos B2B',
-    scripts:'Scripts y Emails',pipeline:'CRM Pipeline',cgv:'Términos y condiciones',
-    send:'Enviar',back:'Atrás',next:'Continuar',calc:'Calcular puntuación',
-    free_t:'Puntuación térmica gratuita',free_s:'Resultado inmediato. Informe PDF completo desde 199 €.',
-    drop_t:'Soltar el plano aquí',drop_s:'JPG, PNG — Plano arquitectónico, foto satelital',
-    import:'Importar plano',maps_btn:'Google Maps',cad:'Catastro Francia',geo:'IGN vista satélite',
-    zones:'Zonas térmicas detectadas',ai_lbl:'Análisis IA:',
-    ai_txt:'2 zonas críticas — Cubierta Norte y Fachada Este. ROI estimado 18 meses.',
-    viewer:'Visualizador de planos',overlay:'Mostrar zonas térmicas',annotate:'Anotar',export:'Exportar informe',
-    no_plan:'Ningún plano importado',no_plan_s:'Importe un plano o use Google Maps',
-    maps_title:'Google Maps',addr_l:'Dirección del edificio',search:'Buscar',
-    map1:'Plano catastral',map2:'Vista satelital',map3:'Híbrido',map4:'Street View',
+    inst:'Instituciones y ReglamentaciÃ³n',site:'Sitio web',agents:'Vista general',
+    audit:'Pre-auditorÃ­a cliente',devis:'Presupuesto automÃ¡tico',prospects:'Prospectos B2B',
+    scripts:'Scripts y Emails',pipeline:'CRM Pipeline',cgv:'TÃ©rminos y condiciones',
+    send:'Enviar',back:'AtrÃ¡s',next:'Continuar',calc:'Calcular puntuaciÃ³n',
+    free_t:'PuntuaciÃ³n tÃ©rmica gratuita',free_s:'Resultado inmediato. Informe PDF completo desde 199 â¬.',
+    drop_t:'Soltar el plano aquÃ­',drop_s:'JPG, PNG â Plano arquitectÃ³nico, foto satelital',
+    import:'Importar plano',maps_btn:'Google Maps',cad:'Catastro Francia',geo:'IGN vista satÃ©lite',
+    zones:'Zonas tÃ©rmicas detectadas',ai_lbl:'AnÃ¡lisis IA:',
+    ai_txt:'2 zonas crÃ­ticas â Cubierta Norte y Fachada Este. ROI estimado 18 meses.',
+    viewer:'Visualizador de planos',overlay:'Mostrar zonas tÃ©rmicas',annotate:'Anotar',export:'Exportar informe',
+    no_plan:'NingÃºn plano importado',no_plan_s:'Importe un plano o use Google Maps',
+    maps_title:'Google Maps',addr_l:'DirecciÃ³n del edificio',search:'Buscar',
+    map1:'Plano catastral',map2:'Vista satelital',map3:'HÃ­brido',map4:'Street View',
     opendata:'Fuentes de datos abiertos',
-    s1:'Stripe operacional',s2:'Agentes IA activos',s3:'Países cubiertos',s4:'Primer cliente',
-    sim_m:'Ingresos mensuales',sim_y:'Ingresos anuales',sim_l1:'Auditorías por mes',sim_l2:'Precio medio (€)',
-    agent_online:'En línea',chat_send:'Enviar',
-    z1:'Cubierta — Zona Norte',z2:'Muro fachada Este',z3:'Carpintería planta baja',z4:'Muro fachada Oeste',z5:'Solera',
-    z1b:'Crítico',z2b:'Degradado',z3b:'Medio',z4b:'Correcto',z5b:'Bueno'
+    s1:'Stripe operacional',s2:'Agentes IA activos',s3:'PaÃ­ses cubiertos',s4:'Primer cliente',
+    sim_m:'Ingresos mensuales',sim_y:'Ingresos anuales',sim_l1:'AuditorÃ­as por mes',sim_l2:'Precio medio (â¬)',
+    agent_online:'En lÃ­nea',chat_send:'Enviar',
+    z1:'Cubierta â Zona Norte',z2:'Muro fachada Este',z3:'CarpinterÃ­a planta baja',z4:'Muro fachada Oeste',z5:'Solera',
+    z1b:'CrÃ­tico',z2b:'Degradado',z3b:'Medio',z4b:'Correcto',z5b:'Bueno'
   },
-  pt:{dir:'ltr',brand:'Plataforma energética global',status:'Stripe ativo — 4 links de pagamento',
-    dash:'Painel de controlo mundial',pricing:'Preços & Stripe',plans:'Plantas dos edifícios',
-    inst:'Instituições e Regulamentação',site:'Site institucional',agents:'Visão geral',
-    audit:'Pré-auditoria cliente',devis:'Orçamento automático',prospects:'Prospectos B2B',
-    scripts:'Scripts e Emails',pipeline:'CRM Pipeline',cgv:'Termos e condições',
-    send:'Enviar',back:'Voltar',next:'Continuar',calc:'Calcular pontuação',
-    free_t:'Pontuação térmica gratuita',free_s:'Resultado imediato. Relatório PDF completo a partir de 199 €.',
-    drop_t:'Largue a planta aqui',drop_s:'JPG, PNG — Planta arquitectónica, foto de satélite',
-    import:'Importar planta',maps_btn:'Google Maps',cad:'Cadastro França',geo:'IGN vista satélite',
-    zones:'Zonas térmicas detectadas',ai_lbl:'Análise IA:',
-    ai_txt:'2 zonas críticas — Cobertura Norte e Fachada Este. ROI estimado 18 meses.',
-    viewer:'Visualizador de plantas',overlay:'Mostrar zonas térmicas',annotate:'Anotar',export:'Exportar relatório',
+  pt:{dir:'ltr',brand:'Plataforma energÃ©tica global',status:'Stripe ativo â 4 links de pagamento',
+    dash:'Painel de controlo mundial',pricing:'PreÃ§os & Stripe',plans:'Plantas dos edifÃ­cios',
+    inst:'InstituiÃ§Ãµes e RegulamentaÃ§Ã£o',site:'Site institucional',agents:'VisÃ£o geral',
+    audit:'PrÃ©-auditoria cliente',devis:'OrÃ§amento automÃ¡tico',prospects:'Prospectos B2B',
+    scripts:'Scripts e Emails',pipeline:'CRM Pipeline',cgv:'Termos e condiÃ§Ãµes',
+    send:'Enviar',back:'Voltar',next:'Continuar',calc:'Calcular pontuaÃ§Ã£o',
+    free_t:'PontuaÃ§Ã£o tÃ©rmica gratuita',free_s:'Resultado imediato. RelatÃ³rio PDF completo a partir de 199 â¬.',
+    drop_t:'Largue a planta aqui',drop_s:'JPG, PNG â Planta arquitectÃ³nica, foto de satÃ©lite',
+    import:'Importar planta',maps_btn:'Google Maps',cad:'Cadastro FranÃ§a',geo:'IGN vista satÃ©lite',
+    zones:'Zonas tÃ©rmicas detectadas',ai_lbl:'AnÃ¡lise IA:',
+    ai_txt:'2 zonas crÃ­ticas â Cobertura Norte e Fachada Este. ROI estimado 18 meses.',
+    viewer:'Visualizador de plantas',overlay:'Mostrar zonas tÃ©rmicas',annotate:'Anotar',export:'Exportar relatÃ³rio',
     no_plan:'Nenhuma planta importada',no_plan_s:'Importe uma planta ou use Google Maps',
-    maps_title:'Google Maps',addr_l:'Endereço do edifício',search:'Pesquisar',
-    map1:'Planta cadastral',map2:'Vista satélite',map3:'Híbrido',map4:'Street View',
+    maps_title:'Google Maps',addr_l:'EndereÃ§o do edifÃ­cio',search:'Pesquisar',
+    map1:'Planta cadastral',map2:'Vista satÃ©lite',map3:'HÃ­brido',map4:'Street View',
     opendata:'Fontes de dados abertos',
-    s1:'Stripe operacional',s2:'Agentes IA ativos',s3:'Países cobertos',s4:'Primeiro cliente',
-    sim_m:'Receita mensal',sim_y:'Receita anual',sim_l1:'Auditorias por mês',sim_l2:'Preço médio (€)',
+    s1:'Stripe operacional',s2:'Agentes IA ativos',s3:'PaÃ­ses cobertos',s4:'Primeiro cliente',
+    sim_m:'Receita mensal',sim_y:'Receita anual',sim_l1:'Auditorias por mÃªs',sim_l2:'PreÃ§o mÃ©dio (â¬)',
     agent_online:'Online',chat_send:'Enviar',
-    z1:'Cobertura — Zona Norte',z2:'Parede fachada Este',z3:'Caixilharia r/c',z4:'Parede fachada Oeste',z5:'Laje de piso',
-    z1b:'Crítico',z2b:'Degradado',z3b:'Médio',z4b:'Correto',z5b:'Bom'
+    z1:'Cobertura â Zona Norte',z2:'Parede fachada Este',z3:'Caixilharia r/c',z4:'Parede fachada Oeste',z5:'Laje de piso',
+    z1b:'CrÃ­tico',z2b:'Degradado',z3b:'MÃ©dio',z4b:'Correto',z5b:'Bom'
   },
-  sw:{dir:'ltr',brand:'Jukwaa la nishati ya majengo duniani',status:'Stripe hai — Viungo 4 vya malipo',
+  sw:{dir:'ltr',brand:'Jukwaa la nishati ya majengo duniani',status:'Stripe hai â Viungo 4 vya malipo',
     dash:'Dashibodi ya kimataifa',pricing:'Bei & Stripe',plans:'Mipango ya majengo',
     inst:'Taasisi na Kanuni',site:'Tovuti',agents:'Muhtasari',
     audit:'Ukaguzi wa awali',devis:'Nukuu ya kiotomatiki',prospects:'Wateja wa B2B',
     scripts:'Hati na Barua pepe',pipeline:'CRM Pipeline',cgv:'Masharti ya huduma',
     send:'Tuma',back:'Rudi',next:'Endelea',calc:'Hesabu alama ya joto',
-    free_t:'Alama ya joto bure',free_s:'Matokeo ya haraka. Ripoti PDF kamili kuanzia €199.',
-    drop_t:'Dondosha mpango hapa',drop_s:'JPG, PNG — Mpango wa ujenzi, picha ya satelaiti',
+    free_t:'Alama ya joto bure',free_s:'Matokeo ya haraka. Ripoti PDF kamili kuanzia â¬199.',
+    drop_t:'Dondosha mpango hapa',drop_s:'JPG, PNG â Mpango wa ujenzi, picha ya satelaiti',
     import:'Pakia mpango',maps_btn:'Google Maps',cad:'Cadastre ya Ufaransa',geo:'IGN Satelaiti',
     zones:'Maeneo ya joto yaliyogunduliwa',ai_lbl:'Uchambuzi wa AI:',
-    ai_txt:'Maeneo 2 muhimu — Dari ya Kaskazini na Ukuta wa Mashariki. ROI miezi 18.',
+    ai_txt:'Maeneo 2 muhimu â Dari ya Kaskazini na Ukuta wa Mashariki. ROI miezi 18.',
     viewer:'Mtazamaji wa mipango',overlay:'Onyesha maeneo ya joto',annotate:'Andika maelezo',export:'Hamisha ripoti',
     no_plan:'Hakuna mpango',no_plan_s:'Pakia mpango au tumia Google Maps',
     maps_title:'Google Maps',addr_l:'Anwani ya jengo',search:'Tafuta',
     map1:'Mpango wa cadastre',map2:'Mtazamo wa satelaiti',map3:'Mseto',map4:'Street View',
     opendata:'Vyanzo vya data wazi',
     s1:'Stripe inafanya kazi',s2:'Mawakala wa AI',s3:'Nchi zilizofunikwa',s4:'Mteja wa kwanza',
-    sim_m:'Mapato ya kila mwezi',sim_y:'Mapato ya kila mwaka',sim_l1:'Ukaguzi kwa mwezi',sim_l2:'Bei ya wastani (€)',
+    sim_m:'Mapato ya kila mwezi',sim_y:'Mapato ya kila mwaka',sim_l1:'Ukaguzi kwa mwezi',sim_l2:'Bei ya wastani (â¬)',
     agent_online:'Mtandaoni',chat_send:'Tuma',
-    z1:'Dari — Eneo la Kaskazini',z2:'Ukuta wa Mashariki',z3:'Madirisha ya chini',z4:'Ukuta wa Magharibi',z5:'Sakafu ya chini',
+    z1:'Dari â Eneo la Kaskazini',z2:'Ukuta wa Mashariki',z3:'Madirisha ya chini',z4:'Ukuta wa Magharibi',z5:'Sakafu ya chini',
     z1b:'Hatari',z2b:'Mbaya',z3b:'Wastani',z4b:'Sawa',z5b:'Nzuri'
   },
-  zh:{dir:'ltr',brand:'全球建筑能源平台',status:'Stripe 已激活 — 4个支付链接',
-    dash:'全球仪表板',pricing:'价格与Stripe',plans:'建筑平面图',
-    inst:'机构与法规',site:'官方网站',agents:'总览',
-    audit:'客户预审计',devis:'自动报价',prospects:'B2B客户',
-    scripts:'话术与邮件',pipeline:'CRM管道',cgv:'服务条款',
-    send:'发送',back:'返回',next:'继续',calc:'计算热能评分',
-    free_t:'免费热能评分',free_s:'即时结果。完整PDF报告从199欧元起。',
-    drop_t:'将平面图拖放至此',drop_s:'JPG、PNG — 建筑图纸、卫星照片',
-    import:'导入平面图',maps_btn:'谷歌地图',cad:'法国地籍',geo:'IGN卫星视图',
-    zones:'检测到的热区',ai_lbl:'AI分析：',
-    ai_txt:'检测到2个关键区域 — 北部屋顶和东侧外墙。预计投资回报18个月。',
-    viewer:'平面图查看器',overlay:'显示热区',annotate:'添加注释',export:'导出报告',
-    no_plan:'未导入平面图',no_plan_s:'导入平面图或使用谷歌地图',
-    maps_title:'谷歌地图视图',addr_l:'建筑地址',search:'搜索',
-    map1:'地籍图',map2:'卫星视图',map3:'混合',map4:'街景',
-    opendata:'开放数据来源',
-    s1:'Stripe已激活',s2:'活跃AI代理',s3:'覆盖国家',s4:'首位客户',
-    sim_m:'月收入',sim_y:'年收入',sim_l1:'每月审计数',sim_l2:'平均价格(€)',
-    agent_online:'在线',chat_send:'发送',
-    z1:'屋顶 — 北区',z2:'东立面墙',z3:'底层门窗',z4:'西立面墙',z5:'底板',
-    z1b:'危急',z2b:'较差',z3b:'中等',z4b:'良好',z5b:'优秀'
+  zh:{dir:'ltr',brand:'å¨çå»ºç­è½æºå¹³å°',status:'Stripe å·²æ¿æ´» â 4ä¸ªæ¯ä»é¾æ¥',
+    dash:'å¨çä»ªè¡¨æ¿',pricing:'ä»·æ ¼ä¸Stripe',plans:'å»ºç­å¹³é¢å¾',
+    inst:'æºæä¸æ³è§',site:'å®æ¹ç½ç«',agents:'æ»è§',
+    audit:'å®¢æ·é¢å®¡è®¡',devis:'èªå¨æ¥ä»·',prospects:'B2Bå®¢æ·',
+    scripts:'è¯æ¯ä¸é®ä»¶',pipeline:'CRMç®¡é',cgv:'æå¡æ¡æ¬¾',
+    send:'åé',back:'è¿å',next:'ç»§ç»­',calc:'è®¡ç®ç­è½è¯å',
+    free_t:'åè´¹ç­è½è¯å',free_s:'å³æ¶ç»æãå®æ´PDFæ¥åä»199æ¬§åèµ·ã',
+    drop_t:'å°å¹³é¢å¾ææ¾è³æ­¤',drop_s:'JPGãPNG â å»ºç­å¾çº¸ãå«æç§ç',
+    import:'å¯¼å¥å¹³é¢å¾',maps_btn:'è°·æ­å°å¾',cad:'æ³å½å°ç±',geo:'IGNå«æè§å¾',
+    zones:'æ£æµå°çç­åº',ai_lbl:'AIåæï¼',
+    ai_txt:'æ£æµå°2ä¸ªå³é®åºå â åé¨å±é¡¶åä¸ä¾§å¤å¢ãé¢è®¡æèµåæ¥18ä¸ªæã',
+    viewer:'å¹³é¢å¾æ¥çå¨',overlay:'æ¾ç¤ºç­åº',annotate:'æ·»å æ³¨é',export:'å¯¼åºæ¥å',
+    no_plan:'æªå¯¼å¥å¹³é¢å¾',no_plan_s:'å¯¼å¥å¹³é¢å¾æä½¿ç¨è°·æ­å°å¾',
+    maps_title:'è°·æ­å°å¾è§å¾',addr_l:'å»ºç­å°å',search:'æç´¢',
+    map1:'å°ç±å¾',map2:'å«æè§å¾',map3:'æ··å',map4:'è¡æ¯',
+    opendata:'å¼æ¾æ°æ®æ¥æº',
+    s1:'Stripeå·²æ¿æ´»',s2:'æ´»è·AIä»£ç',s3:'è¦çå½å®¶',s4:'é¦ä½å®¢æ·',
+    sim_m:'ææ¶å¥',sim_y:'å¹´æ¶å¥',sim_l1:'æ¯æå®¡è®¡æ°',sim_l2:'å¹³åä»·æ ¼(â¬)',
+    agent_online:'å¨çº¿',chat_send:'åé',
+    z1:'å±é¡¶ â ååº',z2:'ä¸ç«é¢å¢',z3:'åºå±é¨çª',z4:'è¥¿ç«é¢å¢',z5:'åºæ¿',
+    z1b:'å±æ¥',z2b:'è¾å·®',z3b:'ä¸­ç­',z4b:'è¯å¥½',z5b:'ä¼ç§'
   }
 };
 
@@ -1084,7 +1088,7 @@ function setLang(lang, btn) {
   upd('s1', t.s1); upd('s2', t.s2); upd('s3', t.s3); upd('s4', t.s4);
   upd('sim-l1', t.sim_l1); upd('sim-l2', t.sim_l2);
   upd('sim-m-l', t.sim_m); upd('sim-y-l', t.sim_y);
-  upd('stripe-ok', lang==='fr'?'Paiements Stripe sécurisés — offres indicatives':'Secure Stripe payments — indicative offers');
+  upd('stripe-ok', lang==='fr'?'Paiements Stripe sÃ©curisÃ©s â offres indicatives':'Secure Stripe payments â indicative offers');
   upd('pt-plans', t.plans); upd('drop-t', t.drop_t); upd('drop-s', t.drop_s);
   upd('btn-import', t.import); upd('btn-maps', t.maps_btn); upd('btn-cad', t.cad); upd('btn-geo', t.geo);
   upd('ch-zones', t.zones); upd('ai-lbl', t.ai_lbl); upd('ai-txt', t.ai_txt);
@@ -1101,49 +1105,49 @@ function setLang(lang, btn) {
   upd('z1', t.z1); upd('z2', t.z2); upd('z3', t.z3); upd('z4', t.z4); upd('z5', t.z5);
   upd('z1b', t.z1b); upd('z2b', t.z2b); upd('z3b', t.z3b); upd('z4b', t.z4b); upd('z5b', t.z5b);
 
-  const msgs = {'fr':'Langue : Français','en':'Language: English','ar':'اللغة: العربية',
-    'es':'Idioma: Español','pt':'Idioma: Português','sw':'Lugha: Kiswahili','zh':'语言：中文'};
+  const msgs = {'fr':'Langue : FranÃ§ais','en':'Language: English','ar':'Ø§ÙÙØºØ©: Ø§ÙØ¹Ø±Ø¨ÙØ©',
+    'es':'Idioma: EspaÃ±ol','pt':'Idioma: PortuguÃªs','sw':'Lugha: Kiswahili','zh':'è¯­è¨ï¼ä¸­æ'};
   toast(msgs[lang] || lang);
 }
 
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 // 25 AGENTS
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 const AGENTS = [
-  {id:0,n:'ISOLATION',r:'Toiture — Murs — Planchers',c:'#d95f1a',bg:'rgba(217,95,26,.15)',d:'Isolation thermique tous corps : combles, ITE, ITI, planchers, vide sanitaire. R-values, matériaux, RE2020.',sys:'Tu es expert en isolation thermique du bâtiment en France et dans le monde. R-values, matériaux (laine de roche, PIR, ouate), RE2020, ponts thermiques. Recommandations précises avec économies chiffrées. Style professionnel, en français ou anglais selon la langue de l\'interlocuteur. Aucun emoji.'},
-  {id:1,n:'MENUISERIES',r:'Fenêtres — Portes — Vitrages',c:'#3a7bc8',bg:'rgba(58,123,200,.15)',d:'Fenêtres PVC/alu/bois, Uw/Ug, triple vitrage, portes isolées, étanchéité. Calcul déperditions.',sys:'Tu es expert en menuiseries extérieures. Uw, Ug, VIR, triple vitrage, ACOTHERM. ROI remplacement. Style professionnel. Aucun emoji.'},
-  {id:2,n:'CHAUFFAGE & PAC',r:'Chaudières — Pompes à chaleur',c:'#c8913a',bg:'rgba(200,145,58,.15)',d:'Chaudières condensation, PAC air/eau, géothermie, planchers chauffants, dimensionnement.',sys:'Tu es expert en systèmes de chauffage. PAC (COP, SCOP), chaudières condensation, planchers chauffants. Économies chiffrées. Style professionnel. Aucun emoji.'},
-  {id:3,n:'VENTILATION',r:'VMC — Étanchéité à l\'air',c:'#2cb870',bg:'rgba(44,184,112,.15)',d:'VMC simple/double flux, perméabilité Q4Pa, blower door, qualité air intérieur.',sys:'Tu es expert en ventilation et qualité air intérieur. VMC SF/DF, Q4Pa, blower door, débits réglementaires. Style professionnel. Aucun emoji.'},
-  {id:4,n:'EAU CHAUDE',r:'ECS — Solaire thermique',c:'#7c5cba',bg:'rgba(124,92,186,.15)',d:'Chauffe-eau électrique/thermodynamique, CESI, SSC, dimensionnement, Legionella.',sys:'Tu es expert en production ECS. Thermodynamique, solaire, dimensionnement, Legionella. Style professionnel. Aucun emoji.'},
-  {id:5,n:'ÉNERGIES RENOUVELABLES',r:'PV — Solaire — Biomasse',c:'#c83a3a',bg:'rgba(200,58,58,.15)',d:'Photovoltaïque, autoconsommation, solaire thermique, biomasse, géothermie. ROI, aides.',sys:'Tu es expert en énergies renouvelables bâtiment. PV, biomasse, géothermie. ROI, prime autoconsommation. Style professionnel. Aucun emoji.'},
-  {id:6,n:'AIDES FINANCIÈRES',r:'MaPrimeRénov\' — CEE — Eco-PTZ',c:'#c8913a',bg:'rgba(200,145,58,.15)',d:'MaPrimeRénov\' 2025, CEE, Eco-PTZ, TVA 5,5%. Barèmes, éligibilité, reste à charge.',sys:'Tu es expert en aides financières rénovation France. MaPrimeRénov\' 2025, CEE, Eco-PTZ, TVA 5,5%. Reste à charge. Style professionnel. Aucun emoji.'},
-  {id:7,n:'DPE & RÉGLEMENTATION',r:'DPE & réglementation — RE2020 — BACS',c:'#3a7bc8',bg:'rgba(58,123,200,.15)',d:'DPE méthode 3CL, RE2020, Décret Tertiaire, BACS, passoires thermiques, interdictions 2025-2034.',sys:'Tu es expert en réglementation thermique France. DPE 3CL, RE2020, Décret Tertiaire, BACS 2025, interdictions location. Style professionnel. Aucun emoji.'},
-  {id:8,n:'PATHOLOGIES STRUCTURE',r:'Humidité — Ponts thermiques',c:'#2cb870',bg:'rgba(44,184,112,.15)',d:'Ponts thermiques, humidité, moisissures, pathologies thermiques du bâti.',sys:'Tu es expert en pathologies bâtiment liées à la thermique. Ponts thermiques, point de rosée, moisissures. Analyse à distance. Style professionnel. Aucun emoji.'},
-  {id:9,n:'PROSPECTION B2B',r:'Scripts — Qualification — Closing',c:'#d95f1a',bg:'rgba(217,95,26,.15)',d:'Prospection commerciale ThermoscanAI. Qualification BANT, cold calling, emailing, LinkedIn.',sys:`Tu es expert commercial B2B pour ThermoscanAI (pré-audit énergétique, Les Mureaux 78, thermoscanai@gmail.com, 07 53 89 55 77, Stripe: ${S.e} / ${S.c} / ${S.p}). Tu génères scripts, emails, messages LinkedIn. Style professionnel. Aucun emoji.`},
-  {id:10,n:'URBANISME & VILLES',r:'Quartiers — Municipal — PCAET',c:'#3a7bc8',bg:'rgba(58,123,200,.15)',d:'Analyse thermique à l\'échelle quartier et ville. PCAET, programmes municipaux.',sys:'Tu es expert en urbanisme et planification énergétique territoriale. PCAET, SCOT, PLU, programmes rénovation de quartier. Style professionnel. Aucun emoji.'},
-  {id:11,n:'PAYS EN DÉVELOPPEMENT',r:'Afrique — Asie — Solutions locales',c:'#2cb870',bg:'rgba(44,184,112,.15)',d:'Matériaux locaux, budgets contraints, climatologie tropicale/sahélienne/équatoriale.',sys:'Tu es expert en efficacité énergétique bâtiment dans les pays en développement. Matériaux locaux, budgets contraints, climat tropical/sahélien. Programmes BM, PNUD, BAD. Français ou anglais. Aucun emoji.'},
-  {id:12,n:'RÉGLEMENTATION INTERNATIONALE',r:'ASHRAE — EPBD — LEED — BREEAM',c:'#7c5cba',bg:'rgba(124,92,186,.15)',d:'Normes ASHRAE (USA), EPBD (Europe), BREEAM, LEED, ISO 50001, normes nationales.',sys:'Tu es expert en réglementations thermiques internationales. ASHRAE 90.1, EPBD, RE2020, GEG, LEED, BREEAM, Passivhaus, ISO 50001. Comparaisons et implications. Français ou anglais. Aucun emoji.'},
-  {id:13,n:'SATELLITE & DONNÉES',r:'Copernicus — Thermique — BDNB',c:'#c8913a',bg:'rgba(200,145,58,.15)',d:'Données Copernicus ESA, imagerie thermique infrarouge, BDNB, cadastre, analyse à distance.',sys:'Tu es expert en données spatiales et thermiques. Copernicus, BDNB France, cadastre DGFiP, API data.gouv.fr, imagerie infrarouge. Analyse à distance. Style professionnel. Aucun emoji.'},
-  {id:14,n:'FINANCEMENT INTERNATIONAL',r:'Banque Mondiale — PNUD — Carbone',c:'#c83a3a',bg:'rgba(200,58,58,.15)',d:'Banque Mondiale, PNUD, AFD, BAD, Green Climate Fund, crédits carbone rénovation.',sys:'Tu es expert en financement international efficacité énergétique. BM, PNUD, AFD, BAD, Green Climate Fund, crédits carbone. Procédures et montants. Français ou anglais. Aucun emoji.'},
-  {id:15,n:'CONSTRUCTION NEUVE',r:'Bioclimatique — BEPOS — Passivhaus',c:'#d95f1a',bg:'rgba(217,95,26,.15)',d:'Conception bioclimatique, BEPOS, Passivhaus, matériaux biosourcés, ossature bois.',sys:'Tu es expert en construction neuve performante. BEPOS, Passivhaus, ossature bois, matériaux biosourcés, BBio RE2020. Style professionnel. Aucun emoji.'},
-  {id:16,n:'INDUSTRIE & TERTIAIRE',r:'Entrepôts — Bureaux — Hôpitaux',c:'#3a7bc8',bg:'rgba(58,123,200,.15)',d:'Bâtiments non résidentiels. Décret Tertiaire, ISO 50001, BACS, data centers.',sys:'Tu es expert en efficacité énergétique bâtiments non résidentiels. Décret tertiaire, ISO 50001, BACS, data centers. Style professionnel. Aucun emoji.'},
-  {id:17,n:'CARBONE & GES',r:'Bilan carbone — Décarbonation',c:'#2cb870',bg:'rgba(44,184,112,.15)',d:'Émissions GES bâtiment, bilan carbone, trajectoire décarbonation, marchés carbone, ACV.',sys:'Tu es expert en bilan carbone bâtiment. Scopes 1/2/3, ACV, méthode Bilan Carbone ADEME, marchés carbone. Style professionnel. Aucun emoji.'},
-  {id:18,n:'SMART BUILDING',r:'IoT — GTB — Domotique',c:'#7c5cba',bg:'rgba(124,92,186,.15)',d:'Capteurs IoT, GTB/BMS, thermostats connectés, KNX, BACnet, Modbus.',sys:'Tu es expert en smart building et GTB. IoT, BMS, KNX, BACnet, Modbus, thermostats connectés. Réduction consommation par régulation. Style professionnel. Aucun emoji.'},
-  {id:19,n:'FORMATION',r:'Propriétaires — Élus — Locataires',c:'#c8913a',bg:'rgba(200,145,58,.15)',d:'Pédagogie rénovation énergétique pour non-initiés. Langage simple, tous publics.',sys:'Tu es formateur expert en rénovation énergétique. Tu expliques simplement, tu t\'adaptes à ton interlocuteur. Pédagogue, patient. Style accessible. Aucun emoji.'},
-  {id:20,n:'EAU & ASSAINISSEMENT',r:'Réseaux — Filtration — Récupération',c:'#c83a3a',bg:'rgba(200,58,58,.15)',d:'Pertes thermiques réseaux ECS, isolation canalisations, récupération eaux de pluie.',sys:'Tu es expert en gestion de l\'eau dans le bâtiment. Pertes thermiques canalisations, isolation, récupération eaux de pluie, filtration. Style professionnel. Aucun emoji.'},
-  {id:21,n:'ACOUSTIQUE & CONFORT',r:'Phonique — Valeur immobilière',c:'#d95f1a',bg:'rgba(217,95,26,.15)',d:'Double bénéfice acoustique/thermique des travaux, normes NF EN ISO, valeur immobilière.',sys:'Tu es expert en acoustique bâtiment. DnT,w, double bénéfice acoustique-thermique, valeur immobilière. Style professionnel. Aucun emoji.'},
-  {id:22,n:'INCENDIE & SÉCURITÉ',r:'Euroclasses — Amiante — Matériaux',c:'#3a7bc8',bg:'rgba(58,123,200,.15)',d:'Euroclasses A1 à F, risques amiante bâtiments anciens, matériaux interdits.',sys:'Tu es expert en sécurité incendie et matériaux dangereux. Euroclasses, réaction au feu, amiante, plomb. Style professionnel. Aucun emoji.'},
-  {id:23,n:'JUMEAUX NUMÉRIQUES BIM',r:'Maquette — Simulation — BIM',c:'#2cb870',bg:'rgba(44,184,112,.15)',d:'BIM LOD 100-500, IFC, simulation thermique dynamique STD, EnergyPlus, OpenStudio.',sys:'Tu es expert en BIM et jumeaux numériques. BIM, IFC, STD, EnergyPlus, OpenStudio, Revit. Maquettes et simulation performance. Style professionnel. Aucun emoji.'},
-  {id:24,n:'IA PRÉDICTIVE',r:'Maintenance — Prédiction — Alertes',c:'#7c5cba',bg:'rgba(124,92,186,.15)',d:'Maintenance prédictive PAC/chaudières/VMC, anomaly detection, durée de vie équipements.',sys:'Tu es expert en IA prédictive appliquée au bâtiment. Maintenance prédictive, anomaly detection, CMMS, alertes préventives. Style professionnel. Aucun emoji.'}
+  {id:0,n:'ISOLATION',r:'Toiture â Murs â Planchers',c:'#d95f1a',bg:'rgba(217,95,26,.15)',d:'Isolation thermique tous corps : combles, ITE, ITI, planchers, vide sanitaire. R-values, matÃ©riaux, RE2020.',sys:'Tu es expert en isolation thermique du bÃ¢timent en France et dans le monde. R-values, matÃ©riaux (laine de roche, PIR, ouate), RE2020, ponts thermiques. Recommandations prÃ©cises avec Ã©conomies chiffrÃ©es. Style professionnel, en franÃ§ais ou anglais selon la langue de l\'interlocuteur. Aucun emoji.'},
+  {id:1,n:'MENUISERIES',r:'FenÃªtres â Portes â Vitrages',c:'#3a7bc8',bg:'rgba(58,123,200,.15)',d:'FenÃªtres PVC/alu/bois, Uw/Ug, triple vitrage, portes isolÃ©es, Ã©tanchÃ©itÃ©. Calcul dÃ©perditions.',sys:'Tu es expert en menuiseries extÃ©rieures. Uw, Ug, VIR, triple vitrage, ACOTHERM. ROI remplacement. Style professionnel. Aucun emoji.'},
+  {id:2,n:'CHAUFFAGE & PAC',r:'ChaudiÃ¨res â Pompes Ã  chaleur',c:'#c8913a',bg:'rgba(200,145,58,.15)',d:'ChaudiÃ¨res condensation, PAC air/eau, gÃ©othermie, planchers chauffants, dimensionnement.',sys:'Tu es expert en systÃ¨mes de chauffage. PAC (COP, SCOP), chaudiÃ¨res condensation, planchers chauffants. Ãconomies chiffrÃ©es. Style professionnel. Aucun emoji.'},
+  {id:3,n:'VENTILATION',r:'VMC â ÃtanchÃ©itÃ© Ã  l\'air',c:'#2cb870',bg:'rgba(44,184,112,.15)',d:'VMC simple/double flux, permÃ©abilitÃ© Q4Pa, blower door, qualitÃ© air intÃ©rieur.',sys:'Tu es expert en ventilation et qualitÃ© air intÃ©rieur. VMC SF/DF, Q4Pa, blower door, dÃ©bits rÃ©glementaires. Style professionnel. Aucun emoji.'},
+  {id:4,n:'EAU CHAUDE',r:'ECS â Solaire thermique',c:'#7c5cba',bg:'rgba(124,92,186,.15)',d:'Chauffe-eau Ã©lectrique/thermodynamique, CESI, SSC, dimensionnement, Legionella.',sys:'Tu es expert en production ECS. Thermodynamique, solaire, dimensionnement, Legionella. Style professionnel. Aucun emoji.'},
+  {id:5,n:'ÃNERGIES RENOUVELABLES',r:'PV â Solaire â Biomasse',c:'#c83a3a',bg:'rgba(200,58,58,.15)',d:'PhotovoltaÃ¯que, autoconsommation, solaire thermique, biomasse, gÃ©othermie. ROI, aides.',sys:'Tu es expert en Ã©nergies renouvelables bÃ¢timent. PV, biomasse, gÃ©othermie. ROI, prime autoconsommation. Style professionnel. Aucun emoji.'},
+  {id:6,n:'AIDES FINANCIÃRES',r:'MaPrimeRÃ©nov\' â CEE â Eco-PTZ',c:'#c8913a',bg:'rgba(200,145,58,.15)',d:'MaPrimeRÃ©nov\' 2025, CEE, Eco-PTZ, TVA 5,5%. BarÃ¨mes, Ã©ligibilitÃ©, reste Ã  charge.',sys:'Tu es expert en aides financiÃ¨res rÃ©novation France. MaPrimeRÃ©nov\' 2025, CEE, Eco-PTZ, TVA 5,5%. Reste Ã  charge. Style professionnel. Aucun emoji.'},
+  {id:7,n:'DPE & RÃGLEMENTATION',r:'DPE & rÃ©glementation â RE2020 â BACS',c:'#3a7bc8',bg:'rgba(58,123,200,.15)',d:'DPE mÃ©thode 3CL, RE2020, DÃ©cret Tertiaire, BACS, passoires thermiques, interdictions 2025-2034.',sys:'Tu es expert en rÃ©glementation thermique France. DPE 3CL, RE2020, DÃ©cret Tertiaire, BACS 2025, interdictions location. Style professionnel. Aucun emoji.'},
+  {id:8,n:'PATHOLOGIES STRUCTURE',r:'HumiditÃ© â Ponts thermiques',c:'#2cb870',bg:'rgba(44,184,112,.15)',d:'Ponts thermiques, humiditÃ©, moisissures, pathologies thermiques du bÃ¢ti.',sys:'Tu es expert en pathologies bÃ¢timent liÃ©es Ã  la thermique. Ponts thermiques, point de rosÃ©e, moisissures. Analyse Ã  distance. Style professionnel. Aucun emoji.'},
+  {id:9,n:'PROSPECTION B2B',r:'Scripts â Qualification â Closing',c:'#d95f1a',bg:'rgba(217,95,26,.15)',d:'Prospection commerciale ThermoscanAI. Qualification BANT, cold calling, emailing, LinkedIn.',sys:`Tu es expert commercial B2B pour ThermoscanAI (prÃ©-audit Ã©nergÃ©tique, Les Mureaux 78, thermoscanai@gmail.com, 07 53 89 55 77, Stripe: ${S.e} / ${S.c} / ${S.p}). Tu gÃ©nÃ¨res scripts, emails, messages LinkedIn. Style professionnel. Aucun emoji.`},
+  {id:10,n:'URBANISME & VILLES',r:'Quartiers â Municipal â PCAET',c:'#3a7bc8',bg:'rgba(58,123,200,.15)',d:'Analyse thermique Ã  l\'Ã©chelle quartier et ville. PCAET, programmes municipaux.',sys:'Tu es expert en urbanisme et planification Ã©nergÃ©tique territoriale. PCAET, SCOT, PLU, programmes rÃ©novation de quartier. Style professionnel. Aucun emoji.'},
+  {id:11,n:'PAYS EN DÃVELOPPEMENT',r:'Afrique â Asie â Solutions locales',c:'#2cb870',bg:'rgba(44,184,112,.15)',d:'MatÃ©riaux locaux, budgets contraints, climatologie tropicale/sahÃ©lienne/Ã©quatoriale.',sys:'Tu es expert en efficacitÃ© Ã©nergÃ©tique bÃ¢timent dans les pays en dÃ©veloppement. MatÃ©riaux locaux, budgets contraints, climat tropical/sahÃ©lien. Programmes BM, PNUD, BAD. FranÃ§ais ou anglais. Aucun emoji.'},
+  {id:12,n:'RÃGLEMENTATION INTERNATIONALE',r:'ASHRAE â EPBD â LEED â BREEAM',c:'#7c5cba',bg:'rgba(124,92,186,.15)',d:'Normes ASHRAE (USA), EPBD (Europe), BREEAM, LEED, ISO 50001, normes nationales.',sys:'Tu es expert en rÃ©glementations thermiques internationales. ASHRAE 90.1, EPBD, RE2020, GEG, LEED, BREEAM, Passivhaus, ISO 50001. Comparaisons et implications. FranÃ§ais ou anglais. Aucun emoji.'},
+  {id:13,n:'SATELLITE & DONNÃES',r:'Copernicus â Thermique â BDNB',c:'#c8913a',bg:'rgba(200,145,58,.15)',d:'DonnÃ©es Copernicus ESA, imagerie thermique infrarouge, BDNB, cadastre, analyse Ã  distance.',sys:'Tu es expert en donnÃ©es spatiales et thermiques. Copernicus, BDNB France, cadastre DGFiP, API data.gouv.fr, imagerie infrarouge. Analyse Ã  distance. Style professionnel. Aucun emoji.'},
+  {id:14,n:'FINANCEMENT INTERNATIONAL',r:'Banque Mondiale â PNUD â Carbone',c:'#c83a3a',bg:'rgba(200,58,58,.15)',d:'Banque Mondiale, PNUD, AFD, BAD, Green Climate Fund, crÃ©dits carbone rÃ©novation.',sys:'Tu es expert en financement international efficacitÃ© Ã©nergÃ©tique. BM, PNUD, AFD, BAD, Green Climate Fund, crÃ©dits carbone. ProcÃ©dures et montants. FranÃ§ais ou anglais. Aucun emoji.'},
+  {id:15,n:'CONSTRUCTION NEUVE',r:'Bioclimatique â BEPOS â Passivhaus',c:'#d95f1a',bg:'rgba(217,95,26,.15)',d:'Conception bioclimatique, BEPOS, Passivhaus, matÃ©riaux biosourcÃ©s, ossature bois.',sys:'Tu es expert en construction neuve performante. BEPOS, Passivhaus, ossature bois, matÃ©riaux biosourcÃ©s, BBio RE2020. Style professionnel. Aucun emoji.'},
+  {id:16,n:'INDUSTRIE & TERTIAIRE',r:'EntrepÃ´ts â Bureaux â HÃ´pitaux',c:'#3a7bc8',bg:'rgba(58,123,200,.15)',d:'BÃ¢timents non rÃ©sidentiels. DÃ©cret Tertiaire, ISO 50001, BACS, data centers.',sys:'Tu es expert en efficacitÃ© Ã©nergÃ©tique bÃ¢timents non rÃ©sidentiels. DÃ©cret tertiaire, ISO 50001, BACS, data centers. Style professionnel. Aucun emoji.'},
+  {id:17,n:'CARBONE & GES',r:'Bilan carbone â DÃ©carbonation',c:'#2cb870',bg:'rgba(44,184,112,.15)',d:'Ãmissions GES bÃ¢timent, bilan carbone, trajectoire dÃ©carbonation, marchÃ©s carbone, ACV.',sys:'Tu es expert en bilan carbone bÃ¢timent. Scopes 1/2/3, ACV, mÃ©thode Bilan Carbone ADEME, marchÃ©s carbone. Style professionnel. Aucun emoji.'},
+  {id:18,n:'SMART BUILDING',r:'IoT â GTB â Domotique',c:'#7c5cba',bg:'rgba(124,92,186,.15)',d:'Capteurs IoT, GTB/BMS, thermostats connectÃ©s, KNX, BACnet, Modbus.',sys:'Tu es expert en smart building et GTB. IoT, BMS, KNX, BACnet, Modbus, thermostats connectÃ©s. RÃ©duction consommation par rÃ©gulation. Style professionnel. Aucun emoji.'},
+  {id:19,n:'FORMATION',r:'PropriÃ©taires â Ãlus â Locataires',c:'#c8913a',bg:'rgba(200,145,58,.15)',d:'PÃ©dagogie rÃ©novation Ã©nergÃ©tique pour non-initiÃ©s. Langage simple, tous publics.',sys:'Tu es formateur expert en rÃ©novation Ã©nergÃ©tique. Tu expliques simplement, tu t\'adaptes Ã  ton interlocuteur. PÃ©dagogue, patient. Style accessible. Aucun emoji.'},
+  {id:20,n:'EAU & ASSAINISSEMENT',r:'RÃ©seaux â Filtration â RÃ©cupÃ©ration',c:'#c83a3a',bg:'rgba(200,58,58,.15)',d:'Pertes thermiques rÃ©seaux ECS, isolation canalisations, rÃ©cupÃ©ration eaux de pluie.',sys:'Tu es expert en gestion de l\'eau dans le bÃ¢timent. Pertes thermiques canalisations, isolation, rÃ©cupÃ©ration eaux de pluie, filtration. Style professionnel. Aucun emoji.'},
+  {id:21,n:'ACOUSTIQUE & CONFORT',r:'Phonique â Valeur immobiliÃ¨re',c:'#d95f1a',bg:'rgba(217,95,26,.15)',d:'Double bÃ©nÃ©fice acoustique/thermique des travaux, normes NF EN ISO, valeur immobiliÃ¨re.',sys:'Tu es expert en acoustique bÃ¢timent. DnT,w, double bÃ©nÃ©fice acoustique-thermique, valeur immobiliÃ¨re. Style professionnel. Aucun emoji.'},
+  {id:22,n:'INCENDIE & SÃCURITÃ',r:'Euroclasses â Amiante â MatÃ©riaux',c:'#3a7bc8',bg:'rgba(58,123,200,.15)',d:'Euroclasses A1 Ã  F, risques amiante bÃ¢timents anciens, matÃ©riaux interdits.',sys:'Tu es expert en sÃ©curitÃ© incendie et matÃ©riaux dangereux. Euroclasses, rÃ©action au feu, amiante, plomb. Style professionnel. Aucun emoji.'},
+  {id:23,n:'JUMEAUX NUMÃRIQUES BIM',r:'Maquette â Simulation â BIM',c:'#2cb870',bg:'rgba(44,184,112,.15)',d:'BIM LOD 100-500, IFC, simulation thermique dynamique STD, EnergyPlus, OpenStudio.',sys:'Tu es expert en BIM et jumeaux numÃ©riques. BIM, IFC, STD, EnergyPlus, OpenStudio, Revit. Maquettes et simulation performance. Style professionnel. Aucun emoji.'},
+  {id:24,n:'IA PRÃDICTIVE',r:'Maintenance â PrÃ©diction â Alertes',c:'#7c5cba',bg:'rgba(124,92,186,.15)',d:'Maintenance prÃ©dictive PAC/chaudiÃ¨res/VMC, anomaly detection, durÃ©e de vie Ã©quipements.',sys:'Tu es expert en IA prÃ©dictive appliquÃ©e au bÃ¢timent. Maintenance prÃ©dictive, anomaly detection, CMMS, alertes prÃ©ventives. Style professionnel. Aucun emoji.'}
 ];
 
 let cAgent = 0;
 let chatH = {};
 AGENTS.forEach(a => chatH[a.id] = []);
 
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 // NAVIGATION
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 function nav(id) {
   document.querySelectorAll('.sec').forEach(s => s.classList.remove('on'));
   document.querySelectorAll('.ni').forEach(b => b.classList.remove('on'));
@@ -1176,18 +1180,18 @@ function toast(m) {
 function sim() {
   const a = +document.getElementById('sa').value, p = +document.getElementById('sp').value;
   document.getElementById('sav').textContent = a;
-  document.getElementById('spv').textContent = p.toLocaleString('fr-FR') + '€';
+  document.getElementById('spv').textContent = p.toLocaleString('fr-FR') + 'â¬';
   const m = a * p;
-  document.getElementById('sm').textContent = m.toLocaleString('fr-FR') + ' €';
-  document.getElementById('sy').textContent = (m * 12).toLocaleString('fr-FR') + ' €';
+  document.getElementById('sm').textContent = m.toLocaleString('fr-FR') + ' â¬';
+  document.getElementById('sy').textContent = (m * 12).toLocaleString('fr-FR') + ' â¬';
 }
 
 // Todos
-function chk(el) { el.classList.toggle('done'); el.nextElementSibling.classList.toggle('done'); if (el.classList.contains('done')) toast('Action validée.'); }
+function chk(el) { el.classList.toggle('done'); el.nextElementSibling.classList.toggle('done'); if (el.classList.contains('done')) toast('Action validÃ©e.'); }
 
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 // AGENTS GRID & CHAT
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 function renderGrid() {
   document.getElementById('agents-grid').innerHTML = AGENTS.map(a => `
     <div style="background:var(--bg2);border:1px solid var(--bdr);border-radius:3px;padding:13px;cursor:pointer;transition:.13s;position:relative;overflow:hidden" onmouseover="this.style.borderColor='${a.c}'" onmouseout="this.style.borderColor='var(--bdr)'" onclick="nav('chat');sA(${a.id})">
@@ -1215,53 +1219,53 @@ function sA(id) {
   const nm = document.getElementById('chat-nm'); if (nm) nm.textContent = a.n;
   const ds = document.getElementById('chat-ds'); if (ds) ds.textContent = a.r;
   const pt = document.getElementById('chat-pt'); if (pt) pt.textContent = 'Guide ' + a.n;
-  const ps = document.getElementById('chat-ps'); if (ps) ps.textContent = a.r + ' — ThermoscanAI';
+  const ps = document.getElementById('chat-ps'); if (ps) ps.textContent = a.r + ' â ThermoscanAI';
   renderList(); renderMsgs();
 }
 
 function renderMsgs() {
   const msgs = document.getElementById('chat-msgs'); if (!msgs) return;
   const h = chatH[cAgent]; const a = AGENTS[cAgent];
-  if (h.length === 0) { msgs.innerHTML = `<div class="msg ai"><div class="mlbl">Guide ${a.n} — ThermoscanAI</div>${a.d}<div style="margin-top:7px;font-size:11.5px;color:var(--tdim)">Posez votre question. Disponible en français et en anglais.</div></div>`; return; }
+  if (h.length === 0) { msgs.innerHTML = `<div class="msg ai"><div class="mlbl">Guide ${a.n} â ThermoscanAI</div>${a.d}<div style="margin-top:7px;font-size:11.5px;color:var(--tdim)">Posez votre question. Disponible en franÃ§ais et en anglais.</div></div>`; return; }
   msgs.innerHTML = h.map(m => `<div class="msg ${m.role}">${m.role === 'ai' ? `<div class="mlbl">Guide ${AGENTS[cAgent].n}</div>` : ''}${m.content}</div>`).join('');
   msgs.scrollTop = msgs.scrollHeight;
 }
 
 const TS_ADVICE = [
-"Priorisez l'enveloppe : combles, toiture et ponts thermiques. Faites vérifier l'épaisseur et la continuité de l'isolant ; un calcul précis demande des mesures.",
-"Vérifiez l'étanchéité à l'air, les joints et le type de vitrage. Le remplacement n'est pas toujours la première priorité : l'ordre dépend des déperditions réelles.",
-"Comparez l'âge, le rendement et l'entretien de l'installation. Une pompe à chaleur est surtout pertinente après avoir travaillé l'enveloppe. Demandez plusieurs devis.",
-"Une ventilation adaptée limite l'humidité et les pertes. Vérifiez les débits, les filtres et l'entretien.",
-"Vérifiez la température de consigne, l'entretien et le dimensionnement. Le solaire thermique dépend de l'ensoleillement et des besoins réels.",
-"Étudiez d'abord la consommation réelle et l'autoconsommation. Le dimensionnement et les aides doivent être validés au cas par cas.",
-"Les montants et conditions changent. Vérifiez sur france-renov.gouv.fr ou auprès d'un conseiller. Aucun droit n'est garanti par ce site.",
-"Le DPE est un acte réglementaire réalisé par un diagnostiqueur certifié. ThermoScanAI ne l'établit pas et ne le remplace pas.",
-"Humidité, fissures, ponts thermiques : ce sont des signes visibles. Les causes doivent être confirmées sur place par un professionnel.",
-"Présentez le pré-audit sans citer de client ni de partenaire. Obtenez un accord écrit avant toute référence ou utilisation de logo.",
-"Consultez le PLU ou PLUi local et la réglementation applicable. Les règles de rénovation varient selon le territoire.",
-"Adaptez aux matériaux locaux, au climat et au budget. Commencez par l'enveloppe, la ventilation et l'eau chaude.",
-"Les normes varient selon les pays. Citez les textes locaux applicables et faites valider par un bureau d'études.",
-"Cadastre, IGN, BDNB et Copernicus éclairent le contexte. Ces données ne remplacent pas une mesure thermique sur place.",
-"Les procédures de financement sont longues. Aucun financement n'est acquis sans dossier complet et accord écrit.",
-"En construction neuve en France, la RE2020 encadre la conception. L'enveloppe et la ventilation se pensent dès l'amont.",
-"Le Décret Tertiaire et le BACS peuvent s'appliquer. Vérifiez les obligations selon le parc et sa surface.",
-"Les réductions de GES dépendent des kWh évités et du mix énergétique. Évitez tout chiffre non sourcé.",
-"Commencez par la mesure et l'entretien. Les capteurs et la domotique ne remplacent pas un bilan énergétique.",
-"Proposez des supports vérifiés et datés. Ne promettez pas de certification sans organisme habilité.",
-"Vérifiez fuites, ventilation et entretien. Les économies dépendent de l'usage réel et de la qualité de l'installation.",
-"Les travaux d'isolation peuvent améliorer l'acoustique. Arbitrez aussi avec la ventilation et le confort d'été.",
-"Respectez la sécurité incendie. Une isolation ou un revêtement ne doit pas créer de risque.",
-"Le BIM présenté ici est schématique. Les surfaces, coefficients U et pertes sont des estimations à valider.",
-"Aucun modèle prédictif n'est entraîné sur ce site. Les scores sont des repères heuristiques, pas une prédiction certifiée."
+"Priorisez l'enveloppe : combles, toiture et ponts thermiques. Faites vÃ©rifier l'Ã©paisseur et la continuitÃ© de l'isolant ; un calcul prÃ©cis demande des mesures.",
+"VÃ©rifiez l'Ã©tanchÃ©itÃ© Ã  l'air, les joints et le type de vitrage. Le remplacement n'est pas toujours la premiÃ¨re prioritÃ© : l'ordre dÃ©pend des dÃ©perditions rÃ©elles.",
+"Comparez l'Ã¢ge, le rendement et l'entretien de l'installation. Une pompe Ã  chaleur est surtout pertinente aprÃ¨s avoir travaillÃ© l'enveloppe. Demandez plusieurs devis.",
+"Une ventilation adaptÃ©e limite l'humiditÃ© et les pertes. VÃ©rifiez les dÃ©bits, les filtres et l'entretien.",
+"VÃ©rifiez la tempÃ©rature de consigne, l'entretien et le dimensionnement. Le solaire thermique dÃ©pend de l'ensoleillement et des besoins rÃ©els.",
+"Ãtudiez d'abord la consommation rÃ©elle et l'autoconsommation. Le dimensionnement et les aides doivent Ãªtre validÃ©s au cas par cas.",
+"Les montants et conditions changent. VÃ©rifiez sur france-renov.gouv.fr ou auprÃ¨s d'un conseiller. Aucun droit n'est garanti par ce site.",
+"Le DPE est un acte rÃ©glementaire rÃ©alisÃ© par un diagnostiqueur certifiÃ©. ThermoScanAI ne l'Ã©tablit pas et ne le remplace pas.",
+"HumiditÃ©, fissures, ponts thermiques : ce sont des signes visibles. Les causes doivent Ãªtre confirmÃ©es sur place par un professionnel.",
+"PrÃ©sentez le prÃ©-audit sans citer de client ni de partenaire. Obtenez un accord Ã©crit avant toute rÃ©fÃ©rence ou utilisation de logo.",
+"Consultez le PLU ou PLUi local et la rÃ©glementation applicable. Les rÃ¨gles de rÃ©novation varient selon le territoire.",
+"Adaptez aux matÃ©riaux locaux, au climat et au budget. Commencez par l'enveloppe, la ventilation et l'eau chaude.",
+"Les normes varient selon les pays. Citez les textes locaux applicables et faites valider par un bureau d'Ã©tudes.",
+"Cadastre, IGN, BDNB et Copernicus Ã©clairent le contexte. Ces donnÃ©es ne remplacent pas une mesure thermique sur place.",
+"Les procÃ©dures de financement sont longues. Aucun financement n'est acquis sans dossier complet et accord Ã©crit.",
+"En construction neuve en France, la RE2020 encadre la conception. L'enveloppe et la ventilation se pensent dÃ¨s l'amont.",
+"Le DÃ©cret Tertiaire et le BACS peuvent s'appliquer. VÃ©rifiez les obligations selon le parc et sa surface.",
+"Les rÃ©ductions de GES dÃ©pendent des kWh Ã©vitÃ©s et du mix Ã©nergÃ©tique. Ãvitez tout chiffre non sourcÃ©.",
+"Commencez par la mesure et l'entretien. Les capteurs et la domotique ne remplacent pas un bilan Ã©nergÃ©tique.",
+"Proposez des supports vÃ©rifiÃ©s et datÃ©s. Ne promettez pas de certification sans organisme habilitÃ©.",
+"VÃ©rifiez fuites, ventilation et entretien. Les Ã©conomies dÃ©pendent de l'usage rÃ©el et de la qualitÃ© de l'installation.",
+"Les travaux d'isolation peuvent amÃ©liorer l'acoustique. Arbitrez aussi avec la ventilation et le confort d'Ã©tÃ©.",
+"Respectez la sÃ©curitÃ© incendie. Une isolation ou un revÃªtement ne doit pas crÃ©er de risque.",
+"Le BIM prÃ©sentÃ© ici est schÃ©matique. Les surfaces, coefficients U et pertes sont des estimations Ã  valider.",
+"Aucun modÃ¨le prÃ©dictif n'est entraÃ®nÃ© sur ce site. Les scores sont des repÃ¨res heuristiques, pas une prÃ©diction certifiÃ©e."
 ];
 function localGuideAnswer(a, txt) {
   var q = (txt || '').toLowerCase();
-  if (/prix|tarif|co[uû]t|combien|payer|€|euro/.test(q)) return "Offres publiques : Essentiel 199 € (résidentiel 150 m², rapport sous 48 h), Complet 349 € (300 m², tertiaire ou logement social, appel conseil 30 min), Premium 599 € (toutes surfaces, suivi 3 mois). Le score de pré-audit est gratuit. Paiement sécurisé sur Stripe ; aucun résultat réglementaire n'est garanti.";
-  if (/dpe|diagnostic|audit|réglement|reglement/.test(q)) return "ThermoScanAI réalise un pré-audit thermique indicatif assisté par IA. Ce n'est ni un diagnostic, ni un DPE, ni un audit énergétique réglementaire. Pour un DPE officiel, adressez-vous à un diagnostiqueur certifié.";
-  if (/aide|maprimer|cee|eco.?ptz|subvention|prime/.test(q)) return "Les aides à la rénovation existent mais leurs montants et conditions évoluent. Vérifiez votre éligibilité sur france-renov.gouv.fr ou auprès d'un conseiller. ThermoScanAI ne garantit aucun montant ni aucun droit.";
-  if (/contact|appel|rendez|mail|téléphone|telephone/.test(q)) return "Contact ThermoScanAI : thermoscanai@gmail.com ou 07 53 89 55 77. Service en ligne, version bêta.";
-  var tip = TS_ADVICE[a.id] || "Commencez par décrire le bâtiment et l'objectif, puis utilisez le pré-audit gratuit.";
-  return "Guide " + a.n + " — " + a.r + ". " + tip + " Réponse locale, sans IA générative. Pour des chiffres précis, faites réaliser un pré-audit ou consultez un professionnel.";
+  if (/prix|tarif|co[uÃ»]t|combien|payer|â¬|euro/.test(q)) return "Offres publiques : Essentiel 199 â¬ (rÃ©sidentiel 150 mÂ², rapport sous 48 h), Complet 349 â¬ (300 mÂ², tertiaire ou logement social, appel conseil 30 min), Premium 599 â¬ (toutes surfaces, suivi 3 mois). Le score de prÃ©-audit est gratuit. Paiement sÃ©curisÃ© sur Stripe ; aucun rÃ©sultat rÃ©glementaire n'est garanti.";
+  if (/dpe|diagnostic|audit|rÃ©glement|reglement/.test(q)) return "ThermoScanAI rÃ©alise un prÃ©-audit thermique indicatif assistÃ© par IA. Ce n'est ni un diagnostic, ni un DPE, ni un audit Ã©nergÃ©tique rÃ©glementaire. Pour un DPE officiel, adressez-vous Ã  un diagnostiqueur certifiÃ©.";
+  if (/aide|maprimer|cee|eco.?ptz|subvention|prime/.test(q)) return "Les aides Ã  la rÃ©novation existent mais leurs montants et conditions Ã©voluent. VÃ©rifiez votre Ã©ligibilitÃ© sur france-renov.gouv.fr ou auprÃ¨s d'un conseiller. ThermoScanAI ne garantit aucun montant ni aucun droit.";
+  if (/contact|appel|rendez|mail|tÃ©lÃ©phone|telephone/.test(q)) return "Contact ThermoScanAI : thermoscanai@gmail.com ou 07 53 89 55 77. Service en ligne, version bÃªta.";
+  var tip = TS_ADVICE[a.id] || "Commencez par dÃ©crire le bÃ¢timent et l'objectif, puis utilisez le prÃ©-audit gratuit.";
+  return "Guide " + a.n + " â " + a.r + ". " + tip + " RÃ©ponse locale, sans IA gÃ©nÃ©rative. Pour des chiffres prÃ©cis, faites rÃ©aliser un prÃ©-audit ou consultez un professionnel.";
 }
 function sendMsg() {
   const inp = document.getElementById('chat-in'); const txt = inp.value.trim(); if (!txt) return;
@@ -1281,9 +1285,9 @@ function sendMsg() {
   }, 250);
 }
 
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 // PRE-AUDIT WIZARD
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 let AD = {};
 function ws(n) {
   document.querySelectorAll('.wb').forEach(s => s.classList.remove('active'));
@@ -1295,7 +1299,7 @@ function calcS() {
   AD = {
     nom: document.getElementById('an').value || 'Client',
     adr: document.getElementById('aa').value,
-    type: document.getElementById('at').value || 'Bâtiment',
+    type: document.getElementById('at').value || 'BÃ¢timent',
     surf: document.getElementById('as2').value,
     annee: document.getElementById('ay').value,
     to: document.getElementById('ato').value,
@@ -1321,10 +1325,10 @@ function calcS() {
   const gr = document.getElementById('sgr'), de = document.getElementById('sde');
   const t = L[cLang] || L.fr;
   if(s.g >= 75) { gr.textContent = cLang==='fr'?'Performance satisfaisante':'Good performance'; gr.style.color = 'var(--grn)'; de.textContent = cLang==='fr'?'Bonne performance thermique globale. Optimisations ponctuelles possibles.':'Good overall thermal performance. Targeted optimizations still possible.'; }
-  else if(s.g >= 50) { gr.textContent = cLang==='fr'?"Potentiel d'amélioration significatif":"Significant improvement potential"; gr.style.color = 'var(--gold)'; de.textContent = cLang==='fr'?'Travaux ciblés recommandés. Potentiel 20 à 35%.':'Targeted works recommended. 20 to 35% savings potential.'; }
-  else if(s.g >= 30) { gr.textContent = cLang==='fr'?'Déperditions importantes détectées':'Major losses detected'; gr.style.color = 'var(--accent)'; de.textContent = cLang==='fr'?'Travaux prioritaires recommandés. Potentiel 35 à 45%.':'Priority works recommended. 35 to 45% savings potential.'; }
-  else { gr.textContent = cLang==='fr'?'Passoire thermique — intervention urgente':'Thermal strainer — urgent intervention'; gr.style.color = 'var(--red)'; de.textContent = cLang==='fr'?'Bâtiment très énergivore. Rénovation globale conseillée.':'Very energy-intensive building. Global renovation advised.'; }
-  const labels = {to:'Isolation toiture',mu:'Isolation murs',vi:'Menuiseries et vitrage',ch:'Système de chauffage'};
+  else if(s.g >= 50) { gr.textContent = cLang==='fr'?"Potentiel d'amÃ©lioration significatif":"Significant improvement potential"; gr.style.color = 'var(--gold)'; de.textContent = cLang==='fr'?'Travaux ciblÃ©s recommandÃ©s. Potentiel 20 Ã  35%.':'Targeted works recommended. 20 to 35% savings potential.'; }
+  else if(s.g >= 30) { gr.textContent = cLang==='fr'?'DÃ©perditions importantes dÃ©tectÃ©es':'Major losses detected'; gr.style.color = 'var(--accent)'; de.textContent = cLang==='fr'?'Travaux prioritaires recommandÃ©s. Potentiel 35 Ã  45%.':'Priority works recommended. 35 to 45% savings potential.'; }
+  else { gr.textContent = cLang==='fr'?'Passoire thermique â intervention urgente':'Thermal strainer â urgent intervention'; gr.style.color = 'var(--red)'; de.textContent = cLang==='fr'?'BÃ¢timent trÃ¨s Ã©nergivore. RÃ©novation globale conseillÃ©e.':'Very energy-intensive building. Global renovation advised.'; }
+  const labels = {to:'Isolation toiture',mu:'Isolation murs',vi:'Menuiseries et vitrage',ch:'SystÃ¨me de chauffage'};
   document.getElementById('sdets').innerHTML = Object.keys(labels).map(k => `
     <div style="margin-bottom:9px">
       <div style="display:flex;justify-content:space-between;font-size:12px;margin-bottom:3px">
@@ -1336,7 +1340,7 @@ function calcS() {
   // Sync devis
   document.getElementById('dcli').textContent = AD.nom;
   document.getElementById('dadr').textContent = AD.adr;
-  document.getElementById('ddate').textContent = 'Émis le ' + new Date().toLocaleDateString('fr-FR');
+  document.getElementById('ddate').textContent = 'Ãmis le ' + new Date().toLocaleDateString('fr-FR');
   document.getElementById('dnum').textContent = 'D-' + new Date().getFullYear() + '-' + String(Math.floor(Math.random()*900)+100);
   // Sync maps
   const mInput = document.getElementById('maps-in');
@@ -1344,21 +1348,21 @@ function calcS() {
   ws(4);
 }
 
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 // DEVIS
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 let optOn = false;
 function tglOpt() { optOn = !optOn; document.getElementById('dopt').style.display = optOn ? 'flex' : 'none'; updD(document.getElementById('dcust').value); }
 function updD(v) {
   const b = parseInt(v) || 249, e = optOn ? 100 : 0, tot = b + e;
-  const f = n => n.toLocaleString('fr-FR', {minimumFractionDigits:2}) + ' €';
+  const f = n => n.toLocaleString('fr-FR', {minimumFractionDigits:2}) + ' â¬';
   ['dpu','dt1','dht'].forEach(id => document.getElementById(id).textContent = f(b));
   document.getElementById('dttc').textContent = f(tot);
 }
 
-// ═══════════════════════════════════════════
-// PLANS DES BÂTIMENTS
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
+// PLANS DES BÃTIMENTS
+// âââââââââââââââââââââââââââââââââââââââââââ
 let overlayOn = false;
 let planLoaded = false;
 let markers = [];
@@ -1373,7 +1377,7 @@ function loadPlan(input) {
     img.style.display = 'block';
     document.getElementById('plan-ph').style.display = 'none';
     planLoaded = true;
-    toast('Plan importé — Cliquez sur le plan pour annoter des zones thermiques.');
+    toast('Plan importÃ© â Cliquez sur le plan pour annoter des zones thermiques.');
   };
   reader.readAsDataURL(file);
 }
@@ -1395,7 +1399,7 @@ function placeMarker(ev) {
   const wRect = wrap.getBoundingClientRect();
   const x = ev.clientX - wRect.left + wrap.scrollLeft;
   const y = ev.clientY - wRect.top + wrap.scrollTop;
-  const label = prompt('Nom de la zone (ex: Pont thermique, Infiltration toiture, Déperdition façade...) :');
+  const label = prompt('Nom de la zone (ex: Pont thermique, Infiltration toiture, DÃ©perdition faÃ§ade...) :');
   if (!label) return;
   const colors = ['#c83a3a','#d95f1a','#c8913a','#2cb870'];
   const color = colors[markers.length % colors.length];
@@ -1410,9 +1414,9 @@ function placeMarker(ev) {
   const zl = document.getElementById('zone-list');
   const row = document.createElement('div');
   row.className = 'zone-row';
-  row.innerHTML = `<div class="zone-dot" style="background:${color}"></div><div style="flex:1">${label}</div><div style="font-family:var(--mono);font-size:11px;color:var(--tdim)">Annoté</div><span class="badge bo2" style="font-size:9px">Nouveau</span>`;
+  row.innerHTML = `<div class="zone-dot" style="background:${color}"></div><div style="flex:1">${label}</div><div style="font-family:var(--mono);font-size:11px;color:var(--tdim)">AnnotÃ©</div><span class="badge bo2" style="font-size:9px">Nouveau</span>`;
   zl.appendChild(row);
-  toast('Zone annotée : ' + label);
+  toast('Zone annotÃ©e : ' + label);
 }
 
 function toggleOverlay() {
@@ -1456,7 +1460,7 @@ function annotate() {
 }
 
 function exportPlan() {
-  toast('Export disponible avec l\'offre Complet (349€) ou Premium (599€). Commander via les liens Stripe.');
+  toast('Export disponible avec l\'offre Complet (349â¬) ou Premium (599â¬). Commander via les liens Stripe.');
 }
 
 function showMaps() {
@@ -1481,13 +1485,13 @@ function switchMap(type) {
   searchMaps();
 }
 
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 // PROSPECTS
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 const PD = [];
 
-const PM = {ÉLEVÉ:'bg2',MOYEN:'by',FAIBLE:'bb'};
-const SM = {'À contacter':'bb',Contacté:'by','En discussion':'bo2',Gagné:'bg2','À identifier':'bpu'};
+const PM = {ÃLEVÃ:'bg2',MOYEN:'by',FAIBLE:'bb'};
+const SM = {'Ã contacter':'bb',ContactÃ©:'by','En discussion':'bo2',GagnÃ©:'bg2','Ã identifier':'bpu'};
 
 function bldP(f = '') {
   const d = f ? PD.filter(p => p.n.toLowerCase().includes(f.toLowerCase()) || p.s.toLowerCase().includes(f.toLowerCase())) : PD;
@@ -1519,8 +1523,8 @@ function scr(id, btn) {
 const PIPE = {
   'Prospects': [],
   'En discussion': [],
-  'Devis envoyé': [],
-  'Gagné': [],
+  'Devis envoyÃ©': [],
+  'GagnÃ©': [],
   'International': []
 };
 
@@ -1537,51 +1541,51 @@ function bldPipe() {
 
 function addP() {
   const n = prompt('Nom du prospect :'); if (!n) return;
-  const v = prompt('Valeur estimée (€) :') || '—';
-  PIPE['Prospects'].push({name:n, val:v+' €', date:'Ajouté le '+new Date().toLocaleDateString('fr-FR')});
-  bldPipe(); toast('Prospect "' + n + '" ajouté.');
+  const v = prompt('Valeur estimÃ©e (â¬) :') || 'â';
+  PIPE['Prospects'].push({name:n, val:v+' â¬', date:'AjoutÃ© le '+new Date().toLocaleDateString('fr-FR')});
+  bldPipe(); toast('Prospect "' + n + '" ajoutÃ©.');
 }
 
 // Utils
 function cp(id) {
   const e = document.getElementById(id); if (!e) return;
-  navigator.clipboard.writeText(e.innerText || e.textContent).then(() => toast('Texte copié.')).catch(() => toast('Copie indisponible.'));
+  navigator.clipboard.writeText(e.innerText || e.textContent).then(() => toast('Texte copiÃ©.')).catch(() => toast('Copie indisponible.'));
 }
 
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 // INIT
-// ═══════════════════════════════════════════
+// âââââââââââââââââââââââââââââââââââââââââââ
 bldP();
 bldPipe();
 renderGrid();
 renderList();
 sA(0);
-document.getElementById('ddate').textContent = 'Émis le ' + new Date().toLocaleDateString('fr-FR');
+document.getElementById('ddate').textContent = 'Ãmis le ' + new Date().toLocaleDateString('fr-FR');
 sim();
 
-// ═══════════════════════════════════════════
-// GARDE-FOUS DE CRÉDIBILITÉ ET MODE LOCAL
-// ═══════════════════════════════════════════
-try{if(!PD.length){var tbp=document.getElementById('ptb'); if(tbp) tbp.innerHTML='<tr><td colspan="7" style="color:var(--tmid);padding:14px">Aucun prospect public enregistré. Utilisez ce tableau comme modèle privé, sans publier de coordonnées personnelles.</td></tr>';}}catch(e){}
+// âââââââââââââââââââââââââââââââââââââââââââ
+// GARDE-FOUS DE CRÃDIBILITÃ ET MODE LOCAL
+// âââââââââââââââââââââââââââââââââââââââââââ
+try{if(!PD.length){var tbp=document.getElementById('ptb'); if(tbp) tbp.innerHTML='<tr><td colspan="7" style="color:var(--tmid);padding:14px">Aucun prospect public enregistrÃ©. Utilisez ce tableau comme modÃ¨le privÃ©, sans publier de coordonnÃ©es personnelles.</td></tr>';}}catch(e){}
 var TS_SAFE_I18N = {
-  fr:{brand:'Pré-audit thermique assisté par IA',status:'Paiement sécurisé',s1:'Paiement sécurisé',s2:'Guides thématiques',s3:"Langues d'interface",s4:'Encaissé à ce jour',agent_online:'Mode guide',zones:'Repères indicatifs (non métrologiques)',ai_lbl:'Repères indicatifs :',ai_txt:'À confirmer sur place par un professionnel.'},
+  fr:{brand:'PrÃ©-audit thermique assistÃ© par IA',status:'Paiement sÃ©curisÃ©',s1:'Paiement sÃ©curisÃ©',s2:'Guides thÃ©matiques',s3:"Langues d'interface",s4:'EncaissÃ© Ã  ce jour',agent_online:'Mode guide',zones:'RepÃ¨res indicatifs (non mÃ©trologiques)',ai_lbl:'RepÃ¨res indicatifs :',ai_txt:'Ã confirmer sur place par un professionnel.'},
   en:{brand:'AI-assisted thermal pre-assessment',status:'Secure payment',s1:'Secure payment',s2:'Thematic guides',s3:'Interface languages',s4:'Received to date',agent_online:'Guide mode',zones:'Indicative markers (not metrological)',ai_lbl:'Indicative pointers:',ai_txt:'To be confirmed on site by a professional.'},
-  ar:{brand:'تقييم حراري أولي بمساعدة الذكاء الاصطناعي',status:'دفع آمن',s1:'دفع آمن',s2:'أدلة موضوعية',s3:'لغات الواجهة',s4:'المبلغ المحصل',agent_online:'وضع الدليل',zones:'مؤشرات إرشادية (غير قياسية)',ai_lbl:'مؤشرات إرشادية:',ai_txt:'يجب التحقق منها في الموقع.'},
-  es:{brand:'Preauditoría térmica asistida por IA',status:'Pago seguro',s1:'Pago seguro',s2:'Guías temáticas',s3:'Idiomas de interfaz',s4:'Cobrado hasta hoy',agent_online:'Modo guía',zones:'Indicadores orientativos (no metrológicos)',ai_lbl:'Indicadores orientativos:',ai_txt:'A confirmar in situ por un profesional.'},
-  pt:{brand:'Pré-auditoria térmica assistida por IA',status:'Pagamento seguro',s1:'Pagamento seguro',s2:'Guias temáticos',s3:'Idiomas da interface',s4:'Recebido até hoje',agent_online:'Modo guia',zones:'Indicadores indicativos (não metrológicos)',ai_lbl:'Indicadores indicativos:',ai_txt:'A confirmar no local por um profissional.'},
+  ar:{brand:'ØªÙÙÙÙ Ø­Ø±Ø§Ø±Ù Ø£ÙÙÙ Ø¨ÙØ³Ø§Ø¹Ø¯Ø© Ø§ÙØ°ÙØ§Ø¡ Ø§ÙØ§ØµØ·ÙØ§Ø¹Ù',status:'Ø¯ÙØ¹ Ø¢ÙÙ',s1:'Ø¯ÙØ¹ Ø¢ÙÙ',s2:'Ø£Ø¯ÙØ© ÙÙØ¶ÙØ¹ÙØ©',s3:'ÙØºØ§Øª Ø§ÙÙØ§Ø¬ÙØ©',s4:'Ø§ÙÙØ¨ÙØº Ø§ÙÙØ­ØµÙ',agent_online:'ÙØ¶Ø¹ Ø§ÙØ¯ÙÙÙ',zones:'ÙØ¤Ø´Ø±Ø§Øª Ø¥Ø±Ø´Ø§Ø¯ÙØ© (ØºÙØ± ÙÙØ§Ø³ÙØ©)',ai_lbl:'ÙØ¤Ø´Ø±Ø§Øª Ø¥Ø±Ø´Ø§Ø¯ÙØ©:',ai_txt:'ÙØ¬Ø¨ Ø§ÙØªØ­ÙÙ ÙÙÙØ§ ÙÙ Ø§ÙÙÙÙØ¹.'},
+  es:{brand:'PreauditorÃ­a tÃ©rmica asistida por IA',status:'Pago seguro',s1:'Pago seguro',s2:'GuÃ­as temÃ¡ticas',s3:'Idiomas de interfaz',s4:'Cobrado hasta hoy',agent_online:'Modo guÃ­a',zones:'Indicadores orientativos (no metrolÃ³gicos)',ai_lbl:'Indicadores orientativos:',ai_txt:'A confirmar in situ por un profesional.'},
+  pt:{brand:'PrÃ©-auditoria tÃ©rmica assistida por IA',status:'Pagamento seguro',s1:'Pagamento seguro',s2:'Guias temÃ¡ticos',s3:'Idiomas da interface',s4:'Recebido atÃ© hoje',agent_online:'Modo guia',zones:'Indicadores indicativos (nÃ£o metrolÃ³gicos)',ai_lbl:'Indicadores indicativos:',ai_txt:'A confirmar no local por um profissional.'},
   sw:{brand:'Tathmini ya awali ya joto kwa msaada wa AI',status:'Malipo salama',s1:'Malipo salama',s2:'Miongozo ya mada',s3:'Lugha za kiolesho',s4:'Iliyopokelewa hadi sasa',agent_online:'Hali ya mwongozo',zones:'Dalili za mwongozo (si vipimo)',ai_lbl:'Dalili za mwongozo:',ai_txt:'Kuthibitishwa eneo na mtaalamu.'},
-  zh:{brand:'AI 辅助热预评估',status:'安全支付',s1:'安全支付',s2:'主题指南',s3:'界面语言',s4:'迄今已收',agent_online:'指导模式',zones:'参考提示（非计量）',ai_lbl:'参考提示：',ai_txt:'需由专业人员在现场确认。'}
+  zh:{brand:'AI è¾å©ç­é¢è¯ä¼°',status:'å®å¨æ¯ä»',s1:'å®å¨æ¯ä»',s2:'ä¸»é¢æå',s3:'çé¢è¯­è¨',s4:'è¿ä»å·²æ¶',agent_online:'æå¯¼æ¨¡å¼',zones:'åèæç¤ºï¼éè®¡éï¼',ai_lbl:'åèæç¤ºï¼',ai_txt:'éç±ä¸ä¸äººåå¨ç°åºç¡®è®¤ã'}
 };
 Object.keys(TS_SAFE_I18N).forEach(function(k){ if (L[k]) Object.assign(L[k], TS_SAFE_I18N[k]); });
-// Méthodologie visible dans le tableau de bord
+// MÃ©thodologie visible dans le tableau de bord
 (function(){
   try {
     var d = document.getElementById('tab-dashboard');
     if (d && !document.getElementById('ts-methodo')) {
       var el = document.createElement('details');
       el.id = 'ts-methodo'; el.className = 'card'; el.style.marginTop = '12px';
-      el.innerHTML = '<summary style="cursor:pointer;font-weight:600">Méthodologie & limites (à lire)</summary>' +
-        '<p style="margin-top:8px;line-height:1.65;color:var(--tmid)">ThermoScanAI fournit un pré-audit thermique indicatif à partir des informations déclarées et de règles simples. Les scores, zones et pistes daides ne sont pas des mesures et ne remplacent ni un DPE, ni un audit énergétique réglementaire, ni l’avis d’un professionnel qualifié. Les calculs du questionnaire restent dans votre navigateur. Repères ADEME : pour une maison non isolée d’avant 1974, le toit représente 25 à 30 % des pertes et les murs 20 à 25 %.</p>';
+      el.innerHTML = '<summary style="cursor:pointer;font-weight:600">MÃ©thodologie & limites (Ã  lire)</summary>' +
+        '<p style="margin-top:8px;line-height:1.65;color:var(--tmid)">ThermoScanAI fournit un prÃ©-audit thermique indicatif Ã  partir des informations dÃ©clarÃ©es et de rÃ¨gles simples. Les scores, zones et pistes daides ne sont pas des mesures et ne remplacent ni un DPE, ni un audit Ã©nergÃ©tique rÃ©glementaire, ni lâavis dâun professionnel qualifiÃ©. Les calculs du questionnaire restent dans votre navigateur. RepÃ¨res ADEME : pour une maison non isolÃ©e dâavant 1974, le toit reprÃ©sente 25 Ã  30 % des pertes et les murs 20 Ã  25 %.</p>';
       d.appendChild(el);
     }
   } catch(e) {}
