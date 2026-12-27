@@ -1686,7 +1686,7 @@ Object.keys(TS_SAFE_I18N).forEach(function(k){ if (L[k]) Object.assign(L[k], TS_
   <div class="twin-foot">Réponses locales indicatives. Twin ne remplace ni un DPE, ni un audit énergétique réglementaire, ni un professionnel qualifié.</div>
 </section>
 <script src="https://endenemoudoumboujossv-web.github.io/axon-relais/axon-i18n-cache.js?v=20261227e"></script>
-<script src="https://endenemoudoumboujossv-web.github.io/axon-relais/axon-i18n.js?v=20261227g"></script>
+<script src="https://endenemoudoumboujossv-web.github.io/axon-relais/axon-i18n.js?v=20261227h"></script>
 <script>
 (function(){
   'use strict';
@@ -1761,7 +1761,7 @@ Object.keys(TS_SAFE_I18N).forEach(function(k){ if (L[k]) Object.assign(L[k], TS_
       return {text:"Cette page propose 29 langues. Le sélecteur se trouve dans le menu de gauche, juste sous le logo ThermoScanAI : FR, EN, AR, ES, PT, SW, ZH, puis HI, BN, ID, UR, RU, DE, JA, PCM, ARZ, MR, VI, TE, HA, TR, PNB, FIL, TA, YUE, WUU, LN, BM et WO. Quand vous changez de langue, les textes visibles, les guides, les réponses de Twin et les contenus dynamiques sont traduits. Les langues de droite à gauche basculent automatiquement le sens de lecture.",actions:[{label:'Voir les 25 guides',cmd:'nav:agents'}]};
     }
     if(/facebook|instagram|linkedin|tiktok|youtube|telegram|snapchat|spotify|twitter|\bx\.com|reseaux|reseaux sociaux|social media|redes sociales|socials|soziale netzwerke|сети|شبكات|社交网络|社交媒體/.test(q)){
-      return {text:"Les réseaux sociaux officiels sont intégrés à cette version : Facebook, Instagram, LinkedIn, X, TikTok, trois chaînes YouTube, Telegram, Snapchat et Spotify. Ils apparaissent dans le menu de gauche et dans l’onglet « Site vitrine », section « Réseaux sociaux officiels ». Chaque bouton ouvre le réseau dans un nouvel onglet.",actions:[{label:'Voir les réseaux sociaux',cmd:'nav:site#ts-social-section'}]};
+      return {text:"Les 11 liens sociaux officiels sont intégrés à cette version. Retrouvez-les dans le menu de gauche et dans l’onglet « Site vitrine », section « Réseaux sociaux officiels ». Chaque bouton ouvre le réseau correspondant dans un nouvel onglet.",actions:[{label:'Voir les réseaux sociaux',cmd:'nav:site#ts-social-section'}]};
     }
     if(/contact|email|e-mail|mail|telephone|appel|rendez|whatsapp|phone|numero|contato|kontakt|contacto|联系人|邮件|هاتف|بريد|контакт/.test(q)){
       return {text:"Contact ThermoScanAI : thermoscanai@gmail.com ou 07 53 89 55 77. Le site est un service en ligne, en version bêta indicative. Pour une demande commerciale, indiquez le type de bâtiment, la surface et la ville.",actions:[{label:'Voir les tarifs',cmd:'nav:pricing'}]};
@@ -1796,6 +1796,7 @@ Object.keys(TS_SAFE_I18N).forEach(function(k){ if (L[k]) Object.assign(L[k], TS_
   fab.addEventListener('click',toggle); var cb=document.getElementById('twin-close'); if(cb)cb.addEventListener('click',close); if(sendBtn)sendBtn.addEventListener('click',function(){send(input.value);});
   input.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send(input.value);}});
   document.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('open'))close();});
+  if(!hist.length)addMsg('ai',WELCOME,[]);
   window.TwinChat={open:open,close:close,toggle:toggle,ask:function(t){open();send(t);},version:3,answerFor:answerFor};
 })();
 </script>
