@@ -327,6 +327,7 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
     <button class="ni" onclick="nav('institutions')"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span id="n-inst">Institutions &amp; Réglementation</span></button>
     <button class="ni" onclick="nav('site')"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2 12h20M12 3c-2.5 3-4 5.5-4 9s1.5 6 4 9M12 3c2.5 3 4 5.5 4 9s-1.5 6-4 9"/></svg><span id="n-site">Site vitrine</span></button>
     <button class="ni" onclick="TwinChat.open()" title="Assistant Twin local"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Twin — assistant</span></button>
+    <button class="ni" onclick="nav('audit')"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><span id="n-audit">Pré-audit thermique</span></button>
     <div class="ng">25 Guides thématiques</div>
     <button class="ni" onclick="nav('agents')"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg><span id="n-agents">Vue d'ensemble</span></button>
     <button class="ni" onclick="nav('chat');sA(0)"><span class="adot" style="background:#d95f1a"></span>01 — Isolation</button>
@@ -354,13 +355,6 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
     <button class="ni" onclick="nav('chat');sA(22)"><span class="adot" style="background:#3a7bc8"></span>23 — Incendie &amp; Sécurité</button>
     <button class="ni" onclick="nav('chat');sA(23)"><span class="adot" style="background:#2cb870"></span>24 — Jumeaux numériques BIM</button>
     <button class="ni" onclick="nav('chat');sA(24)"><span class="adot" style="background:#7c5cba"></span>25 — IA Prédictive</button>
-    <div class="ng">Opérations</div>
-    <button class="ni" onclick="nav('audit')"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg><span id="n-audit">Pré-audit client</span></button>
-    <button class="ni" onclick="nav('devis')"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg><span id="n-devis">Devis automatique</span></button>
-    <div class="ng">Croissance</div>
-    <button class="ni" onclick="nav('prospects')"><svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/></svg><span id="n-prospects">Prospects B2B</span></button>
-    <button class="ni" onclick="nav('scripts')"><svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.65 3.38 2 2 0 0 1 3.62 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L7.91 9.91a16 16 0 0 0 6.08 6.08l1.06-1.06a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg><span id="n-scripts">Scripts &amp; Emails</span></button>
-    <button class="ni" onclick="nav('pipeline')"><svg viewBox="0 0 24 24"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg><span id="n-pipeline">Pipeline CRM</span></button>
     <div class="ng">Juridique</div>
     <button class="ni" onclick="nav('cgv')"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span id="n-cgv">CGV &amp; Mentions légales</span></button>
   </nav>
@@ -393,55 +387,26 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
 <!-- DASHBOARD -->
 <div id="tab-dashboard" class="sec on">
   <div class="rule"></div>
-  <div class="ph">
-    <div><div class="pt" id="dash-title">Tableau de bord mondial</div><div class="ps">ThermoscanAI — Pré-audit thermique — version bêta</div></div>
+  <div class="ph"><div><div class="pt" id="dash-title">ThermoScanAI — Pré-audit thermique</div><div class="ps">Pré-audit thermique indicatif assisté par IA — version bêta, hors DPE</div></div>
     <div class="clock no-translate" id="clock"></div>
   </div>
-  <div class="g4" style="margin-bottom:12px">
-    <div class="stat" style="border-color:rgba(44,184,112,.3)"><div class="sn" style="color:var(--grn)">STRIPE</div><div class="sl" id="s1">Paiement sécurisé</div></div>
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-bottom:12px">
     <div class="stat"><div class="sn">25</div><div class="sl" id="s2">Guides thématiques</div></div>
     <div class="stat"><div class="sn">29</div><div class="sl" id="s3">Langues d'interface</div></div>
-    <div class="stat"><div class="sn">0 €</div><div class="sl" id="s4">Encaissé à ce jour</div></div>
   </div>
   <div style="background:rgba(44,184,112,.07);border:1px solid rgba(44,184,112,.25);border-radius:3px;padding:12px 16px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:12px">
     <div>
       <div style="font-family:var(--cond);font-size:14px;font-weight:700;text-transform:uppercase;color:var(--grn);margin-bottom:2px" id="stripe-ok">Paiements Stripe sécurisés — offres indicatives</div>
-      <div style="font-size:12px;color:var(--tmid)" id="stripe-desc">Essentiel 199 € · Complet 349 € · Premium 599 € — pré-audit à distance. Paiement Stripe sécurisé.</div>
+      <div style="font-size:11.5px;color:var(--tdim)" id="stripe-desc">Essentiel 199 € · Complet 349 € · Premium 599 € — pré-audit à distance. Paiement unique. Ce n'est pas un DPE.</div>
     </div>
     <button class="btn bgrn bsm" onclick="nav('pricing')" id="stripe-btn">Voir les liens</button>
   </div>
-  <div class="g2">
-    <div class="card">
-      <div class="ch" id="ch-actions">Actions prioritaires</div>
-      <div>
-        <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t1">Envoyer les liens Stripe aux premiers prospects</div></div>
-        <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t2">Identifier un bailleur ou syndic à contacter (accord écrit préalable)</div></div>
-        <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t3">Préparer un message B2B neutre, sans citer de partenaire</div></div>
-        <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t4">Contacter France Rénov' — demande de référencement</div></div>
-        <div class="todo"><div class="tck" onclick="chk(this)"><svg viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg></div><div class="tt2" id="t5">Déployer V5 sur Netlify</div></div>
-      </div>
-    </div>
-    <div class="card">
-      <div class="ch" id="ch-access">Accès rapide</div>
-      <div class="mgrid4">
-        <div class="mc" onclick="nav('pricing')"><div class="mi"><svg viewBox="0 0 24 24"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg></div><div class="ml" id="m1">Stripe</div><div class="md" id="m1d">3 liens live</div></div>
-        <div class="mc" onclick="nav('plans')"><div class="mi"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3z"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg></div><div class="ml" id="m2">Plans</div><div class="md" id="m2d">Bâtiments</div></div>
-        <div class="mc" onclick="nav('audit')"><div class="mi"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg></div><div class="ml" id="m3">Pré-audit</div><div class="md" id="m3d">Questionnaire IA</div></div>
-        <div class="mc" onclick="nav('agents')"><div class="mi"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4"/></svg></div><div class="ml" id="m4">25 Guides</div><div class="md" id="m4d">thématiques</div></div>
-      </div>
-    </div>
-  </div>
   <div class="card">
-    <div class="ch" id="ch-sim">Simulateur de revenus</div>
-    <div class="g2" style="align-items:center;gap:22px">
-      <div>
-        <div class="field"><label id="sim-l1">Audits par mois</label><input type="range" min="1" max="200" value="20" id="sa" oninput="sim()"><div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;color:var(--tdim);margin-top:2px"><span>1</span><span id="sav" style="color:var(--accent)">20</span><span>200</span></div></div>
-        <div class="field"><label id="sim-l2">Tarif moyen (€ HT)</label><input type="range" min="100" max="2000" step="50" value="349" id="sp" oninput="sim()"><div style="display:flex;justify-content:space-between;font-family:var(--mono);font-size:10px;color:var(--tdim);margin-top:2px"><span>100€</span><span id="spv" style="color:var(--accent)">349€</span><span>2000€</span></div></div>
-      </div>
-      <div>
-        <div class="simbox" style="margin-bottom:8px"><div class="siml" id="sim-m-l">Revenu mensuel</div><div class="simamt" id="sm">6 980 €</div></div>
-        <div class="simbox"><div class="siml" id="sim-y-l">Revenu annuel</div><div class="simamt" id="sy" style="font-size:22px;color:var(--gold)">83 760 €</div></div>
-      </div>
+    <div class="ch">Accès rapide</div>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px">
+      <button class="btn bo" onclick="nav('audit')">Tester le score gratuit</button>
+      <button class="btn bo" onclick="nav('pricing')">Voir les tarifs</button>
+      <button class="btn bo" onclick="nav('agents')">Consulter les guides</button>
     </div>
   </div>
 </div>
@@ -451,13 +416,13 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
   <div class="rule"></div>
   <div class="ph"><div><div class="pt" id="pt-pricing">Tarifs &amp; Paiement Stripe</div><div class="ps" id="ps-pricing">Paiement sécurisé Stripe — pré-audit à distance</div></div><span class="badge bg2">3 offres + devis</span></div>
   <div class="fbanner">
-    <div><div class="fb-t" id="free-t">Freemium — Score gratuit mondial</div><div class="fb-s" id="free-s">Score thermique gratuit pour tout bâtiment. Conversion vers les offres payantes intégrée.</div></div>
+    <div><div class="fb-t" id="free-t">Score gratuit — Offre découverte</div><div class="fb-s" id="free-s">Score thermique gratuit pour tout bâtiment. Conversion vers les offres payantes intégrée.</div></div>
     <button class="btn bgrn bsm" onclick="nav('audit')" id="free-btn">Tester</button>
   </div>
   <div class="card">
     <div class="ch" id="ch-stripe">Liens de paiement Stripe — offres publiques</div>
     <div class="pay-card free">
-      <div><div class="pay-name" style="color:var(--grn)" id="pay0n">Freemium</div><div class="pay-desc" id="pay0d">Score thermique /100 — 2 recommandations — sans inscription</div></div>
+      <div><div class="pay-name" style="color:var(--grn)" id="pay0n">Score gratuit</div><div class="pay-desc" id="pay0d">Score thermique /100 — 2 recommandations — sans inscription</div></div>
       <div style="text-align:right"><div class="pay-price" style="color:var(--grn)">0 €</div><div class="pay-period" id="pay0p">toujours gratuit</div><button class="btn bgrn bsm" onclick="nav('audit')" id="pay0btn">Accéder</button></div>
     </div>
     <div class="pay-card">
@@ -739,7 +704,7 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
 <!-- PRÉ-AUDIT -->
 <div id="tab-audit" class="sec">
   <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="pt-audit">Pré-audit client</div><div class="ps" id="ps-audit">Questionnaire intelligent — Freemium mondial</div></div></div>
+  <div class="ph"><div><div class="pt" id="pt-audit">Pré-audit thermique</div><div class="ps" id="ps-audit">Questionnaire intelligent — Score gratuit</div></div></div>
   <div class="fbanner">
     <div><div class="fb-t" id="aud-free-t">Score thermique gratuit</div><div class="fb-s" id="aud-free-s">Résultat immédiat. Rapport PDF complet à partir de 199 € via Stripe.</div></div>
     <a href="https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05" target="_blank" class="btn bp bsm" id="aud-free-btn">Commander 199 €</a>
@@ -787,7 +752,7 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
       </div>
       <div class="card" style="margin:0 0 11px"><div class="ch" id="ch-postes">Analyse par poste</div><div id="sdets"></div></div>
       <div style="background:var(--adim);border:1px solid var(--abdr);border-radius:3px;padding:11px 14px;margin-bottom:11px;font-size:12.5px;line-height:1.6">
-        <strong style="color:var(--accent)" id="free-lbl">Freemium :</strong> <span id="free-txt">Score et 2 recommandations visibles. Rapport PDF complet avec plan d'action chiffré :</span>
+        <strong style="color:var(--accent)" id="free-lbl">Score gratuit :</strong> <span id="free-txt">Score et 2 recommandations visibles. Rapport PDF complet avec plan d'action chiffré :</span>
         <div style="display:flex;gap:6px;margin-top:8px;flex-wrap:wrap">
           <a href="https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05" target="_blank" class="btn bp bxs" id="aud-p1">Essentiel — 199 €</a>
           <a href="https://buy.stripe.com/6oUcN4etC0LY6Id74QeUU04" target="_blank" class="btn bp bxs" id="aud-p2">Complet — 349 €</a>
@@ -803,172 +768,42 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
   </div>
 </div>
 
-<!-- DEVIS -->
-<div id="tab-devis" class="sec">
-  <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="pt-devis">Devis automatique</div><div class="ps" id="ps-devis">Document commercial — personnalisable</div></div><button class="btn bp bsm" onclick="window.print()" id="print-btn">Imprimer / PDF</button></div>
-  <div class="card">
-    <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px">
-      <div>
-        <div class="dbrand">Thermoscan<b>AI</b></div>
-        <div style="font-family:var(--mono);font-size:10px;color:var(--tdim);letter-spacing:2px;margin-top:2px" id="d-sub">Pré-audit énergétique intelligent — Mondial</div>
-        <div style="font-size:12px;color:var(--tdim);margin-top:6px;line-height:1.65">thermoscanai@gmail.com &nbsp;|&nbsp; 07 53 89 55 77<br>Les Mureaux, 78130 — France</div>
-      </div>
-      <div style="text-align:right">
-        <div style="font-family:var(--mono);font-size:11px;color:var(--tdim)" id="d-num-l">Devis n° <span id="dnum" style="color:var(--accent)">D-2024-001</span></div>
-        <div style="font-family:var(--mono);font-size:11px;color:var(--tdim);margin-top:3px" id="ddate"></div>
-        <div style="margin-top:7px"><span class="badge by" id="d-status">En attente</span></div>
-      </div>
-    </div>
-    <div class="iblk" style="margin-bottom:14px"><div class="lbl" id="d-cli-l">Client</div><div style="font-size:13px;font-weight:500" id="dcli">— Compléter depuis Pré-Audit —</div><div style="font-size:12px;color:var(--tdim);margin-top:2px" id="dadr"></div></div>
-    <div>
-      <div style="display:flex;gap:8px;padding:6px 0;border-bottom:1px solid var(--bdr2);font-family:var(--mono);font-size:9px;letter-spacing:1.5px;color:var(--tdim);text-transform:uppercase"><span style="flex:4" id="d-h1">Désignation</span><span style="flex:1;text-align:right" id="d-h2">Qté</span><span style="flex:1.5;text-align:right" id="d-h3">P.U. HT</span><span style="flex:1.5;text-align:right" id="d-h4">Total HT</span></div>
-      <div class="li"><span style="flex:4" id="d-l1">Pré-audit énergétique thermique intelligent</span><span style="flex:1;text-align:right;color:var(--tdim)">1</span><span style="flex:1.5;text-align:right;font-family:var(--mono)" id="dpu">249,00 €</span><span style="flex:1.5;text-align:right;font-family:var(--mono)" id="dt1">249,00 €</span></div>
-      <div class="li"><span style="flex:4" id="d-l2">Rapport PDF + cartographie thermique IA</span><span style="flex:1;text-align:right;color:var(--tdim)">1</span><span style="flex:1.5;text-align:right;color:var(--tdim)" id="d-inc">inclus</span><span style="flex:1.5;text-align:right;color:var(--tdim)">—</span></div>
-      <div class="li" id="dopt" style="display:none"><span style="flex:4" id="d-l3">Appel conseil 30 min</span><span style="flex:1;text-align:right;color:var(--tdim)">1</span><span style="flex:1.5;text-align:right;font-family:var(--mono)">100,00 €</span><span style="flex:1.5;text-align:right;font-family:var(--mono)">100,00 €</span></div>
-    </div>
-    <div style="max-width:280px;margin:0 0 0 auto">
-      <div style="display:flex;justify-content:space-between;padding:6px 0;font-size:12px;color:var(--tdim)"><span id="d-ht-l">Sous-total HT</span><span id="dht" style="font-family:var(--mono)">249,00 €</span></div>
-      <div style="display:flex;justify-content:space-between;padding:6px 0;font-size:12px;color:var(--tdim)"><span id="d-tva-l">TVA (non applicable — art. 293B CGI)</span><span style="font-family:var(--mono)">0,00 €</span></div>
-      <div class="ltot"><span id="d-tot-l">Total TTC</span><span id="dttc" style="font-family:var(--mono)">249,00 €</span></div>
-    </div>
-    <div style="margin-top:12px;padding:9px 12px;background:rgba(58,123,200,.06);border:1px solid rgba(58,123,200,.14);border-radius:3px;font-size:12px;color:var(--tdim);line-height:1.65" id="d-cond">
-      <strong style="color:var(--tmid)">Conditions :</strong> Paiement via Stripe (lien sécurisé). Rapport 48h. TVA non applicable.
-    </div>
-    <div style="display:flex;gap:7px;margin-top:11px;flex-wrap:wrap;align-items:flex-end">
-      <div class="field" style="flex:1;min-width:145px;margin:0"><label id="d-custom-l">Tarif (€ HT)</label><input type="number" id="dcust" placeholder="249" oninput="updD(this.value)"></div>
-      <button class="btn bo bsm" onclick="tglOpt()" id="d-opt-btn">+ Option appel conseil</button>
-      <button class="btn bp bsm" onclick="toast('Envoyez ce devis avec le lien Stripe.')" id="d-send-btn">Envoyer au client</button>
-    </div>
-  </div>
-</div>
-
-<!-- PROSPECTS -->
-<div id="tab-prospects" class="sec">
-  <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="pt-prospects">Prospects B2B</div><div class="ps">France &amp; International — 15 cibles qualifiées</div></div><input type="text" placeholder="Filtrer..." oninput="flP(this.value)" style="background:var(--bg2);border:1px solid var(--bdr2);border-radius:3px;padding:6px 11px;color:var(--txt);font-size:12px;outline:none;width:170px"></div>
-  <div class="card" style="padding:0;overflow:hidden">
-    <table class="tbl"><thead><tr><th id="th1">Entreprise</th><th id="th2">Secteur</th><th id="th3">Zone</th><th id="th4">Interlocuteur</th><th id="th5">Potentiel</th><th id="th6">Statut</th><th id="th7">Actions</th></tr></thead><tbody id="ptb"></tbody></table>
-  </div>
-</div>
-
-<!-- SCRIPTS -->
-<div id="tab-scripts" class="sec">
-  <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="pt-scripts">Scripts &amp; Emails</div><div class="ps">Kit de prospection complet</div></div></div>
-  <div class="ttabs">
-    <button class="tt on" onclick="scr('phone',this)" id="tab-phone">Script téléphonique</button>
-    <button class="tt" onclick="scr('b2c',this)" id="tab-b2c">Email B2C</button>
-    <button class="tt" onclick="scr('b2b',this)" id="tab-b2b">Email B2B</button>
-    <button class="tt" onclick="scr('li',this)" id="tab-li">LinkedIn</button>
-    <button class="tt" onclick="scr('intl',this)" id="tab-intl">International EN</button>
-    <button class="tt" onclick="scr('rel',this)" id="tab-rel">Relance</button>
-  </div>
-  <div id="sc-phone">
-    <div class="card">
-      <div class="ch" id="ch-script">Script d'appel — Prospection B2B</div>
-      <div class="sbk ag"><div class="slbl" id="sc-ag1">Agent — Prise de contact</div>"Bonjour, je souhaite parler au responsable technique ou au directeur de patrimoine, s'il vous plaît."</div>
-      <div class="sbk ag"><div class="slbl" id="sc-ag2">Agent — Accroche (15 secondes)</div>"Bonjour [Prénom], je suis [Nom] de ThermoscanAI à Les Mureaux. Nous aidons les gestionnaires de patrimoine à détecter les déperditions thermiques de leurs bâtiments en 48 heures — à partir de 199 €. Gain indicatif à confirmer sur site ; aucun résultat n’est garanti. Vous avez deux minutes ?"</div>
-      <div class="sbk cl"><div class="slbl" id="sc-cl1">Client — "Nous avons déjà un DPE."</div>"C'est complémentaire. Le DPE donne la note — nous identifions précisément où et quoi rénover pour le meilleur ROI. On couvre aussi Décret Tertiaire et BACS."</div>
-      <div class="sbk cl"><div class="slbl" id="sc-cl2">Client — "Pas de budget."</div>"Notre pré-audit identifie les travaux qui s'autofinancent et constitue votre dossier MaPrimeRénov'. Un bâtiment pilote d'abord ?"</div>
-      <div class="sbk ag"><div class="slbl" id="sc-ag3">Agent — Closing</div>"Je vous envoie un exemple de rapport et le lien de paiement par email. Disponible 20 minutes cette semaine ?"</div>
-    </div>
-  </div>
-  <div id="sc-b2c" style="display:none">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><div style="font-family:var(--mono);font-size:10px;color:var(--tdim);letter-spacing:1.5px;text-transform:uppercase" id="sc-b2c-l">Email B2C</div><button class="cpb" onclick="cp('eb2c')">Copier</button></div>
-    <div class="eb"><div class="eh"><strong>Objet :</strong> Votre logement perd peut-être de la chaleur — score indicatif gratuit en 5 min</div>
-    <div class="ebody" id="eb2c">Bonjour [Prénom],
-
-Vos factures d'énergie restent élevées ? ThermoscanAI réalise votre pré-audit énergétique en 48 heures — score gratuit immédiat.
-
-Rapport PDF complet dès 199 € — lien de paiement sécurisé :
-https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05
-
-thermoscanai@gmail.com — 07 53 89 55 77</div></div>
-  </div>
-  <div id="sc-b2b" style="display:none">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><div style="font-family:var(--mono);font-size:10px;color:var(--tdim);letter-spacing:1.5px;text-transform:uppercase" id="sc-b2b-l">Email B2B</div><button class="cpb" onclick="cp('eb2b')">Copier</button></div>
-    <div class="eb"><div class="eh"><strong>Objet :</strong> Optimisation énergétique [Entreprise] — pré-audit IA 48h</div>
-    <div class="ebody" id="eb2b">Bonjour [Prénom],
-
-ThermoscanAI réalise un pré-audit thermique indicatif assisté par IA, à distance, livré sous 48 h ouvrées après paiement.
-
-Ce pré-audit n'est ni un diagnostic, ni un DPE, ni un audit énergétique réglementaire ; aucun résultat n'est garanti.
-
-Lien de commande : https://buy.stripe.com/cNi9AS2KU7am3w1gFqeUU06
-
-07 53 89 55 77 — thermoscanai@gmail.com</div></div>
-  </div>
-  <div id="sc-li" style="display:none">
-    <div class="card">
-      <div class="ch" id="ch-linkedin">Messages LinkedIn</div>
-      <div class="eb" style="margin-bottom:9px"><div class="eh" id="li-h1">Message de connexion</div><div class="ebody" id="li-b1">Bonjour [Prénom], je développe ThermoscanAI, un pré-audit thermique assisté par IA, à distance. Votre profil m'a semblé pertinent. Au plaisir d'échanger.</div></div>
-      <div class="eb"><div class="eh" id="li-h2">Suivi J+2</div><div class="ebody" id="li-b2">Merci pour la connexion [Prénom]. ThermoscanAI réalise un pré-audit thermique indicatif assisté par IA, à distance, sous 48 h ouvrées. À partir de 199 €. Sujet d'actualité ?</div></div>
-    </div>
-  </div>
-  <div id="sc-intl" style="display:none">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><div style="font-family:var(--mono);font-size:10px;color:var(--tdim);letter-spacing:1.5px;text-transform:uppercase">Email — English</div><button class="cpb" onclick="cp('eintl')">Copy</button></div>
-    <div class="eb"><div class="eh"><strong>Subject:</strong> AI-powered building energy pre-audit — ThermoscanAI</div>
-    <div class="ebody" id="eintl">Dear [First Name],
-
-ThermoscanAI provides an indicative AI-assisted thermal pre-audit, delivered within 48 business hours after payment; secure online payment.
-
-This is not a regulatory DPE or energy audit; no results are guaranteed.
-
-Direct payment: https://buy.stripe.com/cNi9AS2KU7am3w1gFqeUU06
-
-thermoscanai@gmail.com — +33 7 53 89 55 77</div></div>
-  </div>
-  <div id="sc-rel" style="display:none">
-    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><div style="font-family:var(--mono);font-size:10px;color:var(--tdim);letter-spacing:1.5px;text-transform:uppercase" id="sc-rel-l">Email Relance J+7</div><button class="cpb" onclick="cp('erel')">Copier</button></div>
-    <div class="eb"><div class="eh"><strong>Objet :</strong> Suite — ThermoscanAI</div>
-    <div class="ebody" id="erel">Bonjour [Prénom],
-
-Un pré-audit indicatif permet d’abord de repérer les postes à vérifier ; aucun résultat n’est garanti.
-
-Lien direct : https://buy.stripe.com/6oUcN4etC0LY6Id74QeUU04
-
-Disponible pour 15 minutes ?
-ThermoscanAI — 07 53 89 55 77</div></div>
-  </div>
-</div>
-
-<!-- PIPELINE -->
-<div id="tab-pipeline" class="sec">
-  <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="pt-pipeline">Pipeline CRM</div><div class="ps">France &amp; International</div></div><button class="btn bp bsm" onclick="addP()" id="btn-addp">Ajouter un prospect</button></div>
-  <div class="pboard" id="pboard"></div>
-</div>
+<!-- SECTIONS INTERNES RETIREES -->
+<div id="tab-devis" class="sec"></div>
+<div id="tab-prospects" class="sec"></div>
+<div id="tab-scripts" class="sec"></div>
+<div id="tab-pipeline" class="sec"></div>
 
 <!-- CGV -->
 <div id="tab-cgv" class="sec">
   <div class="rule"></div>
-  <div class="ph"><div><div class="pt" id="pt-cgv">CGV &amp; Mentions légales</div><div class="ps">ThermoscanAI — 2024 — Mondial</div></div><button class="cpb" onclick="cp('cgv')">Copier</button></div>
+  <div class="ph"><div><div class="pt" id="pt-cgv">CGV &amp; Mentions légales</div><div class="ps">ThermoscanAI — 2026</div></div><button class="cpb" onclick="cp('cgv')">Copier</button></div>
   <div class="dv" id="cgv">
 <h2>Conditions générales de vente — ThermoScanAI</h2>
 <h3>Article 1 — Prestataire</h3>
-<p>ThermoScanAI, micro-entreprise. thermoscanai@gmail.com / 07 53 89 55 77 / Les Mureaux 78130. SIRET sur facture. Service en ligne.</p>
+<p>ThermoScanAI, micro-entreprise exploitée par ENDENE MOUDOUNBOU JOSS, Venceslas David Olivier. thermoscanai@gmail.com / 07 53 89 55 77 / Les Mureaux 78130. SIRET communiqué sur facture. Service en ligne.</p>
 <h3>Article 2 — Objet</h3>
 <p>Pré-audit thermique assisté par IA, indicatif et non réglementaire. Ne se substitue pas au DPE, à un audit énergétique réglementaire ni à une étude technique. Service accessible en ligne.</p>
 <h3>Article 3 — Niveaux de service</h3>
-<p><strong>Freemium (0 €) :</strong> score thermique indicatif gratuit, sans inscription.</p>
+<p><strong>Score gratuit (0 €) :</strong> score thermique indicatif gratuit, sans inscription.</p>
 <p><strong>Essentiel (199 € TTC) :</strong> résidentiel jusqu'à 150 m², rapport indicatif sous 48 h ouvrées. Lien : https://buy.stripe.com/dRm00i99icuG8Qlah2eUU05</p>
 <p><strong>Complet (349 € TTC) :</strong> jusqu'à 300 m², tertiaire ou logement social, rapport détaillé et appel conseil de 30 min. Lien : https://buy.stripe.com/6oUcN4etC0LY6Id74QeUU04</p>
 <p><strong>Premium (599 € TTC) :</strong> toutes surfaces, accompagnement renforcé et suivi 3 mois. Lien : https://buy.stripe.com/cNi9AS2KU7am3w1gFqeUU06</p>
 <p><strong>B2B Gestionnaire :</strong> offre sur devis — nous consulter.</p>
 <p><strong>B2B Entreprise et institutions :</strong> sur devis, étude au cas par cas.</p>
 <h3>Article 4 — Paiement</h3>
-<p>Paiement via Stripe. TVA non applicable — art. 293B CGI. Clients internationaux : TVA locale applicable.</p>
+<p>Paiement via Stripe. TVA non applicable — art. 293B CGI. Pour les clients internationaux, la TVA applicable est précisée avant paiement.</p>
 <h3>Article 5 — Délais</h3>
 <p>Rapport indicatif sous 48 h ouvrées après paiement et réception des informations utiles.</p>
 <h3>Article 6 — Responsabilité</h3>
 <p>Prestation limitée au montant payé. Les résultats sont indicatifs et peuvent différer d'une analyse sur site. Travaux significatifs : étude par un professionnel certifié.</p>
+<p><strong>Droit de rétractation :</strong> le consommateur dispose de 14 jours pour se rétracter conformément au Code de la consommation. Pour l'exercer, écrire à thermoscanai@gmail.com avant le début de la prestation. Toute exécution commencée à sa demande expresse reste due au prorata.</p>
 <h3>Article 7 — RGPD</h3>
 <p>Les données du questionnaire restent dans votre navigateur et ne sont pas transmises à nos serveurs. En cas de contact par e-mail, les données servent uniquement à répondre. Droits : thermoscanai@gmail.com. CNIL : www.cnil.fr.</p>
 <h3>Article 8 — Litiges</h3>
-<p>Clients français : tribunaux de Versailles. International : arbitrage CCI. Droit français applicable.</p>
+<p>Pour les consommateurs, les juridictions compétentes sont celles prévues par la loi applicable ; une réclamation amiable peut d'abord être adressée à thermoscanai@gmail.com. Pour les professionnels, la compétence est fixée au contrat. Le droit français s'applique sous réserve des règles impératives applicables.</p>
 <h2>Mentions légales</h2>
-<p>ThermoScanAI (micro-entreprise) — thermoscanai@gmail.com — 07 53 89 55 77 — Les Mureaux 78130 — Code APE : 7120B — Hébergement : Netlify</p>
+<p>ThermoScanAI, micro-entreprise exploitée par ENDENE MOUDOUNBOU JOSS, Venceslas David Olivier — thermoscanai@gmail.com — 07 53 89 55 77 — Les Mureaux 78130 — Code APE : 7120B — Hébergement : GitHub Pages (GitHub, Inc.)</p>
   </div>  </div>
 </div>
 
@@ -993,7 +828,7 @@ const L = {
   fr:{dir:'ltr',brand:'Rénovation énergétique mondiale',status:'Stripe actif — 3 liens live',
     dash:'Tableau de bord mondial',pricing:'Tarifs & Stripe',plans:'Plans des bâtiments',
     inst:'Institutions & Réglementation',site:'Site vitrine',agents:'Vue d\'ensemble',
-    audit:'Pré-audit client',devis:'Devis automatique',prospects:'Prospects B2B',
+    audit:'Pré-audit thermique',devis:'Devis automatique',prospects:'Prospects B2B',
     scripts:'Scripts & Emails',pipeline:'Pipeline CRM',cgv:'CGV & Mentions légales',
     send:'Envoyer',back:'Retour',next:'Continuer',calc:'Calculer le score',
     free_t:'Score thermique gratuit',free_s:'Résultat immédiat. Rapport PDF complet à partir de 199 €.',
@@ -1256,6 +1091,7 @@ function toast(m) {
 
 // Sim
 function sim() {
+  if (!document.getElementById('sa') || !document.getElementById('sp')) return;
   const a = +document.getElementById('sa').value, p = +document.getElementById('sp').value;
   document.getElementById('sav').textContent = a;
   document.getElementById('spv').textContent = p.toLocaleString('fr-FR') + '€';
@@ -1415,11 +1251,12 @@ function calcS() {
       </div>
       <div class="prog"><div class="prf" style="width:${s[k]}%"></div></div>
     </div>`).join('');
-  // Sync devis
-  document.getElementById('dcli').textContent = AD.nom;
-  document.getElementById('dadr').textContent = AD.adr;
-  document.getElementById('ddate').textContent = 'Émis le ' + new Date().toLocaleDateString('fr-FR');
-  document.getElementById('dnum').textContent = 'D-' + new Date().getFullYear() + '-' + String(Math.floor(Math.random()*900)+100);
+  // Sync devis (section retiree)
+  var _dcli=document.getElementById('dcli'), _dadr=document.getElementById('dadr');
+  if (_dcli) _dcli.textContent = AD.nom;
+  if (_dadr) _dadr.textContent = AD.adr;
+  var _ddate=document.getElementById('ddate'); if (_ddate) _ddate.textContent = 'Émis le ' + new Date().toLocaleDateString('fr-FR');
+  var _dnum=document.getElementById('dnum'); if (_dnum) _dnum.textContent = 'D-' + new Date().getFullYear() + '-' + String(Math.floor(Math.random()*900)+100);
   // Sync maps
   const mInput = document.getElementById('maps-in');
   if (mInput && AD.adr) mInput.value = AD.adr;
@@ -1572,6 +1409,7 @@ const PM = {ÉLEVÉ:'bg2',MOYEN:'by',FAIBLE:'bb'};
 const SM = {'À contacter':'bb',Contacté:'by','En discussion':'bo2',Gagné:'bg2','À identifier':'bpu'};
 
 function bldP(f = '') {
+  if (!document.getElementById('ptb')) return;
   const d = f ? PD.filter(p => p.n.toLowerCase().includes(f.toLowerCase()) || p.s.toLowerCase().includes(f.toLowerCase())) : PD;
   document.getElementById('ptb').innerHTML = d.map(p => `
     <tr>
@@ -1607,6 +1445,7 @@ const PIPE = {
 };
 
 function bldPipe() {
+  if (!document.getElementById('pboard')) return;
   document.getElementById('pboard').innerHTML = Object.entries(PIPE).map(([c, cards]) => `
     <div class="pcol">
       <div class="pch"><span>${c}</span><span class="pcnt">${cards.length}</span></div>
@@ -1638,7 +1477,7 @@ bldPipe();
 renderGrid();
 renderList();
 sA(0);
-document.getElementById('ddate').textContent = 'Émis le ' + new Date().toLocaleDateString('fr-FR');
+var _ddate=document.getElementById('ddate'); if (_ddate) _ddate.textContent = 'Émis le ' + new Date().toLocaleDateString('fr-FR');
 sim();
 
 // ═══════════════════════════════════════════
