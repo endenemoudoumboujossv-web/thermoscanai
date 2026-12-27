@@ -1671,7 +1671,7 @@ Object.keys(TS_SAFE_I18N).forEach(function(k){ if (L[k]) Object.assign(L[k], TS_
 
 <!-- TWIN — CHATBOT INTÉGRÉ -->
 <button id="twin-fab" type="button" style="position:fixed!important;right:22px!important;bottom:22px!important;z-index:9001!important" aria-controls="twin-panel" aria-expanded="false" aria-label="Ouvrir l'assistant Twin"><span class="twin-dot"></span><span class="no-translate">Twin</span></button>
-<section id="twin-panel" style="position:fixed!important;right:22px!important;bottom:86px!important;z-index:9002!important" role="dialog" aria-modal="false" aria-labelledby="twin-title">
+<section id="twin-panel" style="position:fixed!important;right:22px!important;bottom:86px!important;z-index:9002!important;display:none!important" role="dialog" aria-modal="false" aria-labelledby="twin-title">
   <div class="twin-head">
     <div class="twin-avatar no-translate">T</div>
     <div><div class="twin-title" id="twin-title"><span class="no-translate">Twin</span> — assistant</div><div class="twin-status">Mode local — réponses instantanées</div></div>
@@ -1686,7 +1686,7 @@ Object.keys(TS_SAFE_I18N).forEach(function(k){ if (L[k]) Object.assign(L[k], TS_
   <div class="twin-foot">Réponses locales indicatives. Twin ne remplace ni un DPE, ni un audit énergétique réglementaire, ni un professionnel qualifié.</div>
 </section>
 <script src="https://endenemoudoumboujossv-web.github.io/axon-relais/axon-i18n-cache.js?v=20261227e"></script>
-<script src="https://endenemoudoumboujossv-web.github.io/axon-relais/axon-i18n.js?v=20261227h"></script>
+<script src="https://endenemoudoumboujossv-web.github.io/axon-relais/axon-i18n.js?v=20261227l"></script>
 <script>
 (function(){
   'use strict';
@@ -1787,10 +1787,10 @@ Object.keys(TS_SAFE_I18N).forEach(function(k){ if (L[k]) Object.assign(L[k], TS_
     var txt=String(text||'').trim(); if(!txt)return; var intent=String(intentText||txt);
     input.value=''; addMsg('user',txt,[]);
     var typ=document.createElement('div'); typ.className='twin-typing no-translate'; typ.textContent='Twin…'; msgsEl.appendChild(typ); msgsEl.scrollTop=msgsEl.scrollHeight;
-    setTimeout(function(){if(typ.parentNode)typ.parentNode.removeChild(typ);var a=answerFor(intent);addMsg('ai',a.text,a.actions);},260);
+    setTimeout(function(){var a=answerFor(intent),lang=(window.AXON_I18N&&AXON_I18N.current)?AXON_I18N.current():'fr',done=false;function showAi(){if(done)return;done=true;if(typ.parentNode)typ.parentNode.removeChild(typ);hist.push({role:'ai',text:a.text,actions:a.actions||[]});paint();}if(lang!=='fr'&&window.AXON_I18N&&AXON_I18N.translateText){var jobs=[AXON_I18N.translateText(a.text,lang)];(a.actions||[]).forEach(function(x){if(x&&x.label)jobs.push(AXON_I18N.translateText(x.label,lang));});Promise.race([Promise.all(jobs),new Promise(function(r){setTimeout(r,1800);})]).then(showAi,showAi);}else showAi();},260);
   }
-  function open(){panel.classList.add('open');fab.setAttribute('aria-expanded','true');if(!hist.length)addMsg('ai',WELCOME,[]);setTimeout(function(){try{input.focus();}catch(e){}},90);if(window.AXON_I18N&&AXON_I18N.refresh)setTimeout(AXON_I18N.refresh,80);}
-  function close(){panel.classList.remove('open');fab.setAttribute('aria-expanded','false');}
+  function open(){panel.style.setProperty('display','flex','important');panel.classList.add('open');fab.setAttribute('aria-expanded','true');if(!hist.length)addMsg('ai',WELCOME,[]);setTimeout(function(){try{input.focus();}catch(e){}},90);if(window.AXON_I18N&&AXON_I18N.refresh)setTimeout(AXON_I18N.refresh,80);}
+  function close(){panel.style.setProperty('display','none','important');panel.classList.remove('open');fab.setAttribute('aria-expanded','false');}
   function toggle(){if(panel.classList.contains('open'))close();else open();}
   if(quickEl){quickEl.innerHTML=quickQuestions.map(function(q,i){return '<button type="button" class="twin-chip no-i18n-source" data-q="'+esc(q)+'">'+esc(q)+'</button>';}).join('');quickEl.querySelectorAll('.twin-chip').forEach(function(b){b.addEventListener('click',function(){send(b.textContent.trim(),b.dataset.q);});});}
   fab.addEventListener('click',toggle); var cb=document.getElementById('twin-close'); if(cb)cb.addEventListener('click',close); if(sendBtn)sendBtn.addEventListener('click',function(){send(input.value);});
