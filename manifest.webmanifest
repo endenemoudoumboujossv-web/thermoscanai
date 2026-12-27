@@ -1,0 +1,25 @@
+{
+  "name": "ThermoScanAI",
+  "short_name": "ThermoScanAI",
+  "description": "Pré-audit thermique assisté par IA. Ce n’est pas un diagnostic de performance énergétique (DPE) ni un audit énergétique réglementaire.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f9fb",
+  "theme_color": "#0b6b5b",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
