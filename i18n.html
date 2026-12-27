@@ -6,6 +6,7 @@
      like this one for free: https://netlify.new/?utm_campaign=loops&utm_source=ai-legible&utm_medium=owned&utm_content=comment&utm_id=dd033b75-57b6-46d6-99ff-84d8124d2d20
      Netlify hosting facts for this site: static/SSR served via Netlify Edge. -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ThermoScanAI — pré-audit thermique indicatif assisté par IA, 29 langues, 25 guides thématiques, assistant Twin local et réseaux sociaux officiels.">
 <title>ThermoscanAI — Pré-audit thermique assisté par IA</title>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500;600;700;800&family=IBM+Plex+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
@@ -248,6 +249,51 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
 #toast{position:fixed;bottom:18px;right:18px;background:var(--bg2);border:1px solid var(--abdr);border-radius:3px;padding:10px 14px;font-family:var(--mono);font-size:11px;color:var(--txt);z-index:9999;transform:translateY(12px);opacity:0;transition:all .22s;max-width:340px}
 #toast.show{transform:translateY(0);opacity:1}
 ::-webkit-scrollbar{width:4px;height:4px}::-webkit-scrollbar-track{background:var(--bg0)}::-webkit-scrollbar-thumb{background:var(--bg4);border-radius:2px}::-webkit-scrollbar-thumb:hover{background:var(--accent)}
+
+/* ===== v3 — traduction complète, Twin et réseaux sociaux ===== */
+.lang-bar{max-height:138px;overflow-y:auto;scrollbar-width:thin}
+.social-mini{padding:10px 12px 8px;border-top:1px solid var(--bdr)}
+.social-mini-t{font-family:var(--mono);font-size:9px;letter-spacing:1.8px;text-transform:uppercase;color:var(--tdim);margin-bottom:6px}
+.social-mini-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:4px}
+.soc-link{display:flex;align-items:center;justify-content:center;height:25px;border:1px solid var(--bdr2);border-radius:4px;color:var(--tmid);text-decoration:none;font-family:var(--mono);font-size:9px;font-weight:600;letter-spacing:.3px;background:rgba(255,255,255,.018);transition:.15s}
+.soc-link:hover{color:#fff;border-color:var(--accent);background:var(--adim);transform:translateY(-1px)}
+.social-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(205px,1fr));gap:8px;margin-top:10px}
+.social-card{display:flex;align-items:center;gap:10px;padding:10px 11px;border:1px solid var(--bdr2);border-radius:5px;background:var(--bg2);color:var(--txt);text-decoration:none;transition:.15s}
+.social-card:hover{border-color:var(--accent);background:var(--adim);transform:translateY(-1px)}
+.social-card .sc-ico{width:31px;height:31px;border-radius:6px;display:flex;align-items:center;justify-content:center;background:var(--bg4);color:#fff;font-family:var(--mono);font-size:10px;font-weight:700;flex-shrink:0}
+.social-card strong{display:block;font-family:var(--cond);font-size:13px;letter-spacing:.4px;text-transform:uppercase}
+.social-card small{display:block;color:var(--tdim);font-size:10px;margin-top:1px;word-break:break-word}
+.twin-fab{position:fixed;right:22px;bottom:22px;z-index:9000;display:flex;align-items:center;gap:7px;padding:10px 15px;border-radius:999px;border:1px solid rgba(255,255,255,.14);background:linear-gradient(135deg,#d95f1a,#a94412);color:#fff;font-family:var(--cond);font-size:15px;font-weight:800;letter-spacing:.7px;text-transform:uppercase;cursor:pointer;box-shadow:0 10px 30px rgba(0,0,0,.45),0 0 0 4px rgba(217,95,26,.12);transition:.18s}
+.twin-fab:hover{transform:translateY(-2px);box-shadow:0 14px 34px rgba(0,0,0,.55),0 0 0 7px rgba(217,95,26,.12)}
+.twin-fab .twin-dot{width:8px;height:8px;border-radius:50%;background:#7dffb2;box-shadow:0 0 10px #2cb870;display:inline-block}
+.twin-panel{position:fixed;right:22px;bottom:86px;z-index:9001;width:376px;max-width:calc(100vw - 24px);height:540px;max-height:calc(100vh - 110px);background:#0c0f16;border:1px solid rgba(255,255,255,.13);border-radius:13px;box-shadow:0 24px 70px rgba(0,0,0,.68);display:none;flex-direction:column;overflow:hidden;color:var(--txt);font-family:var(--sans)}
+.twin-panel.open{display:flex}
+.twin-head{display:flex;align-items:center;gap:10px;padding:12px 13px;background:linear-gradient(120deg,rgba(217,95,26,.16),rgba(58,123,200,.08));border-bottom:1px solid var(--bdr2);flex-shrink:0}
+.twin-avatar{width:36px;height:36px;border-radius:9px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#d95f1a,#c8913a);color:#fff;font-family:var(--cond);font-size:19px;font-weight:800}
+.twin-title{font-family:var(--cond);font-size:17px;font-weight:800;letter-spacing:.8px;text-transform:uppercase}
+.twin-status{font-family:var(--mono);font-size:9px;letter-spacing:.7px;color:#71dca7;margin-top:1px}
+.twin-close{margin-left:auto;width:30px;height:30px;border-radius:6px;border:1px solid var(--bdr2);background:transparent;color:var(--tmid);font-size:19px;line-height:1;cursor:pointer}
+.twin-close:hover{color:#fff;border-color:var(--accent)}
+.twin-quick{display:flex;gap:5px;padding:8px 10px;overflow-x:auto;border-bottom:1px solid var(--bdr);flex-shrink:0;scrollbar-width:none}
+.twin-chip{white-space:nowrap;border:1px solid rgba(217,95,26,.35);background:rgba(217,95,26,.08);color:#ffb38a;border-radius:999px;padding:5px 9px;font-size:10.5px;cursor:pointer}
+.twin-chip:hover{background:rgba(217,95,26,.18);color:#fff}
+.twin-msgs{flex:1;overflow-y:auto;padding:12px;display:flex;flex-direction:column;gap:9px;scroll-behavior:smooth}
+.twin-msg{max-width:88%;padding:9px 11px;border-radius:10px;font-size:12.5px;line-height:1.55;white-space:normal;word-wrap:break-word}
+.twin-msg.ai{align-self:flex-start;background:#171c27;border:1px solid var(--bdr2);border-bottom-left-radius:3px}
+.twin-msg.user{align-self:flex-end;background:#b64c15;color:#fff;border-bottom-right-radius:3px}
+.twin-msg.ai a{color:#7fc0ff}
+.twin-actions{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.twin-action{border:1px solid rgba(58,123,200,.45);background:rgba(58,123,200,.12);color:#9acbff;border-radius:5px;padding:5px 8px;font-size:10.5px;cursor:pointer}
+.twin-action:hover{background:rgba(58,123,200,.23);color:#fff}
+.twin-typing{align-self:flex-start;color:var(--tdim);font-size:11px;padding:4px 8px}
+.twin-input-row{display:flex;gap:6px;padding:9px 10px 6px;border-top:1px solid var(--bdr2);background:#0a0d13;flex-shrink:0}
+.twin-input-row textarea{flex:1;min-height:38px;max-height:88px;resize:none;background:#141923;border:1px solid var(--bdr2);border-radius:8px;padding:9px 10px;color:#fff;font:12.5px/1.4 var(--sans);outline:none}
+.twin-input-row textarea:focus{border-color:var(--accent)}
+.twin-send{border:none;border-radius:8px;background:var(--accent);color:#fff;padding:0 13px;font-family:var(--cond);font-size:13px;font-weight:800;letter-spacing:.5px;text-transform:uppercase;cursor:pointer}
+.twin-send:hover{filter:brightness(1.12)}
+.twin-foot{padding:0 10px 8px;color:var(--tdim);font-size:9px;line-height:1.35;background:#0a0d13;flex-shrink:0}
+@media(max-width:760px){.app{grid-template-columns:168px 1fr}.twin-fab{right:12px;bottom:12px;padding:9px 12px}.twin-panel{right:12px;bottom:70px;height:500px}.main{overflow-x:hidden}.sec{padding-left:16px!important;padding-right:16px!important}}
+
 </style>
 </head>
 <body>
@@ -278,6 +324,7 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
     <button class="ni" onclick="nav('plans')"><svg viewBox="0 0 24 24"><path d="M3 3h18v18H3z"/><path d="M3 9h18M3 15h18M9 3v18M15 3v18"/></svg><span id="n-plans">Plans des bâtiments</span></button>
     <button class="ni" onclick="nav('institutions')"><svg viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg><span id="n-inst">Institutions &amp; Réglementation</span></button>
     <button class="ni" onclick="nav('site')"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M2 12h20M12 3c-2.5 3-4 5.5-4 9s1.5 6 4 9M12 3c2.5 3 4 5.5 4 9s-1.5 6-4 9"/></svg><span id="n-site">Site vitrine</span></button>
+    <button class="ni" onclick="TwinChat.open()" title="Assistant Twin local"><svg viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg><span>Twin — assistant</span></button>
     <div class="ng">25 Guides thématiques</div>
     <button class="ni" onclick="nav('agents')"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/></svg><span id="n-agents">Vue d'ensemble</span></button>
     <button class="ni" onclick="nav('chat');sA(0)"><span class="adot" style="background:#d95f1a"></span>01 — Isolation</button>
@@ -315,6 +362,22 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
     <div class="ng">Juridique</div>
     <button class="ni" onclick="nav('cgv')"><svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span id="n-cgv">CGV &amp; Mentions légales</span></button>
   </nav>
+  <div class="social-mini" aria-label="Réseaux sociaux">
+    <div class="social-mini-t">Réseaux sociaux</div>
+    <div class="social-mini-grid">
+      <a class="soc-link" href="https://www.facebook.com/vances007" target="_blank" rel="noopener" title="Facebook — vances007"><span class="no-translate">f</span></a>
+      <a class="soc-link" href="https://www.instagram.com/venceslasdavidendene" target="_blank" rel="noopener" title="Instagram — venceslasdavidendene"><span class="no-translate">IG</span></a>
+      <a class="soc-link" href="https://www.linkedin.com/in/venceslas-david-endene-joss-1561a7319" target="_blank" rel="noopener" title="LinkedIn — David Endene"><span class="no-translate">in</span></a>
+      <a class="soc-link" href="https://x.com/JossVenceslas" target="_blank" rel="noopener" title="X — @JossVenceslas"><span class="no-translate">X</span></a>
+      <a class="soc-link" href="https://www.tiktok.com/@vances007yahoo.fr" target="_blank" rel="noopener" title="TikTok — @vances007yahoo.fr"><span class="no-translate">TT</span></a>
+      <a class="soc-link" href="https://youtube.com/@SetpromCry6XGRIDSCX" target="_blank" rel="noopener" title="YouTube — @SetpromCry6XGRIDSCX"><span class="no-translate">YT</span></a>
+      <a class="soc-link" href="https://t.me/+33753895577" target="_blank" rel="noopener" title="Telegram — Setprom CR¥6 XGRID"><span class="no-translate">TG</span></a>
+      <a class="soc-link" href="https://www.snapchat.com/add/venceslasjoss" target="_blank" rel="noopener" title="Snapchat — venceslasjoss"><span class="no-translate">SC</span></a>
+      <a class="soc-link" href="https://open.spotify.com/user/317xdvzbnmgx4tm67yvktc3zqfgu" target="_blank" rel="noopener" title="Spotify — Endene Moudoumbou Joss Venceslas David Olivier"><span class="no-translate">SP</span></a>
+      <a class="soc-link" href="https://youtube.com/@agemusicrecord" target="_blank" rel="noopener" title="YouTube — @agemusicrecord"><span class="no-translate">YT2</span></a>
+      <a class="soc-link" href="https://youtube.com/@cozychristmaskidsfr" target="_blank" rel="noopener" title="YouTube — @cozychristmaskidsfr"><span class="no-translate">YT3</span></a>
+    </div>
+  </div>
   <div class="sbfoot">
     <div>thermoscanai@gmail.com</div>
     <div>07 53 89 55 77</div>
@@ -330,12 +393,12 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
   <div class="rule"></div>
   <div class="ph">
     <div><div class="pt" id="dash-title">Tableau de bord mondial</div><div class="ps">ThermoscanAI — Pré-audit thermique — version bêta</div></div>
-    <div class="clock" id="clock"></div>
+    <div class="clock no-translate" id="clock"></div>
   </div>
   <div class="g4" style="margin-bottom:12px">
     <div class="stat" style="border-color:rgba(44,184,112,.3)"><div class="sn" style="color:var(--grn)">STRIPE</div><div class="sl" id="s1">Paiement sécurisé</div></div>
     <div class="stat"><div class="sn">25</div><div class="sl" id="s2">Guides thématiques</div></div>
-    <div class="stat"><div class="sn">7</div><div class="sl" id="s3">Langues d'interface</div></div>
+    <div class="stat"><div class="sn">29</div><div class="sl" id="s3">Langues d'interface</div></div>
     <div class="stat"><div class="sn">0 €</div><div class="sl" id="s4">Encaissé à ce jour</div></div>
   </div>
   <div style="background:rgba(44,184,112,.07);border:1px solid rgba(44,184,112,.25);border-radius:3px;padding:12px 16px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:12px">
@@ -616,9 +679,27 @@ input[type=range]{width:100%;accent-color:var(--accent);cursor:pointer}
     </div>
     <div style="display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--bdr)">
       <div style="padding:16px;border-right:1px solid var(--bdr)"><div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:4px" id="feat1-l">Stripe</div><div style="font-family:var(--cond);font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:2px" id="feat1-t">Paiement sécurisé</div><div style="font-size:11px;color:var(--tdim)" id="feat1-d">199 € / 349 € / 599 € — à distance</div></div>
-      <div style="padding:16px;border-right:1px solid var(--bdr)"><div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:4px" id="feat2-l">Langues</div><div style="font-family:var(--cond);font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:2px" id="feat2-t">7 langues</div><div style="font-size:11px;color:var(--tdim)" id="feat2-d">FR · EN · AR · ES · PT · SW · ZH</div></div>
+      <div style="padding:16px;border-right:1px solid var(--bdr)"><div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:4px" id="feat2-l">Langues</div><div style="font-family:var(--cond);font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:2px" id="feat2-t">29 langues</div><div style="font-size:11px;color:var(--tdim)" id="feat2-d">FR · EN · AR · ES · PT · SW · ZH · HI · BN · ID · UR · RU · DE · JA · PCM · ARZ · MR · VI · TE · HA · TR · PNB · FIL · TA · YUE · WUU · LN · BM · WO</div></div>
       <div style="padding:16px;border-right:1px solid var(--bdr)"><div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:4px" id="feat3-l">Thèmes</div><div style="font-family:var(--cond);font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:2px" id="feat3-t">25 guides</div><div style="font-size:11px;color:var(--tdim)" id="feat3-d">Isolation, chauffage, aides, réglementation, BIM</div></div>
       <div style="padding:16px"><div style="font-family:var(--mono);font-size:9px;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:4px" id="feat4-l">Sources publiques</div><div style="font-family:var(--cond);font-size:13px;font-weight:700;text-transform:uppercase;margin-bottom:2px" id="feat4-t">ADEME · ANAH</div><div style="font-size:11px;color:var(--tdim)" id="feat4-d">ADEME · ANAH · France Rénov' — cités à titre informatif, sans partenariat</div></div>
+    </div>
+  </div>
+
+  <div class="card" id="ts-social-section" style="margin-top:12px">
+    <div class="ch" id="ch-social">Réseaux sociaux officiels</div>
+    <p style="color:var(--tmid);font-size:12px;line-height:1.55;margin-bottom:4px">Comptes officiels de David Endene, SETPROM et ThermoScanAI. Un clic ouvre le réseau dans un nouvel onglet.</p>
+    <div class="social-cards">
+      <a class="social-card" href="https://www.facebook.com/vances007" target="_blank" rel="noopener"><span class="sc-ico" style="color:#7aa7ff">f</span><span><strong>Facebook</strong><small>vances007</small></span></a>
+      <a class="social-card" href="https://www.instagram.com/venceslasdavidendene" target="_blank" rel="noopener"><span class="sc-ico" style="color:#ff86bd">IG</span><span><strong>Instagram</strong><small>@venceslasdavidendene</small></span></a>
+      <a class="social-card" href="https://www.linkedin.com/in/venceslas-david-endene-joss-1561a7319" target="_blank" rel="noopener"><span class="sc-ico" style="color:#75b7ff">in</span><span><strong>LinkedIn</strong><small>Venceslas David Endene Joss</small></span></a>
+      <a class="social-card" href="https://x.com/JossVenceslas" target="_blank" rel="noopener"><span class="sc-ico">X</span><span><strong>X</strong><small>@JossVenceslas</small></span></a>
+      <a class="social-card" href="https://www.tiktok.com/@vances007yahoo.fr" target="_blank" rel="noopener"><span class="sc-ico" style="color:#66f2ef">TT</span><span><strong>TikTok</strong><small>@vances007yahoo.fr</small></span></a>
+      <a class="social-card" href="https://youtube.com/@SetpromCry6XGRIDSCX" target="_blank" rel="noopener"><span class="sc-ico" style="color:#ff6666">▶</span><span><strong>YouTube — SETPROM</strong><small>@SetpromCry6XGRIDSCX</small></span></a>
+      <a class="social-card" href="https://youtube.com/@agemusicrecord" target="_blank" rel="noopener"><span class="sc-ico" style="color:#ff9a66">▶</span><span><strong>YouTube — Âge Music</strong><small>@agemusicrecord</small></span></a>
+      <a class="social-card" href="https://youtube.com/@cozychristmaskidsfr" target="_blank" rel="noopener"><span class="sc-ico" style="color:#ffd166">▶</span><span><strong>YouTube — Cozy Christmas Kids</strong><small>@cozychristmaskidsfr</small></span></a>
+      <a class="social-card" href="https://t.me/+33753895577" target="_blank" rel="noopener"><span class="sc-ico" style="color:#71c7ff">TG</span><span><strong>Telegram</strong><small>Setprom CR¥6 XGRID</small></span></a>
+      <a class="social-card" href="https://www.snapchat.com/add/venceslasjoss" target="_blank" rel="noopener"><span class="sc-ico" style="color:#ffe65c">SC</span><span><strong>Snapchat</strong><small>venceslasjoss</small></span></a>
+      <a class="social-card" href="https://open.spotify.com/user/317xdvzbnmgx4tm67yvktc3zqfgu" target="_blank" rel="noopener"><span class="sc-ico" style="color:#63e38e">♪</span><span><strong>Spotify</strong><small>Endene Moudoumbou Joss V. D. O.</small></span></a>
     </div>
   </div>
 </div>
@@ -1160,10 +1241,9 @@ function nav(id) {
 }
 
 // Clock
-setInterval(() => {
-  const e = document.getElementById('clock');
-  if (e) { const d = new Date(); e.innerHTML = d.toLocaleDateString('fr-FR', {weekday:'long',day:'2-digit',month:'long'}) + '<br>' + d.toLocaleTimeString('fr-FR'); }
-}, 1000);
+const TS_LOCALES={fr:'fr-FR',en:'en-GB',ar:'ar-EG',es:'es-ES',pt:'pt-PT',sw:'sw-KE',zh:'zh-CN',hi:'hi-IN',bn:'bn-BD',id:'id-ID',ur:'ur-PK',ru:'ru-RU',de:'de-DE',ja:'ja-JP',pcm:'en-NG',arz:'ar-EG',mr:'mr-IN',vi:'vi-VN',te:'te-IN',ha:'ha-NG',tr:'tr-TR',pnb:'ur-PK',fil:'fil-PH',ta:'ta-IN',yue:'zh-HK',wuu:'zh-CN',ln:'fr-CD',bm:'bm-ML',wo:'wo-SN'};
+function tsClock(){const e=document.getElementById('clock');if(!e)return;const d=new Date();const lang=(window.AXON_I18N&&AXON_I18N.current)?AXON_I18N.current():(document.documentElement.lang||'fr');const loc=TS_LOCALES[lang]||'fr-FR';e.innerHTML=d.toLocaleDateString(loc,{weekday:'long',day:'2-digit',month:'long'})+'<br>'+d.toLocaleTimeString(loc);}
+tsClock(); setInterval(tsClock,1000);
 
 // Toast
 function toast(m) {
@@ -1588,7 +1668,136 @@ Object.keys(TS_SAFE_I18N).forEach(function(k){ if (L[k]) Object.assign(L[k], TS_
 })();
 
 </script>
+
+<!-- TWIN — CHATBOT INTÉGRÉ -->
+<button id="twin-fab" type="button" aria-controls="twin-panel" aria-expanded="false" aria-label="Ouvrir l'assistant Twin"><span class="twin-dot"></span><span class="no-translate">Twin</span></button>
+<section id="twin-panel" role="dialog" aria-modal="false" aria-labelledby="twin-title">
+  <div class="twin-head">
+    <div class="twin-avatar no-translate">T</div>
+    <div><div class="twin-title" id="twin-title"><span class="no-translate">Twin</span> — assistant</div><div class="twin-status">Mode local — réponses instantanées</div></div>
+    <button class="twin-close" id="twin-close" type="button" aria-label="Fermer">×</button>
+  </div>
+  <div class="twin-quick" id="twin-quick" aria-label="Questions rapides"></div>
+  <div class="twin-msgs" id="twin-msgs" aria-live="polite"></div>
+  <div class="twin-input-row">
+    <textarea id="twin-input" rows="1" placeholder="Écris ta question à Twin..."></textarea>
+    <button class="twin-send" id="twin-send" type="button">Envoyer</button>
+  </div>
+  <div class="twin-foot">Réponses locales indicatives. Twin ne remplace ni un DPE, ni un audit énergétique réglementaire, ni un professionnel qualifié.</div>
+</section>
 <script src="https://endenemoudoumboujossv-web.github.io/axon-relais/axon-i18n-cache.js?v=20261227e"></script>
-<script src="https://endenemoudoumboujossv-web.github.io/axon-relais/axon-i18n.js?v=20261227e"></script>
+<script src="https://endenemoudoumboujossv-web.github.io/axon-relais/axon-i18n.js?v=20261227f"></script>
+<script>
+(function(){
+  'use strict';
+  var panel=document.getElementById('twin-panel'), fab=document.getElementById('twin-fab'), msgsEl=document.getElementById('twin-msgs'), input=document.getElementById('twin-input'), sendBtn=document.getElementById('twin-send'), quickEl=document.getElementById('twin-quick');
+  if(!panel||!fab||!msgsEl||!input)return;
+  var hist=[], quickQuestions=['Quels sont les tarifs ?','Est-ce un DPE ?','Quelles langues ?','Vos réseaux sociaux','Que savez-vous faire ?'];
+  var WELCOME="Bonjour, je suis Twin, l’assistant local intégré à ThermoScanAI. Je peux vous aider à comprendre les offres, lancer un pré-audit, trouver un guide, changer de langue, ouvrir les réseaux sociaux ou répondre à vos questions pratiques. Posez votre question ou choisissez un bouton.";
+  function esc(s){return String(s==null?'':s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');}
+  function norm(s){return String(s||'').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');}
+  function paint(){
+    msgsEl.innerHTML=hist.map(function(m,i){
+      var acts=(m.actions||[]).map(function(a,j){return '<button type="button" class="twin-action" data-mi="'+i+'" data-aj="'+j+'">'+esc(a.label)+'</button>';}).join('');
+      return '<div class="twin-msg '+m.role+(m.role==='user'?' twin-user':'')+'">'+esc(m.text).replace(/\n/g,'<br>')+(acts?'<div class="twin-actions">'+acts+'</div>':'')+'</div>';
+    }).join('');
+    msgsEl.querySelectorAll('.twin-action').forEach(function(b){b.addEventListener('click',function(){var m=hist[+b.dataset.mi];var a=m&&m.actions&&m.actions[+b.dataset.aj];if(a)runAction(a.cmd);});});
+    msgsEl.scrollTop=msgsEl.scrollHeight;
+    if(window.AXON_I18N&&AXON_I18N.refresh)setTimeout(function(){AXON_I18N.refresh();},60);
+  }
+  function addMsg(role,text,actions){hist.push({role:role,text:text,actions:actions||[]});paint();}
+  function runAction(cmd){
+    if(!cmd)return;
+    if(cmd.indexOf('nav:')===0){var p=cmd.slice(4).split('#');if(window.nav)nav(p[0]);if(p[1])setTimeout(function(){var el=document.getElementById(p[1]);if(el)el.scrollIntoView({behavior:'smooth',block:'start'});},220);return;}
+    if(cmd.indexOf('guide:')===0){var i=+cmd.slice(6);if(window.nav)nav('chat');if(window.sA)sA(i);return;}
+    if(cmd.indexOf('url:')===0){window.open(cmd.slice(4),'_blank','noopener');return;}
+    if(cmd==='close'){close();}
+  }
+  var THEMES=[
+    [0,/isol|comble|ite\b|iti\b|ouate|laine|isolation/],
+    [1,/fenetr|vitr|menuiser|vitrage|porte|double vitrage/],
+    [2,/chauff|pac\b|pompe a chaleur|chaudiere|radiateur/],
+    [3,/ventil|vmc|renouvellement d.air|qualite de l.air/],
+    [4,/eau chaude|ecs\b|chauffe.eau|solaire thermique/],
+    [5,/photovolta|panneau solaire|solaire|biomasse|geothermie|energie renouvelable/],
+    [6,/maprimerenov|maprimer|cee\b|eco.?ptz|subvention|prime|aide financiere|aides? /],
+    [7,/dpe\b|diagnostic|audit|reglementation|re2020|bacs|passoire/],
+    [8,/fissure|humidite|moisissure|pont thermique|pathologie|structure/],
+    [9,/prospect|b2b|client|vente|closing|cold call|emailing/],
+    [10,/urbanisme|quartier|ville|plu\b|pcaet|municipal/],
+    [11,/afrique|pays en developpement|climat tropical|climat sahelien/],
+    [12,/ashrae|epbd|leed|breeam|norme internationale|passivhaus/],
+    [13,/satellite|copernicus|bdnb|cadastre|geoportail|donnees spatiales/],
+    [14,/banque mondiale|pnud|financement international|green climate|credits? carbone/],
+    [15,/construction neuve|bepos|biosource|ossature bois/],
+    [16,/tertiaire|industri|bureau|entrepot|data center/],
+    [17,/carbone|ges\b|decarbon|bilan carbone|empreinte/],
+    [18,/smart building|\biot\b|\bgtb\b|domotique|\bbms\b|knx|bacnet/],
+    [19,/formation|apprendre|pedagogie|expliquer simplement/],
+    [20,/assainissement|recuperation eau|reseau d.eau|fuite/],
+    [21,/acoustique|bruit|phonique|insonorisation/],
+    [22,/incendie|securite|amiante|plomb|euroclasse/],
+    [23,/\bbim\b|\bifc\b|jumeau numerique|maquette|3d\b|energyplus/],
+    [24,/predict|maintenance|panne|alerte|anomalie/]
+  ];
+  function themeAnswer(idx,q){
+    var a=AGENTS[idx];
+    var text;
+    try{text=window.localGuideAnswer?window.localGuideAnswer(a,q):(a.n+' — '+a.d);}catch(e){text=a.n+' — '+a.d;}
+    return {text:text,actions:[{label:'Ouvrir le guide complet',cmd:'guide:'+idx},{label:'Voir les 25 guides',cmd:'nav:agents'}]};
+  }
+  function answerFor(question){
+    var q=norm(question), raw=String(question||'');
+    if(/prix|tarif|combien|cout|payer|euro|€|price|pricing|cost|how much|precio|preco|preco|preis|kosten|стоим|цена|价格|多少钱|कीमत|दाम|قیمت|سعر|تكلفة|bei|malipo|magkano/.test(q)){
+      return {text:"Offres publiques ThermoScanAI :\n• Essentiel — 199 € TTC : résidentiel jusqu’à 150 m², rapport sous 48 h.\n• Complet — 349 € TTC : jusqu’à 300 m², tertiaire ou logement social, rapport détaillé et appel conseil de 30 min.\n• Premium — 599 € TTC : toutes surfaces, suivi 3 mois.\nLe score de pré-audit est gratuit. Paiement sécurisé par Stripe. Aucun résultat réglementaire n’est garanti.",actions:[{label:'Voir tous les tarifs',cmd:'nav:pricing'},{label:'Ouvrir le pré-audit',cmd:'nav:audit'}]};
+    }
+    if(/dpe\b|diagnostic|audit|reglement|reglementation|re2020|\bbacs\b|score thermique|pre.?audit|thermal|thermique|energy assessment|energie\b|энерго|аудит|طاقة|تدقيق|能源|热工/.test(q)){
+      return {text:"ThermoScanAI réalise un pré-audit thermique indicatif assisté par IA, à partir des informations que vous déclarez. Ce n’est ni un diagnostic, ni un DPE, ni un audit énergétique réglementaire. Pour un DPE officiel, adressez-vous à un diagnostiqueur certifié. Les scores et pistes d’économie sont des repères à confirmer sur place.",actions:[{label:'Ouvrir le pré-audit',cmd:'nav:audit'},{label:'Voir la méthodologie',cmd:'nav:dashboard'}]};
+    }
+    if(/maprimerenov|maprimer|\bcee\b|eco.?ptz|subvention|aide|prime|grant|subsidy|subvencion|subsidio|subvention|zertifikat|dotation|补助|补贴|منحة|دعم|अनुदान/.test(q)){
+      return {text:"Les aides à la rénovation existent, mais leurs montants et conditions évoluent selon le logement, les revenus, les travaux et le territoire. Vérifiez votre éligibilité sur france-renov.gouv.fr ou auprès d’un conseiller. ThermoScanAI ne garantit aucun montant ni aucun droit.",actions:[{label:'Voir le guide Aides financières',cmd:'guide:6'}]};
+    }
+    if(/langue|language|langues|idioma|lingua|sprache|语言|語言|भाषा|لغات|لغة|язык|语言|dil\b|luo|kiswahili|english|francais/.test(q)){
+      return {text:"Cette page propose 29 langues. Le sélecteur se trouve dans le menu de gauche, juste sous le logo ThermoScanAI : FR, EN, AR, ES, PT, SW, ZH, puis HI, BN, ID, UR, RU, DE, JA, PCM, ARZ, MR, VI, TE, HA, TR, PNB, FIL, TA, YUE, WUU, LN, BM et WO. Quand vous changez de langue, les textes visibles, les guides, les réponses de Twin et les contenus dynamiques sont traduits. Les langues de droite à gauche basculent automatiquement le sens de lecture.",actions:[{label:'Voir les 25 guides',cmd:'nav:agents'}]};
+    }
+    if(/facebook|instagram|linkedin|tiktok|youtube|telegram|snapchat|spotify|twitter|\bx\.com|reseaux|reseaux sociaux|social media|redes sociales|socials|soziale netzwerke|сети|شبكات|社交网络|社交媒體/.test(q)){
+      return {text:"Les réseaux sociaux officiels sont intégrés à cette version : Facebook, Instagram, LinkedIn, X, TikTok, trois chaînes YouTube, Telegram, Snapchat et Spotify. Ils apparaissent dans le menu de gauche et dans l’onglet « Site vitrine », section « Réseaux sociaux officiels ». Chaque bouton ouvre le réseau dans un nouvel onglet.",actions:[{label:'Voir les réseaux sociaux',cmd:'nav:site#ts-social-section'}]};
+    }
+    if(/contact|email|e-mail|mail|telephone|appel|rendez|whatsapp|phone|numero|contato|kontakt|contacto|联系人|邮件|هاتف|بريد|контакт/.test(q)){
+      return {text:"Contact ThermoScanAI : thermoscanai@gmail.com ou 07 53 89 55 77. Le site est un service en ligne, en version bêta indicative. Pour une demande commerciale, indiquez le type de bâtiment, la surface et la ville.",actions:[{label:'Voir les tarifs',cmd:'nav:pricing'}]};
+    }
+    if(/rgpd|donnee|donnees|confidential|privacy|privacidad|datenschutz|data protection|vie privee|vie privée|секрет|خصوصية|隐私/.test(q)){
+      return {text:"Les réponses du questionnaire de pré-audit restent dans votre navigateur et ne sont pas envoyées à un serveur par cette page. En cas de contact par e-mail, les informations servent uniquement à répondre. Pour exercer vos droits : thermoscanai@gmail.com. Plus d’informations : www.cnil.fr.",actions:[{label:'Voir CGV et mentions légales',cmd:'nav:cgv'}]};
+    }
+    if(/plan|plans|carte|maps|cadastre|ign\b|geoportail|bdnb|copernicus|satellite|outil|outils|3d|ifc|bim\b|maquette|atelier|donnees ouvertes/.test(q)){
+      return {text:"La page contient les plans des bâtiments, les sources ouvertes (Cadastre, IGN Géoportail, BDNB, OpenStreetMap, Copernicus) et le pré-audit. L’atelier professionnel séparé ajoute Plans 2D, cartes, scanner, topographie, maquette 3D/IFC et le guide Twin local, avec un backend Node testé en local. Ce backend n’est pas exécuté sur GitHub Pages.",actions:[{label:'Ouvrir les plans',cmd:'nav:plans'},{label:'Ouvrir l’atelier PRO',cmd:'url:https://endenemoudoumboujossv-web.github.io/thermoscanai-pro-bim/atelier.html'}]};
+    }
+    if(/stripe|paiement|payment|pagar|pago|carte bancaire|secure pay|bezahl|оплат|دفع|支付/.test(q)){
+      return {text:"Les paiements passent par des liens Stripe sécurisés : Essentiel 199 €, Complet 349 €, Premium 599 €. La page affiche les trois offres et ouvre la caisse dans un nouvel onglet. Aucun paiement n’est traité directement par Twin.",actions:[{label:'Voir les liens Stripe',cmd:'nav:pricing'}]};
+    }
+    if(/qui es.tu|qui etes.vous|who are you|que sais.tu|que savez.vous|what can you|help|aide|assistant|chatbot|twin|comment ca marche|how it works|mode d.emploi|utiliser le site|how to use/.test(q)){
+      return {text:"Je suis Twin, l’assistant local intégré à ThermoScanAI. Je fonctionne sans modèle génératif externe : mes réponses sont déterministes et instantanées. Je peux expliquer les offres, le pré-audit et ses limites, les 29 langues, les 25 guides thématiques, les outils, le contact, les réseaux sociaux et vous diriger vers le bon écran. Je ne remplace pas un professionnel.",actions:[{label:'Voir les 25 guides',cmd:'nav:agents'},{label:'Ouvrir le pré-audit',cmd:'nav:audit'}]};
+    }
+    if(/merci|thanks|thank you|gracias|obrigad|asante|谢谢|شكرا|спасибо|danke|tesekkur/.test(q))return {text:"Avec plaisir. Si vous voulez, demandez-moi « tarifs », « DPE », « langues », « outils » ou « contact ».",actions:[]};
+    for(var i=0;i<THEMES.length;i++){if(THEMES[i][1].test(q))return themeAnswer(THEMES[i][0],raw);}
+    if(/^(bonjour|salut|bonsoir|hello|hi|hola|ola|olá|habari|jambo|你好|مرحبا|السلام|привет|hallo|merhaba|sawubona|mbote|good morning|good evening)/.test(q))return {text:WELCOME,actions:[]};
+    return {text:"Je n’ai pas trouvé de réponse exacte à cette question. Je peux vous aider sur : tarifs, DPE et pré-audit, aides, langues, outils et plans, contact, confidentialité, réseaux sociaux et les 25 guides thématiques. Essayez par exemple « tarifs », « DPE », « langues » ou « réseaux sociaux ». Pour un diagnostic sur votre bâtiment, utilisez le pré-audit gratuit ou consultez un professionnel qualifié.",actions:[{label:'Ouvrir le pré-audit',cmd:'nav:audit'},{label:'Voir les 25 guides',cmd:'nav:agents'}]};
+  }
+  function send(text){
+    var txt=String(text||'').trim(); if(!txt)return;
+    input.value=''; addMsg('user',txt,[]);
+    var typ=document.createElement('div'); typ.className='twin-typing no-translate'; typ.textContent='Twin…'; msgsEl.appendChild(typ); msgsEl.scrollTop=msgsEl.scrollHeight;
+    setTimeout(function(){if(typ.parentNode)typ.parentNode.removeChild(typ);var a=answerFor(txt);addMsg('ai',a.text,a.actions);},260);
+  }
+  function open(){panel.classList.add('open');fab.setAttribute('aria-expanded','true');if(!hist.length)addMsg('ai',WELCOME,[]);setTimeout(function(){try{input.focus();}catch(e){}},90);if(window.AXON_I18N&&AXON_I18N.refresh)setTimeout(AXON_I18N.refresh,80);}
+  function close(){panel.classList.remove('open');fab.setAttribute('aria-expanded','false');}
+  function toggle(){if(panel.classList.contains('open'))close();else open();}
+  if(quickEl){quickEl.innerHTML=quickQuestions.map(function(q,i){return '<button type="button" class="twin-chip no-i18n-source" data-q="'+esc(q)+'">'+esc(q)+'</button>';}).join('');quickEl.querySelectorAll('.twin-chip').forEach(function(b){b.addEventListener('click',function(){send(b.dataset.q);});});}
+  fab.addEventListener('click',toggle); var cb=document.getElementById('twin-close'); if(cb)cb.addEventListener('click',close); if(sendBtn)sendBtn.addEventListener('click',function(){send(input.value);});
+  input.addEventListener('keydown',function(e){if(e.key==='Enter'&&!e.shiftKey){e.preventDefault();send(input.value);}});
+  document.addEventListener('keydown',function(e){if(e.key==='Escape'&&panel.classList.contains('open'))close();});
+  window.TwinChat={open:open,close:close,toggle:toggle,ask:function(t){open();send(t);},version:3,answerFor:answerFor};
+})();
+</script>
 </body>
 </html>
